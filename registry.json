@@ -1,14 +1,18 @@
 [
   {
-    "id": "afib",
-    "name": "Cardiology: Atrial Fibrillation",
+    "id": "cardiovascular",
+    "name": "Cardiovascular Disease",
     "weight": 14,
-    "file": "banks/afib.json"
+    "files": [
+      "banks/cardiovascular/afib.json"
+    ]
   },
   {
-    "id": "ibd",
-    "name": "Gastroenterology: Inflammatory Bowel Disease",
+    "id": "gastroenterology",
+    "name": "Gastroenterology",
     "weight": 9,
-    "file": "banks/ibd.json"
+    "files": [
+      "banks/gastroenterology/ibd.json"
+    ]
   }
 ]
