@@ -1,0 +1,14 @@
+[
+  {
+    "id": "afib",
+    "name": "Cardiology: Atrial Fibrillation",
+    "weight": 14,
+    "file": "banks/afib.json"
+  },
+  {
+    "id": "ibd",
+    "name": "Gastroenterology: Inflammatory Bowel Disease",
+    "weight": 9,
+    "file": "banks/ibd.json"
+  }
+]
