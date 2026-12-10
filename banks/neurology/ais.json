@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "topic": "Prehospital Triage & Acute Stroke Imaging",
+    "stem": "A 66-year-old woman develops sudden right hemiplegia and global aphasia at home (last known well 55 minutes ago). She arrives at the emergency department via EMS pre-notification with an NIHSS of 16. She has hypertension and hyperlipidemia, takes no anticoagulants, and has no history of renal disease. Point-of-care capillary glucose is 128 mg/dL, and BP is 172/92 mmHg. Noncontrast head CT completed at minute 11 shows no intracranial hemorrhage and an ASPECTS of 9.\n\nVitals & Imaging: LKW 55 min | NIHSS 16 | BP 172/92 mmHg | Glucose 128 mg/dL | NCCT: No ICH, ASPECTS 9 | Serum creatinine & INR still pending\n\nWhich of the following is the most appropriate immediate sequence of actions?",
+    "options": [
+      "A. Wait for serum creatinine and INR results before ordering CTA or administering IV thrombolysis",
+      "B. Administer IV thrombolysis immediately and perform immediate CTA head and neck without waiting for serum creatinine",
+      "C. Perform CTA head and neck first and withhold IV thrombolysis until EVT groin puncture is confirmed",
+      "D. Order an emergent brain MRI with diffusion-weighted imaging before administering IV thrombolysis",
+      "E. Lower blood pressure immediately to <130/80 mmHg with IV nicardipine before imaging"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: BEST-MSU / B_PROUD / 2026 AHA/ASA AIS Guideline). Only bedside blood glucose and noncontrast CT (to exclude ICH) are required before initiating IV thrombolysis in patients without known anticoagulant use or coagulopathy (Class 1, LOE A). Do NOT delay IVT for CTA or routine lab turnaround, and do NOT wait for serum creatinine before performing emergent CTA head/neck in patients without known severe renal disease (Class 1). BP is already below the pre-IVT threshold (<185/110 mmHg). Why not others: Waiting for creatinine or MRI wastes critical brain tissue ('time is brain'; BEST-MSU & B_PROUD earned Mobile Stroke Units a 2026 Class 1 upgrade by boosting golden-hour IVT). Aggressive BP lowering below 130/80 impairs penumbral collateral perfusion."
+  },
+  {
+    "id": 2,
+    "topic": "IV Thrombolysis: Tenecteplase vs. Alteplase Dosing",
+    "stem": "A 71-year-old man (weight 84 kg) arrives 2 hours after acute onset of left facial droop, dense left arm and leg weakness, and hemineglect (NIHSS 11). Noncontrast CT excludes hemorrhage, CTA shows no proximal large vessel occlusion, and he has no thrombolysis contraindications. Your stroke center carries both IV tenecteplase and IV alteplase.\n\nVitals & Imaging: LKW 2.0 hrs | Weight 84 kg | NIHSS 11 | BP 168/88 mmHg | Glucose 142 mg/dL | NCCT: No ICH | CTA: No LVO\n\nUnder the 2026 AHA/ASA Acute Ischemic Stroke guideline, which of the following IV thrombolytic regimens is correctly dosed as a Class 1, LOE A option?",
+    "options": [
+      "A. IV tenecteplase 0.40 mg/kg (33.6 mg) single IV bolus",
+      "B. IV alteplase 0.60 mg/kg (50.4 mg) total dose to minimize symptomatic ICH",
+      "C. IV tenecteplase 0.25 mg/kg (21 mg) single IV bolus over 5-10 seconds (or IV alteplase 0.9 mg/kg [75.6 mg], 10% bolus + 90% over 60 minutes)",
+      "D. IV tenecteplase 0.25 mg/kg is Class 2b only when an LVO is present; alteplase is the sole Class 1 option for non-LVO stroke",
+      "E. IV alteplase 100 mg fixed dose infused over 2 hours"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: AcT / ATTEST-2 / TRACE-2 / NOR-TEST 2A / ENCHANTED). A signature 2026 AHA/ASA update elevates IV Tenecteplase 0.25 mg/kg (single 5-10s bolus, max 25 mg; here 84 x 0.25 = 21 mg) to co-equal Class 1, LOE A status alongside IV Alteplase 0.9 mg/kg (max 90 mg; 84 x 0.9 = 75.6 mg) across ALL eligible ischemic strokes within 4.5 hours—driven by AcT (N=1,600), ATTEST-2 (N=1,858), and TRACE-2 (N=1,430). Why not others: Tenecteplase 0.40 mg/kg is strictly Class 3: Harm (NOR-TEST 2A stopped early for 4x ICH, worse mRS 0-1, and tripled mortality: 16% vs 5%). Low-dose alteplase 0.60 mg/kg failed non-inferiority in ENCHANTED. Alteplase 100 mg over 2h is the pulmonary embolism dose, not stroke."
+  },
+  {
+    "id": 3,
+    "topic": "Bridging IV Thrombolysis Prior to Direct EVT",
+    "stem": "A 63-year-old woman presents directly to a Comprehensive Stroke Center (thrombectomy-capable) 95 minutes after sudden onset of right hemiparesis and aphasia (NIHSS 14). NCCT shows no hemorrhage (ASPECTS 9), and CTA confirms a proximal left M1 middle cerebral artery occlusion. The neurointerventional suite is open and ready for groin puncture within 25 minutes. She has no contraindications to IV thrombolysis.\n\nVitals & Imaging: LKW 95 min | Direct to CSC | NIHSS 14 | BP 156/84 mmHg | CTA: Left M1 occlusion | ASPECTS 9 | No IVT contraindications\n\nWhich of the following reperfusion strategies is most strongly supported by the 2026 AHA/ASA guideline?",
+    "options": [
+      "A. Skip IV thrombolysis and proceed directly to mechanical thrombectomy because the cath lab is immediately available",
+      "B. Administer bridging IV tenecteplase (0.25 mg/kg) or alteplase immediately AND proceed directly to mechanical thrombectomy without waiting to observe clinical response",
+      "C. Administer IV alteplase and wait 60 minutes to check for clinical improvement before activating the neurointerventional team",
+      "D. Administer IV heparin 5,000 units bolus instead of IV thrombolysis prior to thrombectomy",
+      "E. Administer IV tirofiban infusion instead of IV thrombolysis prior to thrombectomy"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: IRIS Meta-Analysis / SWIFT DIRECT / EXTEND-IA TNK). In LVO patients eligible for IV thrombolysis within 4.5 hours—even when presenting directly to a thrombectomy-capable center—Bridging IVT (Tenecteplase 0.25 mg/kg or Alteplase 0.9 mg/kg) immediately prior to EVT is Class 1, LOE A. The 6-trial IRIS individual patient meta-analysis (Lancet 2023, N=2,313, including SWIFT DIRECT and DIRECT-SAFE) failed to show non-inferiority for skipping IVT, while EXTEND-IA TNK showed TNK doubled pre-EVT recanalization (22% vs 10%). Never delay EVT to observe IVT response. Why not others: Skipping IVT forfeits early fibrinolytic recanalization and distal microthrombus lysis. Periprocedural IV heparin doubles sICH (Class 3: Harm, MR CLEAN-MED), and routine pre-EVT IV tirofiban is Class 3: No Benefit (RESCUE BT)."
+  },
+  {
+    "id": 4,
+    "topic": "Wake-Up Stroke & MRI DWI-FLAIR Mismatch",
+    "stem": "A 59-year-old man went to sleep at his baseline at 10:30 PM and awoke at 6:30 AM with severe dysarthria and left-sided hemiparesis (NIHSS 9). He arrives in the ED at 7:30 AM (within 1 hour of symptom recognition, 9 hours from last known well). Noncontrast CT shows no hemorrhage and no clear early hypodensity, and CTA shows no proximal large vessel occlusion. Urgent brain MRI is obtained.\n\nVitals & Imaging: Wake-Up Stroke | LKW 9h, Recognition 1h | NIHSS 9 | BP 162/86 mmHg | CTA: No LVO | Brain MRI: Acute right subcortical DWI hyperintensity with NO corresponding signal on FLAIR\n\nWhich of the following is the most appropriate next management step?",
+    "options": [
+      "A. Withhold IV thrombolysis because last known well exceeds 4.5 hours",
+      "B. Administer IV alteplase (0.9 mg/kg) or tenecteplase (0.25 mg/kg) based on the MRI DWI-FLAIR mismatch (Class 2a)",
+      "C. Proceed directly to endovascular thrombectomy despite the absence of LVO",
+      "D. Administer low-dose IV alteplase 0.6 mg/kg because THAWS proved it superior in wake-up stroke",
+      "E. Start therapeutic IV heparin infusion for 48 hours"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: WAKE-UP / EXTEND / TRACE-III / TWIST). In wake-up or unknown-onset stroke recognized within 4.5 hours without EVT-eligible LVO, an acute MRI DWI-positive lesion with a FLAIR-negative mismatch indicates stroke onset likely occurred <4.5 hours ago. IV thrombolysis carries a Class 2a, LOE B-R recommendation: WAKE-UP (NEJM 2018) specifically tested IV alteplase 0.9 mg/kg and increased 90-day disability-free survival (mRS 0-1) from 41.8% to 53.3% (aOR 1.61, p=0.02; NNT = 9), while perfusion-mismatch trials (EXTEND, TRACE-III) support alteplase or tenecteplase in extended windows (4.5-9h/24h without EVT). Why not others: NCCT alone without tissue-clock/perfusion imaging failed in TWIST, and low-dose 0.6 mg/kg alteplase was neutral in THAWS. Therapeutic heparin is not indicated for acute non-cardioembolic ischemic stroke."
+  },
+  {
+    "id": 5,
+    "topic": "Minor Non-Disabling Stroke: DAPT Over IV Thrombolysis",
+    "stem": "A 61-year-old man presents to the ED 2.5 hours after developing mild left facial asymmetry and subtle sensory tingling of his left hand. On neurological examination, he has full 5/5 strength in all extremities, fluent speech, intact visual fields, normal gait, and an NIHSS of 2 (1 point minor facial palsy, 1 point mild sensory loss). Both the patient and neurologist agree his deficits are clearly non-disabling. Noncontrast CT shows no hemorrhage.\n\nVitals & Imaging: LKW 2.5 hrs | NIHSS 2 (clearly non-disabling) | BP 152/84 mmHg | NCCT: No ICH | CTA: Mild distal M3 branch attenuation, no LVO\n\nBased on the 2026 AHA/ASA guideline and the PRISMS, ARAMIS, and TEMPO-2 trials, which of the following is the most appropriate acute therapy?",
+    "options": [
+      "A. Administer IV tenecteplase 0.25 mg/kg because TEMPO-2 proved benefit in minor strokes with vessel occlusion",
+      "B. Administer IV alteplase 0.9 mg/kg because he is within the 3-hour window",
+      "C. Withhold IV thrombolysis (Class 3: No Benefit / Harm) and initiate short-term Dual Antiplatelet Therapy (clopidogrel load + aspirin)",
+      "D. Proceed to emergent distal M3 mechanical thrombectomy",
+      "E. Withhold both thrombolysis and antiplatelet therapy for 72 hours"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: PRISMS / ARAMIS / TEMPO-2). For acute minor ischemic stroke (NIHSS <=5) with CLEARLY NON-DISABLING deficits, routine IV thrombolysis is NOT recommended (Class 3: No Benefit / Harm). PRISMS showed zero benefit of alteplase over aspirin with more sICH (3.2% vs 0%), ARAMIS proved DAPT was non-inferior to alteplase (mRS 0-1: 93.8% vs 91.4%) with less early neurological deterioration, and TEMPO-2 (Lancet 2024) stopped early because tenecteplase failed to help minor strokes with vessel occlusion while increasing 90-day mortality (5% vs 1%, aHR 3.8). Start 21-30d DAPT (Class 1). Why not others: Only DISABLING minor strokes (e.g., isolated aphasia, hemianopia, or dominant hand weakness) should receive IVT within 4.5h. Distal M3 thrombectomy is Class 3: No Benefit (ESCAPE-MeVO, DISTAL)."
+  },
+  {
+    "id": 6,
+    "topic": "Extended-Window Anterior LVO Thrombectomy (DAWN / DEFUSE 3)",
+    "stem": "A 72-year-old woman (pre-stroke mRS 0) is brought to the ED 11 hours after last known well with sudden left-sided weakness, left hemianopia, and severe neglect (NIHSS 17). Noncontrast CT excludes hemorrhage (ASPECTS 8), CTA reveals a right intracranial internal carotid artery (ICA) terminus occlusion with moderate collateral filling, and CT perfusion shows an ischemic core (rCBF <30%) of 18 mL and a critically hypoperfused penumbra (Tmax >6s) of 132 mL (mismatch ratio 7.3).\n\nVitals & Imaging: LKW 11 hrs | Pre-stroke mRS 0 | NIHSS 17 | CTA: Right ICA terminus occlusion | Core 18 mL | Tmax >6s 132 mL | ASPECTS 8\n\nWhich of the following is the most appropriate acute intervention?",
+    "options": [
+      "A. Medical management alone because she is beyond the 6-hour thrombectomy window",
+      "B. Emergent Endovascular Thrombectomy (Class 1, LOE A)",
+      "C. Administer IV alteplase 0.9 mg/kg alone without EVT",
+      "D. Perform emergent decompressive hemicraniectomy prior to angiography",
+      "E. Start continuous IV unfractionated heparin infusion and repeat CT in 24 hours"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: DAWN / DEFUSE 3 / MR CLEAN-LATE). This patient satisfies both DAWN (clinical-core mismatch at 6-24h: NNT = 2.8, 49% vs 13% mRS 0-2) and DEFUSE 3 (perfusion mismatch at 6-16h: core <70 mL, ratio >=1.8, mismatch volume >=15 mL; NNT = 3.6, 45% vs 17% mRS 0-2, mortality cut 26% -> 14%) criteria for emergent anterior LVO Endovascular Thrombectomy (Class 1, LOE A). MR CLEAN-LATE further supports 6-24h EVT using CTA collateral flow even when CTP is unavailable. Why not others: The 6-hour cutoff was extended to 24 hours by DAWN, DEFUSE 3, and MR CLEAN-LATE. IV alteplase alone is far inferior to EVT for proximal ICA terminus occlusion at 11 hours."
+  },
+  {
+    "id": 7,
+    "topic": "Large-Core Anterior LVO Thrombectomy (ASPECTS 3-5)",
+    "stem": "A 62-year-old man (previously independent, mRS 0) arrives 8 hours after onset of severe right hemiparesis and global aphasia (NIHSS 19). Noncontrast CT shows early ischemic changes in the left MCA territory corresponding to an ASPECTS of 4 (no hemorrhage, no midline shift). CTA confirms a left M1 occlusion, and CT perfusion estimates an ischemic core of 78 mL.\n\nVitals & Imaging: LKW 8 hrs | Age 62 | Pre-stroke mRS 0 | NIHSS 19 | CTA: Left M1 occlusion | NCCT ASPECTS 4 | CTP Core 78 mL\n\nUnder the 2026 AHA/ASA Acute Ischemic Stroke guideline, what is the recommendation regarding Endovascular Thrombectomy (EVT)?",
+    "options": [
+      "A. EVT is contraindicated (Class 3: Harm) whenever ASPECTS is <6 or core volume exceeds 70 mL",
+      "B. EVT is strongly recommended (Class 1, LOE A) for anterior LVO with large ischemic core (ASPECTS 3-5 or core >=50-70 mL) within 24 hours",
+      "C. EVT is Class 2b only if performed within 3 hours of onset",
+      "D. Administer IV glibenclamide (glyburide) instead of EVT to prevent malignant edema",
+      "E. Administer IV tenecteplase 0.40 mg/kg instead of EVT"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: SELECT2 / ANGEL-ASPECT / TENSION / RESCUE-Japan LIMIT / LASTE). One of the landmark 2026 AHA/ASA expansions is upgrading EVT to Class 1, LOE A for ICA or M1 occlusions within 24 hours with a LARGE ISCHEMIC CORE (ASPECTS 3-5 on NCCT/MRI or core >=50-70 mL) and pre-stroke mRS 0-1—anchored by SELECT2 (nearly 3x mRS 0-2, 2x mRS 0-3), ANGEL-ASPECT, RESCUE-Japan LIMIT, and TENSION (improved mRS and cut 90-day mortality 40% vs 51% using NCCT alone). Selected ASPECTS 0-2 patients without diffuse mass effect carry Class 2a (LASTE). Why not others: The legacy ASPECTS >=6 exclusion was overturned by 5 positive large-core RCTs. IV glibenclamide was completely neutral in Phase 3 CHARM (Class 3: No Benefit), and TNK 0.40 mg/kg is Class 3: Harm."
+  },
+  {
+    "id": 8,
+    "topic": "Acute Basilar Artery Occlusion Thrombectomy (ATTENTION / BAOCHE)",
+    "stem": "A 65-year-old man is brought to the ED 14 hours after progressive vertigo, diplopia, and dysarthria culminated in quadriparesis and obtundation (NIHSS 18). Noncontrast CT excludes hemorrhage, and posterior circulation ASPECTS (PC-ASPECTS) is 8 without extensive brainstem infarction. CTA confirms an acute mid-basilar artery occlusion.\n\nVitals & Imaging: LKW 14 hrs | NIHSS 18 | CTA: Mid-basilar artery occlusion | PC-ASPECTS 8 | Pre-stroke mRS 0 | Outside IVT window\n\nAccording to the 2026 AHA/ASA Acute Ischemic Stroke guideline, which of the following is the most appropriate intervention?",
+    "options": [
+      "A. Medical management with aspirin alone because basilar EVT trials were neutral beyond 6 hours",
+      "B. Emergent Endovascular Thrombectomy (Class 1, LOE A)",
+      "C. Start continuous IV heparin infusion and defer EVT unless he progresses to coma",
+      "D. Administer IV alteplase 0.9 mg/kg without thrombectomy",
+      "E. Proceed directly to suboccipital decompressive craniectomy"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: ATTENTION / BAOCHE / BASICS). A second major 2026 AHA/ASA Class 1, LOE A expansion is emergent EVT for acute Basilar Artery Occlusion (BAO) within 24 hours in patients with moderate-to-severe deficits (NIHSS >=10) and PC-ASPECTS >=6. Both ATTENTION (0-12h: mRS 0-3 46% vs 23%, NNT 4.3, mortality cut 55% -> 37%) and BAOCHE (6-24h: mRS 0-3 46% vs 24%, NNT 4.5, mortality 31% vs 42%) proved dramatic survival and functional benefits. (By contrast, medical therapy/IVT is favored when NIHSS <10 per BASICS.) Why not others: Anticoagulation or aspirin alone carries ~42-55% mortality in severe basilar occlusion. Suboccipital craniectomy is reserved for mass-effect cerebellar infarction causing hydrocephalus/brainstem compression, not acute basilar recanalization."
+  },
+  {
+    "id": 9,
+    "topic": "Medium/Distal Vessel Occlusion (MeVO) EVT Class 3: No Benefit",
+    "stem": "A 70-year-old woman presents 3 hours after onset of right-sided visual field cut and mild word-finding difficulty (NIHSS 6). Noncontrast CT shows no hemorrhage, and she immediately receives IV tenecteplase 0.25 mg/kg. CTA demonstrates an isolated occlusion of a distal left P2 posterior cerebral artery branch (medium/distal vessel occlusion) with patent ICA, M1, and basilar arteries.\n\nVitals & Imaging: LKW 3 hrs | NIHSS 6 | Received IV TNK 0.25 mg/kg | CTA: Isolated distal left P2 occlusion (MeVO) | Patent proximal LVO vessels\n\nBased on the 2026 AHA/ASA guideline and three landmark 2025 RCTs (ESCAPE-MeVO, DISTAL, DISCOUNT), what is the recommendation regarding routine mechanical thrombectomy for this distal P2 occlusion?",
+    "options": [
+      "A. Proceed immediately to routine P2 mechanical thrombectomy (Class 1, LOE A) plus periprocedural IV heparin",
+      "B. Avoid routine mechanical thrombectomy for distal/medium vessel occlusions (Class 3: No Benefit, LOE A) and continue best medical therapy following IV tenecteplase",
+      "C. Proceed to routine P2 thrombectomy plus upstream IV tirofiban infusion",
+      "D. Administer a second bolus of IV tenecteplase 0.25 mg/kg if symptoms persist at 1 hour",
+      "E. Proceed to P2 thrombectomy only if moderate-dose IV aspirin is given during groin puncture"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: ESCAPE-MeVO / DISTAL / DISCOUNT / MR CLEAN-MED). Three landmark 2025 randomized trials—ESCAPE-MeVO (NEJM 2025: mRS 0-1 41.6% vs 43.1%, sICH 5.4% vs 2.2%, higher mortality 13.3% vs 8.4%), DISTAL (NEJM 2025: cOR 0.90, p=0.50), and DISCOUNT (stopped early for futility/harm)—proved that routine EVT for distal/medium vessel occlusions (non-dominant M2, M3/M4, A2/A3, P2/P3) does NOT improve 90-day outcomes and increases hemorrhage. The 2026 AHA/ASA guideline assigns Class 3: No Benefit (LOE A) to routine distal MeVO EVT. Why not others: Periprocedural IV heparin or IV aspirin during EVT is also Class 3: Harm (MR CLEAN-MED doubled sICH), and routine upstream IV tirofiban is Class 3: No Benefit (RESCUE BT)."
+  },
+  {
+    "id": 10,
+    "topic": "Post-EVT Blood Pressure & Glycemic Targets",
+    "stem": "A 68-year-old man with a left M1 occlusion undergoes successful mechanical thrombectomy achieving complete reperfusion (mTICI 3) after bridging IV tenecteplase. Upon arrival in the neuro-ICU 30 minutes later, he is awake, improving clinically, and his automated cuff BP is 162/86 mmHg. His fingerstick blood glucose is 168 mg/dL.\n\nVitals & Status: Post-EVT mTICI 3 + Bridging IVT | BP 162/86 mmHg | HR 76/min | Blood Glucose 168 mg/dL | No headache or acute deterioration\n\nWhich of the following post-reperfusion blood pressure and glycemic targets is most aligned with the 2026 AHA/ASA guideline?",
+    "options": [
+      "A. Initiate IV nicardipine immediately to aggressively lower SBP to <120 mmHg, and start an IV insulin drip targeting glucose 80-130 mg/dL",
+      "B. Initiate IV clevidipine to maintain SBP <140 mmHg for 24-72 hours to prevent reperfusion hemorrhage",
+      "C. Avoid intensive SBP lowering below 140 mmHg (Class 3: Harm; maintain standard ceiling <180/105 mmHg) and maintain moderate blood glucose control (140-180 mg/dL)",
+      "D. Allow permissive hypertension up to 220/120 mmHg despite bridging IV tenecteplase",
+      "E. Start oral clopidogrel plus aspirin immediately in the neuro-ICU"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: ENCHANTED2/MT / OPTIMAL-BP / SHINE). A major 2026 AHA/ASA Class 3: Harm (LOE A) update warns AGAINST intensive SBP lowering (<140 mmHg or <120 mmHg) after successful mTICI 2b/3 EVT. Both ENCHANTED2/MT (SBP <120 worsened disability [OR 1.37] & increased mRS 3-6 [53% vs 42%]) and OPTIMAL-BP (SBP <140 lowered functional independence 39.4% vs 54.4%, OR 0.56) stopped early for harm; maintain the standard post-IVT/reperfusion ceiling <180/105 mmHg. For glucose, SHINE proved tight IV insulin (80-130 mg/dL) gave zero benefit with severe hypoglycemia—target 140-180 mg/dL (Class 2a). Why not others: Permissive HTN up to 220/120 applies ONLY when neither IVT nor EVT is performed. After IVT, antiplatelets must be held for 24 hours until repeat head CT excludes hemorrhage."
+  },
+  {
+    "id": 11,
+    "topic": "Malignant MCA Infarction & Decompressive Hemicraniectomy",
+    "stem": "A 54-year-old man with a large right middle cerebral artery territory infarction (>60% of the MCA territory) who was ineligible for reperfusion develops progressive somnolence, new left gaze deviation, and early uncal herniation signs 30 hours after symptom onset. Repeat noncontrast head CT reveals severe malignant right hemispheric edema with 9 mm of leftward midline shift and effacement of the basal cisterns. His family states he previously valued survival even with moderate disability.\n\nVitals & Imaging: Age 54 | 30 hrs post-onset | Malignant right MCA infarct | 9 mm midline shift | Progressive somnolence | BP 164/88 mmHg\n\nWhich of the following interventions carries a Class 1, LOE A recommendation to markedly reduce mortality and improve functional survival?",
+    "options": [
+      "A. Administer IV glibenclamide (glyburide) infusion for 72 hours instead of neurosurgery",
+      "B. Perform urgent decompressive hemicraniectomy within 48 hours of stroke onset",
+      "C. Administer high-dose IV dexamethasone 10 mg bolus followed by 4 mg every 6 hours",
+      "D. Induce prolonged barbiturate coma and defer surgery unless pupils become bilaterally fixed",
+      "E. Start therapeutic hypothermia to 32°C for 5 days"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: DECIMAL / DESTINY / HAMLET / DESTINY II / CHARM). In patients aged <=60 years with space-occupying malignant MCA infarction deteriorating within 48 hours, early Decompressive Hemicraniectomy is Class 1, LOE A: the pooled DECIMAL, DESTINY, and HAMLET analysis proved surgery increased 1-year survival from 29% to 78% (NNT = 2) and doubled survival with mRS <=3 (43% vs 21%, NNT = 4). In patients >60 years, hemicraniectomy is Class 2a (DESTINY II: improves survival, though most survivors live with mRS 4, requiring shared decision-making). Why not others: Phase 3 CHARM (Lancet Neurol 2024) proved IV glibenclamide provides ZERO improvement in 90-day mRS (cOR 1.00, p=0.98; Class 3: No Benefit). Corticosteroids (dexamethasone) are ineffective and harmful for cytotoxic ischemic cerebral edema. Waiting until bilateral fixed pupils forfeits the window for meaningful recovery."
+  },
+  {
+    "id": 12,
+    "topic": "Pediatric Acute Ischemic Stroke (2026 AHA/ASA Guidance)",
+    "stem": "A previously healthy 11-year-old boy develops acute-onset right hemiplegia and aphasia while playing soccer (last known well 2.5 hours ago; PedNIHSS 14). Emergent rapid brain MRI/MRA confirms an acute left MCA ischemic core (ASPECTS 8) with a proximal left M1 occlusion and no hemorrhage. The pediatric stroke center has an experienced neurointerventional team immediately available.\n\nVitals & Imaging: Age 11 yrs | LKW 2.5 hrs | PedNIHSS 14 | Rapid MRI/MRA: Acute left M1 occlusion, ASPECTS 8, no ICH | No contraindications\n\nWhich of the following accurately reflects the first-ever Pediatric Acute Ischemic Stroke guidance in the 2026 AHA/ASA guideline?",
+    "options": [
+      "A. Both IV thrombolysis and mechanical thrombectomy are strictly Class 3: Harm in all patients under 18 years",
+      "B. Endovascular thrombectomy by experienced operators is reasonable (Class 2a for age >=6 years; Class 2b for 28 days to <6 years), and IV alteplase 0.9 mg/kg <=4.5h may also be considered (Class 2b)",
+      "C. Noncontrast CT alone is preferred over rapid MRI in all children because stroke mimics are rare in pediatrics",
+      "D. IV tenecteplase 0.40 mg/kg is Class 1, LOE A in pediatric stroke",
+      "E. Oral aspirin should be avoided in children with acute ischemic stroke because of universal Reye syndrome"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: Save ChildS Pro / TIPS / 2026 AHA/ASA Pediatric AIS Guidance). The 2026 AHA/ASA guideline introduces dedicated Pediatric AIS guidance (ages 28 days to 18 years): rapid MRI/MRA is preferred (Class 1) due to high pediatric stroke mimic rates; EVT by experienced operators is Class 2a for children aged >=6 years (and Class 2b for 28 days to <6 years) with LVO within 6h or 6-24h with mismatch (Save ChildS Pro: 68% vs 42% 90-day mRS 0-2, 1.7% sICH); and IV Alteplase 0.9 mg/kg within 4.5h may be considered (Class 2b, TIPS). Why not others: Stroke mimics (migraine, seizure, demyelination) are very common in children, making rapid MRI preferred. Tenecteplase 0.40 mg/kg is Class 3: Harm even in adults, and low-dose aspirin is standard pediatric secondary stroke prevention."
+  },
+  {
+    "id": 13,
+    "topic": "Minor Atherosclerotic Stroke DAPT & CYP2C19 Pharmacogenetics",
+    "stem": "A 64-year-old man presents 38 hours after developing mild right arm weakness and slurred speech (NIHSS 3, non-disabling; ineligible for IVT). Brain MRI shows two small acute left watershed infarcts, and CTA reveals a 60% proximal left internal carotid artery plaque (presumed atherosclerotic minor stroke). Rapid point-of-care pharmacogenetic testing reveals he is a CYP2C19*2/*3 loss-of-function carrier.\n\nClinical & Labs: LKW 38 hrs | NIHSS 3 | Atherosclerotic minor stroke (60% left ICA) | CYP2C19 Loss-of-Function Carrier | No AFib | No IVT given\n\nWhich of the following antiplatelet regimens and durations is best supported by contemporary stroke trials?",
+    "options": [
+      "A. Aspirin monotherapy alone because the 24-hour window for DAPT has closed",
+      "B. Clopidogrel + aspirin DAPT for 18 months to maximize plaque stabilization",
+      "C. Short-term DAPT for 21 to 30 days—using Ticagrelor + Aspirin given his CYP2C19 loss-of-function status (CHANCE-2 / THALES) and within the extended 72-hour atherosclerotic DAPT window (INSPIRES)—followed by single antiplatelet therapy",
+      "D. Apixaban 5 mg twice daily plus aspirin 81 mg daily for 90 days",
+      "E. Prasugrel 10 mg daily plus aspirin 81 mg daily for 12 months"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: CHANCE / POINT / INSPIRES / CHANCE-2 / THALES / MATCH & SPS3). In minor non-cardioembolic ischemic stroke (NIHSS <=3-5) or high-risk TIA (ABCD2 >=4), short-term 21-30 day DAPT is Class 1, LOE A (CHANCE, POINT), and INSPIRES (NEJM 2023) proved DAPT remains effective when initiated up to 72 hours after onset in atherosclerotic minor stroke (HR 0.79, p=0.008). Because he carries CYP2C19 loss-of-function alleles (impairing clopidogrel bioactivation), Ticagrelor + Aspirin for 21-30 days is preferred (Class 2a; CHANCE-2 cut recurrent stroke 23% vs clopidogrel + ASA, HR 0.77). Always step down to SAPT after 21-30 days (and evaluate symptomatic 50-69% ICA stenosis for CEA if surgical risk is low). Why not others: Long-term DAPT (>90 days) is Class 3: Harm (MATCH doubled life-threatening bleeding; SPS3 increased mortality 52% in lacunar stroke). Prasugrel is contraindicated in prior stroke/TIA (TRITON-TIMI 38)."
+  },
+  {
+    "id": 14,
+    "topic": "Symptomatic Severe Intracranial Atherosclerotic Stenosis (ICAS)",
+    "stem": "A 60-year-old man with poorly controlled hypertension and diabetes is admitted with a non-disabling left hemispheric ischemic stroke (NIHSS 4, outside the IVT window). CTA and digital subtraction angiography confirm a focal 85% atherosclerotic stenosis of the proximal left M1 middle cerebral artery (severe symptomatic intracranial atherosclerotic stenosis [ICAS]). He has no atrial fibrillation and no extracranial carotid stenosis.\n\nVitals & Labs: NIHSS 4 | 85% symptomatic left M1 intracranial stenosis (ICAS) | BP 158/92 mmHg | LDL-C 138 mg/dL | HbA1c 8.4%\n\nWhich of the following is the Class 1 first-line management strategy for this severe symptomatic intracranial stenosis?",
+    "options": [
+      "A. Immediate intracranial angioplasty and Wingspan stenting of the left M1 stenosis",
+      "B. Delayed intracranial stenting at 3 weeks post-stroke because CASSISS proved delayed stenting cuts stroke by 50%",
+      "C. Aggressive medical management: 90 days of Clopidogrel + Aspirin DAPT, high-intensity statin (LDL-C <70 mg/dL), and BP target <140 mmHg (avoiding primary intracranial stenting—Class 3: Harm)",
+      "D. Long-term warfarin (target INR 2.0-3.0) over antiplatelet therapy",
+      "E. Extracranial-intracranial (EC-IC) surgical bypass immediately"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: SAMMPRIS / VISSIT / CASSISS / WASID). For symptomatic severe intracranial atherosclerotic stenosis (ICAS 70-99%), Aggressive Medical Management—90 days of Clopidogrel + Aspirin DAPT, high-intensity statin (LDL-C <70 mg/dL), SBP <140 mmHg, and lifestyle modification—is Class 1, while primary intracranial angioplasty/stenting is Class 3: Harm. Both SAMMPRIS (30-day stroke/death 14.7% stenting vs 5.8% medical, p=0.002) and VISSIT stopped early for harm, and CASSISS (JAMA 2022) confirmed that even delaying stenting >=3 weeks at expert centers yielded zero benefit over medical therapy (8.0% vs 7.2%, p=0.82). Why not others: Warfarin was inferior to aspirin with more bleeding in WASID. EC-IC bypass showed no benefit over medical therapy in COSS/CMOSS."
+  },
+  {
+    "id": 15,
+    "topic": "Symptomatic vs. Asymptomatic Carotid Stenosis",
+    "stem": "A 76-year-old man presents with two episodes of transient right monocular vision loss (amaurosis fugax) and 15 minutes of mild left hand weakness over the past 4 days. Brain MRI shows a small acute right frontal cortical infarct (NIHSS 1, non-disabling). Carotid duplex ultrasound and CTA confirm an 80% atherosclerotic stenosis of the proximal right internal carotid artery and a 75% asymptomatic stenosis of the contralateral left internal carotid artery.\n\nImaging & Status: Age 76 | Symptomatic RIGHT ICA 80% stenosis (4 days ago) | Asymptomatic LEFT ICA 75% stenosis | Good surgical candidate\n\nWhich of the following is the most appropriate management for his right (symptomatic) and left (asymptomatic) carotid stenoses?",
+    "options": [
+      "A. Perform right Carotid Endarterectomy (CEA) within 2-14 days (preferred over stenting at age >=70 per CREST), and treat the asymptomatic left stenosis initially with optimized medical therapy (OMT)",
+      "B. Defer right carotid revascularization for 3 months to allow plaque healing, and perform urgent left carotid stenting first",
+      "C. Perform bilateral simultaneous carotid artery stenting tomorrow",
+      "D. Treat the symptomatic 80% right carotid stenosis with medical therapy alone because NASCET showed no benefit above 70%",
+      "E. Prefer right carotid artery stenting over CEA specifically because he is aged >=70 years"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: NASCET / CREST / ECST-2). For recent symptomatic non-disabling stroke/TIA with ipsilateral 70-99% extracranial carotid stenosis, revascularization within 2 to 14 days is Class 1, LOE A (NASCET: 65% relative reduction in 2-year ipsilateral stroke, NNT = 6). In CREST, while overall long-term durability of CEA and CAS was comparable, a significant age interaction (p=0.02) favored CEA over CAS in patients >=70 years due to lower periprocedural stroke. For the ASYMPTOMATIC contralateral 75% stenosis, intensive modern medical therapy (OMT, lowering annual stroke risk to <1%/yr) is foundational first, prioritizing urgent management of the symptomatic vessel. Why not others: Delaying symptomatic CEA beyond 2 weeks sharply erodes stroke-prevention benefit. Simultaneous bilateral carotid intervention carries high hyperperfusion/baroreceptor morbidity."
+  },
+  {
+    "id": 16,
+    "topic": "Secondary Stroke Prevention: LDL-C & Chronic BP Targets",
+    "stem": "A 63-year-old woman returns to clinic 6 weeks after an atherosclerotic non-cardioembolic ischemic stroke. She is taking aspirin 81 mg daily, atorvastatin 80 mg daily, and perindopril 8 mg daily. Her neurological recovery is excellent (mRS 1). Today's clinic vitals and fasting lipid panel are reviewed.\n\nVitals & Labs: BP 144/88 mmHg | Fasting LDL-C 92 mg/dL | HDL-C 48 mg/dL | Triglycerides 122 mg/dL | ALT normal | No myalgias\n\nAccording to AHA/ASA secondary stroke prevention guidelines (SPARCL, Treat Stroke to Target, PROGRESS), which of the following adjustments is most appropriate?",
+    "options": [
+      "A. Continue current regimen unchanged because LDL-C <100 mg/dL and BP <150/90 mmHg are optimal post-stroke",
+      "B. Add ezetimibe 10 mg daily (and PCSK9 inhibitor if needed) to achieve LDL-C <70 mg/dL, AND add a thiazide-like diuretic (e.g., indapamide/chlorthalidone) to target BP <130/80 mmHg",
+      "C. Stop atorvastatin 80 mg because SPARCL showed statins double fatal intracerebral hemorrhage in all stroke patients",
+      "D. Switch aspirin to clopidogrel + aspirin long-term DAPT indefinitely",
+      "E. Add omega-3 fish oil supplements instead of ezetimibe"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: SPARCL / Treat Stroke to Target [TST] / PROGRESS). In atherosclerotic ischemic stroke/TIA on maximally tolerated high-intensity statin (SPARCL), the Class 1, LOE A LDL-C target is <70 mg/dL—established by Treat Stroke to Target (TST, NEJM 2020), where titrating statin + ezetimibe to LDL-C <70 (mean 65) vs 90-110 reduced major CV events by 22% (HR 0.78, p=0.04) without excess ICH (ESC targets <55 mg/dL). For chronic BP beyond 48-72h post-stroke, target <130/80 mmHg (Class 1, LOE A): PROGRESS proved ACEi + thiazide-like diuretic (perindopril + indapamide) reduced recurrent stroke by 43%. Why not others: Leaving LDL-C at 92 mg/dL and BP at 144/88 mmHg leaves high residual stroke risk. In SPARCL, overall stroke fell 16% and ischemic stroke fell 22% with atorvastatin 80 mg."
+  },
+  {
+    "id": 17,
+    "topic": "Early DOAC Initiation Post-Stroke in Atrial Fibrillation (ELAN / OPTIMAS)",
+    "stem": "A 74-year-old woman with newly detected persistent atrial fibrillation (CHA2DS2-VASc 6) is admitted with a moderate-sized right cortical MCA branch ischemic stroke (NIHSS 7, infarct diameter ~3 cm). She did not receive IV thrombolysis. Repeat head CT at 36 hours shows a well-demarcated moderate ischemic infarct with NO hemorrhagic transformation. She has normal renal function and stable blood pressure.\n\nClinical & Imaging: Age 74 | Newly diagnosed AFib | NIHSS 7 (moderate cortical infarct) | 36h CT: No hemorrhagic transformation | CrCl 76 mL/min\n\nBased on the ELAN (NEJM 2023) and OPTIMAS (Lancet 2024) randomized trials, when and with what agent should oral anticoagulation be initiated?",
+    "options": [
+      "A. Delay oral anticoagulation for 14 full days to avoid hemorrhagic transformation, bridging with IV heparin",
+      "B. Initiate a Direct Oral Anticoagulant (DOAC, e.g., apixaban 5 mg BID) early—within 48 hours to 4 days of stroke onset—without heparin bridging",
+      "C. Start warfarin monotherapy today and avoid DOACs because warfarin has lower intracranial hemorrhage",
+      "D. Give aspirin 81 mg daily indefinitely instead of anticoagulation because her stroke was moderate-sized",
+      "E. Delay DOAC initiation for 30 days until repeat brain MRI shows gliosis"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: ELAN / OPTIMAS / TIMING / ARISTOTLE). Modern RCTs have dismantled the legacy rigid '1-3-6-12 day' waiting rule. In ELAN (NEJM 2023, N=2,013), early DOAC initiation (<=48 hours for minor/moderate stroke; Day 6-7 for major stroke) lowered 30-day recurrent ischemic stroke (1.4% vs 2.5%) with only 0.2% sICH in both arms. OPTIMAS (Lancet 2024, N=3,621) confirmed early DOAC initiation (<=4 days across all severities) was non-inferior to 7-14 days with 0.6% vs 0.7% sICH. DOACs are Class 1, LOE A over warfarin (halving ICH in ARISTOTLE/RE-LY), and parenteral heparin bridging is avoided. Why not others: Heparin bridging increases sICH without reducing stroke. Delaying DOAC 14-30 days exposes AFib patients to high early recurrent cardioembolic stroke risk (~3-5% in the first 2 weeks)."
+  },
+  {
+    "id": 18,
+    "topic": "ESUS, Atrial Cardiopathy & Prolonged Rhythm Monitoring",
+    "stem": "A 67-year-old man is evaluated 10 days after an Embolic Stroke of Undetermined Source (ESUS: non-lacunar left parietal cortical infarct on MRI). Comprehensive workup shows no >=50% carotid or intracranial stenosis, normal transthoracic/transesophageal echo without PFO or LV thrombus, and no atrial fibrillation on 72-hour inpatient telemetry. However, his ECG shows an elevated P-wave terminal force in V1 (>5,000 uV·ms) and NT-proBNP is 310 pg/mL (criteria for 'atrial cardiopathy').\n\nClinical & Diagnostics: Age 67 | ESUS (non-lacunar cortical infarct) | No AFib on 72h telemetry | No >=50% stenosis | No PFO | Atrial cardiopathy markers present\n\nWhich of the following antithrombotic and diagnostic strategies is most strongly supported by NAVIGATE ESUS, ARCADIA, and CRYSTAL AF?",
+    "options": [
+      "A. Start empiric apixaban 5 mg twice daily because ARCADIA proved DOACs outperform aspirin when atrial cardiopathy is present",
+      "B. Start empiric rivaroxaban 15 mg daily because NAVIGATE ESUS reduced recurrent embolic stroke",
+      "C. Continue antiplatelet therapy (do NOT give empiric DOAC—Class 3: No Benefit / Harm) AND pursue prolonged cardiac rhythm monitoring (e.g., implantable loop recorder, Class 2a) to detect occult AFib",
+      "D. Start empiric warfarin (INR 2.0-3.0) for 6 months",
+      "E. Stop all antithrombotic therapy until atrial fibrillation is documented"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: NAVIGATE ESUS / RE-SPECT ESUS / ARCADIA / ATTICUS / CRYSTAL AF). Empiric oral anticoagulation in ESUS without documented atrial fibrillation is strictly Class 3: No Benefit / Harm (LOE A). NAVIGATE ESUS (rivaroxaban: HR 1.07 stroke, HR 2.72 major bleed, 4x ICH) and RE-SPECT ESUS (dabigatran: neutral) proved empiric DOACs fail in unselected ESUS, and ARCADIA (JAMA 2024) + ATTICUS (2024) proved empiric apixaban ALSO failed to reduce stroke even when atrial cardiopathy biomarkers were present (HR 1.00, p=0.99). Treat with antiplatelet therapy and arrange prolonged rhythm monitoring (ILR, Class 2a; CRYSTAL AF detected AFib 6-7x more often: 12.4% at 1y, 30% at 3y). Why not others: Starting apixaban, rivaroxaban, or warfarin without documented AFib increases major hemorrhage and ICH without reducing recurrent stroke."
+  },
+  {
+    "id": 19,
+    "topic": "Cryptogenic Stroke & High-Risk PFO Closure",
+    "stem": "A 43-year-old woman with no hypertension, diabetes, smoking history, or hyperlipidemia suffers a sudden non-lacunar left insular cortical ischemic stroke (NIHSS 5, recovered to mRS 0). Thorough evaluation reveals completely normal intracranial and cervical MRA, negative hypercoagulable workup, and no atrial fibrillation on 30-day ambulatory rhythm monitoring. Transesophageal echocardiography with agitated saline demonstrates a Patent Foramen Ovale (PFO) with an associated atrial septal aneurysm and a large right-to-left shunt (>30 microbubbles).\n\nClinical & TEE: Age 43 | RoPE Score 9 | Non-lacunar cryptogenic stroke | No AFib, no atherosclerosis | TEE: PFO + Atrial Septal Aneurysm + Large R->L Shunt\n\nWhich of the following secondary prevention strategies is most strongly supported?",
+    "options": [
+      "A. Transcatheter PFO closure plus antiplatelet therapy (Class 1 / 2a)",
+      "B. Aspirin monotherapy alone because CLOSE and REDUCE showed no benefit of PFO closure",
+      "C. Lifelong warfarin (INR 2.0-3.0) without PFO closure",
+      "D. Empiric rivaroxaban 15 mg daily without PFO closure",
+      "E. Surgical open-heart patch repair of the PFO as first-line therapy"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: CLOSE / REDUCE / RESPECT / DEFENSE-PFO). In patients aged 18 to 60 years with a non-lacunar cryptogenic ischemic stroke, no alternative etiology after thorough workup, and a high-risk PFO (large right-to-left shunt or atrial septal aneurysm; high RoPE/PASCAL probability), transcatheter PFO closure plus antiplatelet therapy is strongly recommended (Class 1 / 2a). CLOSE (0% vs 6.0% stroke over 5.3y; HR 0.03), REDUCE (1.4% vs 5.4%; HR 0.23, NNT 28), RESPECT (HR 0.38 for undetermined stroke), and DEFENSE-PFO (0% vs 12.9%) proved dramatic durable stroke reduction. Why not others: Antiplatelet therapy alone carries substantially higher recurrent embolic stroke risk in young patients with high-risk PFOs. Open cardiac surgery is unnecessary given high procedural success and safety of transcatheter occluders."
+  },
+  {
+    "id": 20,
+    "topic": "Primary Stroke Prevention Guideline (2024 AHA/ASA)",
+    "stem": "A 72-year-old man with type 2 diabetes, obesity (BMI 33 kg/m²), and hypertension (BP 146/86 mmHg)—but NO history of stroke, TIA, or cardiovascular disease—presents for primary stroke prevention counseling. He asks about starting daily low-dose aspirin 81 mg 'just in case,' and also asks about newer therapies shown to prevent stroke.\n\nVitals & Labs: Age 72 | Primary Prevention (NO prior CVD/stroke) | T2DM + Obesity (BMI 33) | BP 146/86 mmHg | HbA1c 7.9%\n\nWhich of the following combinations accurately reflects the 2024 AHA/ASA Primary Stroke Prevention Guideline?",
+    "options": [
+      "A. Start daily aspirin 81 mg for primary stroke prevention (Class 1), and target BP <150/90 mmHg",
+      "B. Avoid routine primary-prevention aspirin in adults aged >=70 years (Class 3: Harm, ASPREE); instead intensify BP control (<130/80 mmHg, BPROAD), initiate a GLP-1 receptor agonist (Class 1, A—SUSTAIN-6/REWIND/SELECT), and recommend a Mediterranean diet (PREDIMED)",
+      "C. Start oral asundexian 50 mg daily for primary stroke prevention because OCEANIC-STROKE enrolled healthy primary-prevention patients",
+      "D. Perform prophylactic carotid endarterectomy if screening ultrasound detects an asymptomatic 65% carotid plaque",
+      "E. Start low-dose rivaroxaban 2.5 mg twice daily for primary prevention"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2024 AHA/ASA Primary Stroke Prevention Guideline / ASPREE / BPROAD / SUSTAIN-6 / PREDIMED). The 2024 AHA/ASA Primary Prevention of Stroke guideline establishes four core pillars: (1) Intensive BP control <130/80 mmHg (Class 1, A—SPRINT, ESPRIT, BPROAD [21% lower stroke in T2DM]); (2) GLP-1 receptor agonists (semaglutide/dulaglutide) in T2DM or obesity with high CV risk (Class 1, A—SUSTAIN-6 [39% lower stroke], REWIND [24% lower], SELECT); (3) Mediterranean diet supplemented with extra-virgin olive oil or nuts (Class 1, A—PREDIMED [~39% lower stroke]); and (4) Class 3: Harm against routine primary-prevention aspirin in adults aged >=70 years (ASPREE: 38% higher major hemorrhage and 50% higher ICH without stroke benefit). Why not others: OCEANIC-STROKE is a secondary prevention trial in acute non-cardioembolic stroke/TIA, not primary prevention. Uncomplicated asymptomatic carotid stenosis is managed with OMT first."
+  },
+  {
+    "id": 21,
+    "topic": "Acute LVO Stroke in Recent Factor Xa Inhibitor (DOAC) User",
+    "stem": "A 71-year-old man with persistent atrial fibrillation taking apixaban 5 mg twice daily (last dose taken 5 hours ago, confirmed by his spouse) arrives at a Comprehensive Stroke Center 90 minutes after sudden onset of right hemiplegia and global aphasia (NIHSS 17). Noncontrast head CT excludes hemorrhage (ASPECTS 9), and CTA reveals an acute proximal left M1 occlusion. Quantitative anti-Xa activity assay is not available STAT.\n\nVitals & Imaging: LKW 90 min | Last apixaban dose 5 hrs ago | NIHSS 17 | BP 154/82 mmHg | NCCT: No ICH, ASPECTS 9 | CTA: Left M1 occlusion\n\nWhich of the following acute reperfusion strategies is MOST appropriate?",
+    "options": [
+      "A. Administer IV 4-factor prothrombin complex concentrate (4F-PCC) to reverse apixaban, then administer IV tenecteplase",
+      "B. Withhold IV thrombolysis due to recent therapeutic apixaban ingestion (<48 hours without confirmed normal anti-Xa activity) and proceed directly to emergent Endovascular Thrombectomy (EVT)",
+      "C. Administer IV andexanet alfa followed immediately by IV alteplase 0.9 mg/kg",
+      "D. Administer standard IV tenecteplase 0.25 mg/kg without reversal because apixaban carries zero excess thrombolytic ICH risk",
+      "E. Withhold BOTH IV thrombolysis and mechanical thrombectomy until 48 hours after the last apixaban dose"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2026 AHA/ASA AIS Guideline — DOAC Reperfusion Rules). In patients who have taken a Factor Xa inhibitor (apixaban, rivaroxaban, edoxaban) within the preceding 48 hours without STAT calibrated anti-Xa testing confirming negligible drug activity, routine IV thrombolysis is contraindicated due to hemorrhage risk. Crucially, recent DOAC use is NOT a contraindication to mechanical thrombectomy—proceed directly to emergent EVT (Class 1) for the left M1 occlusion. Why not others: Reversing Factor Xa inhibitors with 4F-PCC (A) to 'enable' IV thrombolysis is NOT recommended due to prothrombotic rebound and unvalidated safety. Andexanet alfa (C) was withdrawn from the U.S. market in December 2025 due to excess thromboembolism/mortality and was never approved to enable IVT. (Contrast: For DABIGATRAN users without an LVO, IV idarucizumab reversal prior to IVT is a reasonable option.) Withholding EVT (E) denies life-saving reperfusion."
+  },
+  {
+    "id": 22,
+    "topic": "Symptomatic Intracerebral Hemorrhage (sICH) Post-IV Thrombolysis",
+    "stem": "A 70-year-old man (weight 80 kg) receives IV alteplase 0.9 mg/kg for a left MCA ischemic stroke (NIHSS 11). Forty minutes into the infusion, he develops an abrupt severe headache, projectile vomiting, a sudden blood pressure surge to 206/114 mmHg, and acute decline in alertness with a new dilated left pupil. The alteplase infusion is stopped immediately, and an emergent noncontrast head CT reveals a 28-mL left frontoparietal intraparenchymal hemorrhage with intraventricular extension.\n\nVitals & Labs: BP 206/114 mmHg | HR 64/min | Stat CBC, fibrinogen, PT/INR, aPTT, and type & cross sent\n\nAlongside emergent neurosurgical consultation and blood pressure control, which targeted hemostatic reversal regimen is MOST appropriate?",
+    "options": [
+      "A. IV protamine sulfate 50 mg and IV vitamin K 10 mg",
+      "B. IV idarucizumab 5 g single bolus",
+      "C. IV cryoprecipitate (10 units infused over 10-30 min, targeting fibrinogen >=150-200 mg/dL) plus an antifibrinolytic agent (IV tranexamic acid 1,000 mg over 10 min or IV aminocaproic acid)",
+      "D. Fresh frozen plasma (2 units) monotherapy without cryoprecipitate",
+      "E. IV desmopressin (DDAVP) 0.3 ug/kg monotherapy"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: AHA/ASA Thrombolysis-Associated sICH Protocol). Symptomatic intracranial hemorrhage occurring during or within 24 hours of IV thrombolysis (alteplase or tenecteplase) is driven by systemic plasminogen activation and severe hypofibrinogenemia. Immediate protocol: (1) stop any ongoing thrombolytic infusion; (2) obtain stat noncontrast CT and stat labs (fibrinogen, CBC, PT/INR, aPTT, type & cross); (3) administer IV cryoprecipitate (10 units, repeating if fibrinogen remains <150-200 mg/dL; or fibrinogen concentrate) to rapidly restore fibrinogen, PLUS an antifibrinolytic—IV tranexamic acid 1,000 mg over 10 min (or IV aminocaproic acid 4-5 g over 1h)—to halt ongoing fibrinolysis; and (4) obtain emergent neurosurgery and hematology input with controlled BP management. Why not others: Protamine reverses heparin, vitamin K reverses warfarin (A), idarucizumab reverses dabigatran (B), FFP alone has inadequate fibrinogen concentration and excessive volume (D), and DDAVP addresses platelet dysfunction, not fibrinolysis (E)."
+  },
+  {
+    "id": 23,
+    "topic": "Thrombolysis-Associated Orolingual Angioedema",
+    "stem": "A 69-year-old woman with hypertension treated with lisinopril 20 mg daily receives IV tenecteplase 0.25 mg/kg for an acute right MCA ischemic stroke (NIHSS 10). Thirty-five minutes later, she develops rapidly progressive asymmetric swelling of the left side of her tongue and lower lip accompanied by a muffled voice and mild inspiratory stridor. She has no urticaria, hypotension, or wheezing.\n\nVitals: BP 156/86 mmHg | HR 96/min | RR 22/min | SpO2 96% on room air | Progressive posterior tongue swelling on exam\n\nWhich of the following is the MOST appropriate immediate management bundle?",
+    "options": [
+      "A. Prioritize early airway protection (awake fiberoptic intubation if swelling involves the posterior tongue/oropharynx or stridor progresses) AND administer IV methylprednisolone 125 mg, IV diphenhydramine 50 mg, and IV famotidine 20 mg (plus epinephrine or icatibant if refractory)",
+      "B. Observe expectantly for 2 hours because thrombolytic angioedema is self-limited and never threatens the airway",
+      "C. Administer IV cryoprecipitate 10 units immediately to reverse the angioedema",
+      "D. Perform immediate blind nasotracheal intubation without visualization",
+      "E. Administer IV labetalol and oral cetirizine alone"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: AHA/ASA Acute Stroke Thrombolysis Complication Protocol). Orolingual angioedema occurs in ~1-5% of patients receiving IV alteplase or tenecteplase, strongly associated with concurrent ACE inhibitor use (lisinopril) and insular/frontal cortex infarction (classically contralateral to the infarct). Plasmin-mediated bradykinin and complement generation drive rapid mucosal edema. Management requires: (1) immediate airway assessment with LOW threshold for early awake fiberoptic intubation if posterior tongue, floor of mouth, palate, or stridor is present (delaying intubation risks impossible crash airway); (2) discontinuing any ongoing thrombolytic/ACEi; and (3) IV methylprednisolone 125 mg, IV diphenhydramine 50 mg, and IV famotidine 20 mg—escalating to nebulized/IM epinephrine, icatibant (bradykinin B2 antagonist), or C1-esterase inhibitor if swelling progresses. Why not others: Blind nasotracheal intubation risks severe epistaxis/airway hemorrhage after thrombolysis (D), cryoprecipitate treats sICH not angioedema (C), and passive observation with stridor risks fatal airway obstruction (B)."
+  },
+  {
+    "id": 24,
+    "topic": "Permissive Hypertension in Non-Reperfused Acute Ischemic Stroke",
+    "stem": "A 74-year-old man with poorly controlled hypertension presents 9 hours after waking with pure motor hemiparesis of the right arm and leg (NIHSS 5). Noncontrast head CT shows no hemorrhage, CTA shows patent intracranial and cervical large vessels (no LVO), and brain MRI confirms a small acute left internal capsule lacunar infarct. He is ineligible for both IV thrombolysis and mechanical thrombectomy. He has no chest pain, acute heart failure, aortic dissection, or acute kidney injury.\n\nVitals & Labs: BP 208/108 mmHg (confirmed on repeat check) | HR 78/min | SpO2 98% RA | ECG: LVH without ischemia | Troponin negative | Cr 1.0 mg/dL\n\nWhich of the following blood pressure management strategies is MOST appropriate during the first 24-48 hours?",
+    "options": [
+      "A. Start an IV nicardipine infusion immediately to lower BP to <140/90 mmHg within 2 hours",
+      "B. Maintain permissive hypertension—withhold acute antihypertensive therapy unless BP reaches >=220/120 mmHg (and if >=220/120 mmHg, lower by only ~15% over the first 24 hours)",
+      "C. Restart all three of his home oral antihypertensives immediately in the ED to achieve BP <130/80 mmHg",
+      "D. Administer IV hydralazine 20 mg every 2 hours to maintain BP <160/100 mmHg",
+      "E. Administer sublingual nifedipine 10 mg for rapid blood pressure reduction"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2026 AHA/ASA AIS Guideline / CATIS / SCAST / COSSACS). In acute ischemic stroke patients who do NOT receive IV thrombolysis or mechanical thrombectomy and have no comorbid hypertensive emergency (aortic dissection, acute MI, acute pulmonary edema, preeclampsia), cerebral autoregulation in the ischemic penumbra is impaired and perfusion depends directly on systemic MAP. Maintaining permissive hypertension up to 220/120 mmHg for the first 24-48 hours is Class 1 (if BP >=220/120, reduce cautiously by only ~15% over 24h; initiate/resume chronic BP therapy once neurologically stable after 24-72h). Why not others: Early aggressive BP lowering in non-reperfused AIS failed to improve outcomes in CATIS and SCAST and risks watershed infarct expansion (A, C, D). Sublingual nifedipine causes unpredictable precipitous hypotension and cerebral ischemia (E)."
+  },
+  {
+    "id": 25,
+    "topic": "Extracranial Carotid Artery Dissection & Horner Syndrome",
+    "stem": "A 39-year-old previously healthy man presents 14 hours after developing acute left-sided arm weakness and slurred speech (NIHSS 4). For the past 2 days following vigorous chiropractic cervical manipulation, he has had severe throbbing right-sided neck pain and headache. Examination reveals mild right eyelid ptosis and right miosis (Horner syndrome) alongside left upper-extremity pronator drift. Brain MRI confirms small right MCA watershed infarcts; CTA demonstrates a tapered 'flame-shaped' narrowing with an intimal flap and non-occlusive mural thrombus in the right extracranial internal carotid artery (no intracranial LVO).\n\nVitals & Imaging: LKW 14 hrs | Age 39 | Right Horner syndrome | CTA: Right extracranial ICA dissection (no intracranial LVO) | BP 136/80 mmHg\n\nWhich of the following is the MOST appropriate antithrombotic and vascular management?",
+    "options": [
+      "A. Perform immediate emergent endovascular stenting of the right extracranial ICA dissection",
+      "B. Withhold all antithrombotic therapy for 14 days because anticoagulants and antiplatelets expand the intramural hematoma",
+      "C. Initiate antithrombotic therapy for 3-6 months—using either antiplatelet therapy (e.g., aspirin or short-term DAPT) or anticoagulation—and reserve endovascular stenting strictly for recurrent ischemic events despite medical therapy",
+      "D. Administer IV alteplase 0.9 mg/kg immediately despite the 14-hour presentation",
+      "E. Perform emergent surgical carotid endarterectomy tomorrow"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: CADISS / TREAT-CAD / AHA Cervical Artery Dissection Statement). Unilateral neck/head pain + ipsilateral Horner syndrome (oculosympathetic fiber stretch along the carotid sheath) + contralateral hemispheric ischemia after cervical trauma/manipulation is classic for extracranial internal carotid artery dissection. Because stroke occurs mainly via artery-to-artery thromboembolism from the intimal tear, antithrombotic therapy for 3-6 months is Class 1 (until vessel healing/remodeling on follow-up CTA/MRA). Both CADISS (Lancet Neurol 2015) and TREAT-CAD (Lancet Neurol 2021) demonstrated very low recurrent stroke rates (~2-3%) with either antiplatelet therapy (aspirin or short-term DAPT) or anticoagulation (heparin/warfarin/DOAC), supporting individualized choice of either strategy (avoiding anticoagulation only if intracranial dissection/SAH is present). Why not others: Routine stenting (A) and CEA (E) carry high procedural morbidity and are reserved for refractory recurrent ischemia despite medical therapy. Withholding antithrombotics (B) exposes him to high early thromboembolic stroke risk, and IVT is outside window (D)."
+  },
+  {
+    "id": 26,
+    "topic": "Cerebral Venous Sinus Thrombosis (CVST) with Hemorrhagic Infarction",
+    "stem": "A 31-year-old woman who is 12 days postpartum presents to the emergency department with 4 days of progressively severe diffuse headache, nausea, a witnessed focal-to-bilateral tonic-clonic seizure, and persistent right arm weakness. Funduscopic examination shows bilateral optic disc edema. Noncontrast head CT shows a hyperdense superior sagittal sinus and a 2.5-cm left high-parietal hemorrhagic venous infarction. Emergent CT venography confirms extensive thrombosis of the superior sagittal and left transverse venous sinuses.\n\nVitals & Labs: BP 134/78 mmHg | HR 92/min | Platelets 240,000/uL | Normal INR/aPTT | CTV: Extensive CVST + left parietal hemorrhagic venous infarct\n\nWhich of the following is the MOST appropriate definitive medical therapy?",
+    "options": [
+      "A. Initiate full-dose therapeutic parenteral anticoagulation (subcutaneous LMWH or continuous IV unfractionated heparin) immediately—despite the presence of hemorrhagic venous infarction—followed by oral anticoagulation",
+      "B. Strictly withhold all anticoagulation for 14 days because intracerebral hemorrhage is an absolute contraindication to heparin in CVST",
+      "C. Administer oral aspirin 325 mg daily plus clopidogrel 75 mg daily instead of anticoagulation",
+      "D. Administer IV acetazolamide and dexamethasone as standalone therapy without anticoagulation",
+      "E. Perform immediate craniotomy for hematoma evacuation without initiating anticoagulation"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: 2024 AHA/ASA CVST Scientific Statement / RE-SPECT CVT). A classic ABIM board trap: in Cerebral Venous Sinus Thrombosis (CVST), parenchymal hemorrhage results from severe venous outflow obstruction and elevated capillary hydrostatic pressure. Consequently, immediate FULL-DOSE therapeutic anticoagulation (LMWH preferred over UFH unless imminent neurosurgery/severe CKD is anticipated) is a Class 1 recommendation EVEN IN THE PRESENCE OF HEMORRHAGIC VENOUS INFARCTION, because halting thrombus propagation restores venous drainage and reduces mortality and disability (followed by 3-12 months of oral VKA or DOAC—avoiding DOACs while breastfeeding or in APS). Why not others: Withholding anticoagulation (B) or substituting antiplatelets (C) allows catastrophic venous thrombosis progression and herniation. Routine steroids are avoided (D), and decompressive surgery (E) is reserved only for impending herniation/mass effect alongside anticoagulation."
+  },
+  {
+    "id": 27,
+    "topic": "Acute Cerebellar Infarction with Edema & Hydrocephalus",
+    "stem": "A 67-year-old man admitted 36 hours ago with an acute large left PICA/SCA cerebellar infarction (ineligible for IVT/EVT) develops worsening drowsiness, new bilateral sixth nerve palsies, vomiting, and bradycardia (HR 50/min). Repeat noncontrast head CT reveals marked left cerebellar swelling with effacement of the fourth ventricle, brainstem compression, and acute enlargement of the temporal horns of the lateral ventricles (acute obstructive hydrocephalus).\n\nVitals & Exam: BP 178/94 mmHg | HR 50/min | GCS dropped from 15 to 10 | CT: Mass-effect cerebellar edema + 4th ventricle effacement + acute hydrocephalus\n\nWhich of the following is the MOST appropriate definitive intervention?",
+    "options": [
+      "A. Administer high-dose IV dexamethasone 10 mg bolus followed by 4 mg every 6 hours",
+      "B. Urgent suboccipital decompressive craniectomy with dural expansion (accompanied by external ventricular drainage [EVD] for hydrocephalus as indicated)",
+      "C. Place an external ventricular drain (EVD) alone while strictly avoiding posterior fossa surgical decompression",
+      "D. Perform urgent lumbar puncture to relieve elevated intracranial pressure",
+      "E. Lower blood pressure rapidly to <120/80 mmHg with IV nicardipine"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: AHA/ASA Acute Ischemic Stroke & Cerebellar Swelling Guidelines). Large territorial cerebellar infarcts peak in cytotoxic edema at 24-72 hours; because the posterior fossa is tightly confined by the tentorium and skull base, swelling rapidly compresses the brainstem and obstructs the fourth ventricle, causing lethal obstructive hydrocephalus and tonsillar herniation. Urgent SUBOCCIPITAL DECOMPRESSIVE CRANIECTOMY (with EVD placement for hydrocephalus) is a Class 1, life-saving intervention—often yielding far better functional recovery than supratentorial hemicraniectomy if performed before irreversible brainstem injury. Why not others: EVD alone without surgical readiness for decompression risks catastrophic upward transtentorial herniation (C). Lumbar puncture is strictly contraindicated and lethal in posterior fossa mass effect (D). Corticosteroids do not treat cytotoxic ischemic edema (A), and aggressive BP lowering worsens cerebral perfusion pressure during Cushing response (E)."
+  },
+  {
+    "id": 28,
+    "topic": "Acute Stroke Unit Care: Dysphagia Screening & VTE Prophylaxis",
+    "stem": "A 72-year-old woman is admitted to the stroke unit 5 hours after a moderate right MCA ischemic stroke (NIHSS 9; did not receive IV thrombolysis or EVT). She has left hemiplegia and mild dysarthria, is awake and alert, and asks for a glass of water and her home lisinopril. She is currently immobile in bed. Noncontrast head CT excludes hemorrhage.\n\nVitals: BP 164/88 mmHg | HR 78/min | SpO2 97% RA | Immobile | No formal swallow evaluation performed yet\n\nWhich of the following acute stroke unit order sets is MOST aligned with AHA/ASA Class 1 guidelines?",
+    "options": [
+      "A. Allow small sips of water to test swallowing informally, apply thigh-length graduated elastic compression stockings, and restart oral lisinopril now",
+      "B. Start oral aspirin 325 mg immediately by mouth before swallow screening and place a prophylactic IVC filter",
+      "C. Keep strictly NPO (including water and oral medications; give aspirin rectally/via NG tube if delayed) until a validated dysphagia screen is passed, AND initiate intermittent pneumatic compression (IPC) sleeves for DVT prophylaxis",
+      "D. Start therapeutic-dose IV unfractionated heparin for routine DVT prophylaxis",
+      "E. Allow full oral diet immediately because dysarthria does not correlate with aspiration"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: 2026 AHA/ASA AIS Guideline / CLOTS 1 / CLOTS 3). Two high-yield Class 1 stroke-unit mandates are tested here: (1) Keep every acute stroke patient strictly NPO (no food, water, or oral pills—use rectal aspirin or enteral tube if screening is delayed) until a formal validated dysphagia screen is passed, dramatically cutting aspiration pneumonia and mortality (A, B, E); and (2) For immobile stroke patients, apply Intermittent Pneumatic Compression (IPC) devices on top of routine care (CLOTS 3: reduced proximal DVT from 12.1% to 8.5% and improved 6-month survival). Crucially, graduated elastic compression stockings (A) are Class 3: Harm (CLOTS 1 showed zero DVT reduction with 4x more skin ulcers/necrosis). Therapeutic heparin (D) increases sICH without net benefit in acute ischemic stroke."
+  },
+  {
+    "id": 29,
+    "topic": "Brainstem Stroke Localization: Lateral Medullary (Wallenberg) Syndrome",
+    "stem": "A 58-year-old man with hypertension and diabetes presents with abrupt-onset severe vertigo, intractable hiccups, nausea, hoarseness, and inability to swallow liquids. Neurologic examination shows normal 5/5 strength in all four extremities, left-sided ptosis and miosis (Horner syndrome), decreased pinprick and temperature sensation over the LEFT face and RIGHT arm/trunk/leg, diminished left gag reflex with rightward uvular deviation, and severe left limb dysmetria on finger-to-nose testing.\n\nVitals: BP 168/92 mmHg | HR 82/min | Alert and oriented | Severe dysphagia with pooling secretions\n\nWhich anatomic structure and vascular territory are MOST likely occluded?",
+    "options": [
+      "A. Left lateral medulla — left vertebral artery or posterior inferior cerebellar artery (PICA)",
+      "B. Right lateral medulla — right posterior inferior cerebellar artery (PICA)",
+      "C. Left medial medulla — left anterior spinal artery",
+      "D. Left lateral pons — left anterior inferior cerebellar artery (AICA)",
+      "E. Left midbrain cerebral peduncle — left posterior cerebral artery (PCA)"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: Lateral Medullary / Wallenberg Syndrome). This textbook 'crossed sensory' constellation—ipsilateral (left) facial pain/temp loss (spinal trigeminal nucleus/tract) + contralateral (right) body pain/temp loss (spinothalamic tract) + ipsilateral Horner syndrome (descending sympathetic fibers) + ipsilateral limb ataxia (inferior cerebellar peduncle) + severe dysphagia/hoarseness/diminished gag (nucleus ambiguus—unique to the medulla!) + vertigo/nystagmus (vestibular nuclei) with SPARED motor strength (pyramids untouched)—localizes strictly to the LEFT lateral medulla, most commonly from left vertebral artery (often dissection or atherosclerosis) or PICA occlusion. Why not others: Right lateral medulla (B) would cause right facial/left body deficits; medial medulla (C) causes contralateral hemiparesis + ipsilateral tongue deviation (CN XII); lateral pons/AICA (D) causes ipsilateral facial paralysis (CN VII) and hearing loss (CN VIII) without dysphagia/hoarseness; midbrain/PCA (E, Weber) causes ipsilateral CN III palsy + contralateral hemiparesis."
+  },
+  {
+    "id": 30,
+    "topic": "Post-Stroke Class 3 Traps: Seizure Prophylaxis, Fluoxetine & Mobilization",
+    "stem": "A 68-year-old man is on hospital day 3 in the stroke unit following a moderate left cortical MCA ischemic stroke (NIHSS 8, right arm weakness and mild expressive aphasia). He has had NO clinical or electrographic seizures, his mood and affect are euthymic without depressive symptoms, and his hemodynamics are stable. His family asks whether starting prophylactic levetiracetam will prevent post-stroke epilepsy and whether routine fluoxetine will speed his motor recovery.\n\nClinical Status: Hospital Day 3 | Moderate left MCA stroke | No seizures | No depression | Stable vitals\n\nWhich of the following recommendations BEST reflects AHA/ASA guidelines and large randomized stroke trials?",
+    "options": [
+      "A. Start prophylactic levetiracetam 500 mg twice daily for 30 days to prevent late post-stroke epilepsy",
+      "B. Start routine fluoxetine 20 mg daily for 6 months because FOCUS, AFFINITY, and EFFECTS proved it doubles functional independence in non-depressed stroke patients",
+      "C. Start BOTH prophylactic levetiracetam and routine fluoxetine while delaying all physical therapy for 14 days",
+      "D. Avoid prophylactic antiseizure medications (Class 3: No Benefit), avoid routine fluoxetine for motor recovery in non-depressed patients (Class 3: No Benefit — FOCUS/AFFINITY/EFFECTS), and initiate structured multidisciplinary rehabilitation (avoiding very-early high-intensity mobilization <24h per AVERT)",
+      "E. Initiate ultra-high-dose out-of-bed physical therapy within 6 hours of stroke onset for all ischemic strokes"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: FOCUS / AFFINITY / EFFECTS / AVERT / AHA/ASA Post-Stroke Care Guidelines). Three major ABIM Class 3 pitfalls are consolidated here: (1) Prophylactic antiseizure drugs (e.g., levetiracetam, phenytoin) are NOT recommended in ischemic stroke patients who have not had seizures (Class 3: No Benefit/Harm; A, C); (2) Routine SSRI therapy (fluoxetine) to enhance motor recovery in non-depressed stroke patients is Class 3: No Benefit—three large RCTs (FOCUS, AFFINITY, EFFECTS; total N>5,900) proved zero improvement in 6-month mRS while significantly increasing bone fractures and hyponatremia (B; reserve SSRIs specifically for diagnosed post-stroke depression); and (3) While organized multidisciplinary stroke-unit rehab is Class 1, very-early high-dose out-of-bed mobilization (<24h) WORSENED 3-month favorable outcome in AVERT (mRS 0-2: 46% vs 50%, p=0.004; Class 3: Harm, E)."
+  }
+]
