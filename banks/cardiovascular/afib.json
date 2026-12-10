@@ -278,5 +278,146 @@
     ],
     "answer": 1,
     "rationale": "Correct: B. Current published 2023/2024 ACC/AHA (PMID: 38033089) and 2024 ESC (PMID: 39210723) guidelines require >=3 months OAC after ANY AF ablation (including PFA, C) and recommend deciding long-term OAC strictly by stroke risk score rather than symptom-free status (A). In the horizon landscape, ALONE-AF (JAMA 2025, PMID: 40886309) and OCEAN (NEJM 2026, PMID: 41211931) demonstrated very low stroke rates and reduced bleeding when withdrawing OAC in selected, monitored, recurrence-free lower-risk patients >=1 yr post-ablation—findings expected to inform upcoming focused updates. Meanwhile, CLOSURE-AF (NEJM 2026, PMID: 41849741) was NEGATIVE for LAAO noninferiority in frail high-risk patients (D), and OCEANIC-AF (NEJM 2025, PMID: 39225267) halted asundexian early for inferiority to apixaban (E)."
+  },
+  {
+    "id": 21,
+    "topic": "Pre-Excited Atrial Fibrillation (WPW Syndrome)",
+    "stem": "A 28-year-old man with no structural heart disease presents to the emergency department with 30 minutes of sudden palpitations and mild lightheadedness. A 12-lead ECG reveals an irregularly irregular wide-complex tachycardia at 220–260 beats/min with beat-to-beat variation in QRS width and morphology (classic pre-excited atrial fibrillation via an overt accessory pathway). He is awake, alert, and denies chest pain or dyspnea.\n\nVitals: BP 114/72 mmHg | HR 235/min | SpO2 98% on room air | Clear lungs | Normal mental status\n\nWhich of the following is the MOST appropriate immediate pharmacologic or electrical management?",
+    "options": [
+      "A. Administer IV diltiazem 20 mg bolus to slow ventricular conduction",
+      "B. Administer IV amiodarone 150 mg bolus over 10 minutes",
+      "C. Administer IV adenosine 6 mg rapid push followed by IV metoprolol 5 mg",
+      "D. Administer IV procainamide (or IV ibutilide)—or perform synchronized electrical cardioversion—strictly avoiding AV nodal blockers and IV amiodarone, followed by catheter ablation of the accessory pathway",
+      "E. Administer IV digoxin 0.5 mg loading dose"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: 2023/2024 ACC/AHA AF Guideline — Pre-Excited AF / WPW). An irregularly irregular, rapid, polymorphic wide-complex tachycardia (>200 bpm) in a young adult is pathognomonic for pre-excited AF conducting down an antegrade accessory pathway (WPW). If hemodynamically unstable, immediate synchronized DC cardioversion is Class 1. If hemodynamically stable, IV procainamide or IV ibutilide (Class 1; directly prolong accessory pathway refractoriness) or synchronized cardioversion is indicated, followed by Class 1 catheter ablation of the accessory pathway. Why not others: ALL AV nodal blockers—diltiazem, verapamil (A), beta-blockers, adenosine (C), digoxin (E)—AND IV amiodarone (B) carry a strict Class 3: Harm rating in pre-excited AF because blocking the AV node promotes unopposed, accelerated antegrade conduction down the accessory pathway, precipitating lethal ventricular fibrillation."
+  },
+  {
+    "id": 22,
+    "topic": "AF in Hypertrophic Cardiomyopathy (CHA2DS2-VASc Override)",
+    "stem": "A 41-year-old man with non-obstructive hypertrophic cardiomyopathy (asymmetric septal thickness 22 mm, LVEF 65%, mild left atrial enlargement) presents with two documented symptomatic episodes of paroxysmal atrial fibrillation lasting 6 hours each. He has no hypertension, diabetes, heart failure symptoms, vascular disease, or prior stroke (CHA2DS2-VASc score = 0). His renal function is normal (CrCl 112 mL/min).\n\nVitals & Labs: BP 118/72 mmHg | HR 74/min (sinus rhythm today) | CHA2DS2-VASc = 0 | CrCl 112 mL/min | No bleeding history\n\nWhich of the following stroke-prevention strategies is MOST appropriate per the 2023/2024 ACC/AHA AF and 2024 AHA/ACC HCM guidelines?",
+    "options": [
+      "A. Withhold oral anticoagulation because his CHA2DS2-VASc score is 0",
+      "B. Prescribe aspirin 81 mg daily until he turns 65 years old",
+      "C. Initiate lifelong oral anticoagulation—preferring a DOAC over warfarin—regardless of his CHA2DS2-VASc score of 0 (Class 1)",
+      "D. Anticoagulate only for 4 weeks after each paroxysmal AF episode and then stop",
+      "E. Perform immediate percutaneous LAA occlusion as first-line therapy instead of oral anticoagulation"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: 2023/2024 ACC/AHA AF Guideline / 2024 AHA/ACC HCM Guideline). Standard CHA2DS2-VASc scoring dramatically underestimates thromboembolic risk in hypertrophic cardiomyopathy (HCM) and cardiac amyloidosis, where severe atrial myopathy and stasis confer high annual stroke rates (~3–4%/yr) even in young patients with zero traditional risk factors. Consequently, both the ACC/AHA AF and 2024 HCM guidelines issue a Class 1 recommendation for lifelong oral anticoagulation (DOAC preferred over warfarin) in ALL patients with HCM and clinical AF, completely independent of the CHA2DS2-VASc score (A, B, D). Percutaneous LAAO is not first-line in OAC-eligible patients (E)."
+  },
+  {
+    "id": 23,
+    "topic": "Thyrotoxic Atrial Fibrillation",
+    "stem": "A 72-year-old woman with hypertension and type 2 diabetes mellitus (CHA2DS2-VASc score 4; ESC CHA2DS2-VA 3) presents with 3 weeks of palpitations, heat intolerance, tremor, and 5-kg weight loss. ECG shows atrial fibrillation with a ventricular rate of 126/min. Thyroid function tests confirm overt hyperthyroidism due to Graves disease (TSH <0.01 mIU/L, free T4 4.1 ng/dL). She is hemodynamically stable without heart failure.\n\nVitals & Labs: BP 142/78 mmHg | HR 126/min | SpO2 98% RA | TSH <0.01 mIU/L | Free T4 4.1 ng/dL | CrCl 68 mL/min\n\nWhich of the following management plans is MOST appropriate?",
+    "options": [
+      "A. Initiate a beta-blocker (e.g., propranolol or metoprolol) for rate control, start antithyroid therapy (methimazole), initiate a DOAC based on her CHA2DS2-VASc score of 4, and defer elective cardioversion until she is stably euthyroid",
+      "B. Withhold anticoagulation because hyperthyroidism is a reversible cause of AF that carries no cardioembolic stroke risk",
+      "C. Perform immediate electrical cardioversion today and start oral amiodarone 400 mg daily",
+      "D. Start oral diltiazem monotherapy and avoid beta-blockers in hyperthyroidism",
+      "E. Initiate aspirin 325 mg daily instead of a DOAC until TSH normalizes"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: 2023/2024 ACC/AHA AF Guideline — AF in Hyperthyroidism). In thyrotoxic AF: (1) Beta-blockers (e.g., propranolol, which also inhibits peripheral T4-to-T3 conversion, or metoprolol) are first-line Class 1 therapy for ventricular rate control and adrenergic symptom relief (D); (2) Oral anticoagulation is guided strictly by standard underlying thromboembolic risk factors (CHA2DS2-VASc >=2 in men / >=3 in women; here 4)—never withheld just because AF was precipitated by hyperthyroidism (B, E); and (3) Elective cardioversion or catheter ablation should be deferred until a euthyroid state is restored (~3–4 months), because AF recurrence is near-universal while thyrotoxic and ~60% spontaneously convert once euthyroid (C). Amiodarone delivers massive iodine loads that can worsen thyrotoxicosis (C)."
+  },
+  {
+    "id": 24,
+    "topic": "Amiodarone Pulmonary Toxicity",
+    "stem": "A 71-year-old man with ischemic cardiomyopathy (LVEF 38%) and persistent atrial fibrillation maintained on oral amiodarone 400 mg daily for the past 18 months presents with 6 weeks of progressive exertional dyspnea, nonproductive cough, malaise, and low-grade fever. Examination shows bibasilar dry inspiratory crackles without peripheral edema or elevated JVP. Pulmonary function tests demonstrate a 28% decline in DLCO compared with baseline. High-resolution chest CT reveals bilateral asymmetric ground-glass opacities and high-attenuation subpleural consolidations. Bronchoalveolar lavage excludes infection and demonstrates foamy macrophages.\n\nVitals & Labs: Temp 37.8°C | BP 124/74 mmHg | HR 68/min | SpO2 89% on room air | BNP 140 pg/mL (near baseline) | DLCO fell 28%\n\nWhich of the following is the MOST appropriate management?",
+    "options": [
+      "A. Reduce amiodarone from 400 mg to 200 mg daily and add oral azithromycin",
+      "B. Continue amiodarone 400 mg daily and administer IV furosemide 80 mg twice daily for heart failure",
+      "C. Discontinue amiodarone immediately (recognizing its prolonged 40- to 55-day tissue half-life) and initiate systemic corticosteroids (e.g., prednisone 0.5–1 mg/kg/day with a slow taper over 2–6 months)",
+      "D. Switch amiodarone immediately to oral flecainide 100 mg twice daily",
+      "E. Observe without discontinuing amiodarone because foamy macrophages are normal and benign"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: Amiodarone Organ Toxicity Surveillance & Management). Amiodarone-induced pulmonary toxicity (AIPT) is the most serious and potentially fatal complication of chronic amiodarone therapy (risk driven by cumulative dose, maintenance dose >=400 mg/day, older age, and preexisting lung disease). Classic clues include subacute dyspnea/dry cough, >15–20% fall in DLCO, bilateral ground-glass/high-attenuation infiltrates on HRCT, and exclusion of infection/CHF (foamy macrophages reflect phospholipidosis/exposure and support the diagnosis when combined with pneumonitis). Management requires immediate permanent discontinuation of amiodarone AND systemic corticosteroids (prednisone 0.5–1 mg/kg/day) tapered slowly over months due to amiodarone's massive tissue half-life (~40–55 days) preventing relapse. Why not others: Continuing or merely halving amiodarone risks fatal pulmonary fibrosis (A, B, E); flecainide is Class 3: Harm in ischemic cardiomyopathy/LVEF 38% (D)."
+  },
+  {
+    "id": 25,
+    "topic": "DOAC Drug-Drug Interactions: Strong CYP3A4 & P-gp Inducers",
+    "stem": "A 68-year-old man with persistent atrial fibrillation (CHA2DS2-VASc 4, CrCl 78 mL/min) stably anticoagulated on apixaban 5 mg twice daily is newly diagnosed with drug-susceptible active pulmonary tuberculosis. Infectious disease initiates standard 4-drug RIPE therapy including daily oral rifampin (a potent inducer of both CYP3A4 and P-glycoprotein).\n\nVitals & Labs: BP 128/76 mmHg | HR 74/min | CrCl 78 mL/min | Weight 74 kg | Normal baseline LFTs & INR\n\nWhich of the following anticoagulation adjustments is MOST appropriate while he is taking rifampin?",
+    "options": [
+      "A. Continue apixaban 5 mg twice daily unchanged because rifampin only interacts with warfarin",
+      "B. Switch apixaban to rivaroxaban 20 mg daily because rivaroxaban has no CYP3A4 or P-gp interaction",
+      "C. Switch apixaban to dabigatran 150 mg twice daily because dabigatran avoids P-gp induction",
+      "D. Discontinue apixaban (all DOACs are contraindicated/avoided with strong dual CYP3A4 + P-gp inducers like rifampin, carbamazepine, or phenytoin due to ~50–65% loss of drug exposure) and transition to warfarin with frequent INR monitoring (or therapeutic LMWH)",
+      "E. Double apixaban to 10 mg twice daily empirically for the full 6 months of tuberculosis therapy"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: 2023/2024 ACC/AHA AF Guideline & FDA DOAC Labeling — Drug-Drug Interactions). Strong combined CYP3A4 and P-gp INDUCERS—classically rifampin, carbamazepine, phenytoin, phenobarbital, and St. John's wort—slash circulating concentrations of ALL four DOACs by ~50–67% (all four DOACs are P-gp substrates, and apixaban/rivaroxaban are also CYP3A4 substrates; A, B, C), causing treatment failure and cardioembolic stroke. Empirically doubling DOAC doses is unvalidated and unsafe (E). Transition to warfarin (which can be titrated objectively via frequent INR monitoring—expecting higher dose requirements during rifampin induction and prompt dose reduction upon stopping rifampin) or weight-adjusted LMWH."
+  },
+  {
+    "id": 26,
+    "topic": "Atrial Fibrillation in Pregnancy",
+    "stem": "A 31-year-old woman at 26 weeks' gestation with known hypertrophic cardiomyopathy (non-obstructive, LVEF 62%) presents with new-onset persistent atrial fibrillation. She reports mild palpitations and fatigue but has no chest pain, syncope, or pulmonary edema, and fetal heart tracing is reassuring.\n\nVitals & Labs: BP 116/72 mmHg | HR 128/min | SpO2 98% on room air | CrCl 126 mL/min | Weight 74 kg | 26 weeks' gestation\n\nWhich of the following pharmacologic rate-control and anticoagulation regimens is SAFEST and most appropriate during pregnancy?",
+    "options": [
+      "A. Oral metoprolol (or digoxin) for rate control PLUS weight-adjusted subcutaneous low-molecular-weight heparin (enoxaparin) for anticoagulation",
+      "B. Oral atenolol 50 mg daily plus oral apixaban 5 mg twice daily",
+      "C. Oral amiodarone 200 mg daily plus warfarin (target INR 2.0–3.0)",
+      "D. Oral diltiazem plus oral rivaroxaban 20 mg daily",
+      "E. Oral sotalol plus aspirin 81 mg daily without anticoagulation"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: 2023/2024 ACC/AHA AF Guideline — AF in Pregnancy). In hemodynamically stable pregnant patients with AF requiring rate control and anticoagulation (here HCM mandates OAC regardless of age): (1) A beta-1 selective beta-blocker (metoprolol—specifically preferred over atenolol, which is associated with fetal intrauterine growth restriction [B]) and/or digoxin are first-line rate-control agents; and (2) Weight-adjusted therapeutic LMWH is the preferred anticoagulant throughout pregnancy because it does not cross the placenta. (Note: Synchronized electrical cardioversion is safe in pregnancy if hemodynamically unstable.) Why not others: DOACs (B, D) cross the placenta and are contraindicated in pregnancy; amiodarone (C) causes fetal hypothyroidism, goiter, and neurodevelopmental toxicity; warfarin carries fetal embryopathy/CNS hemorrhage risk; and aspirin alone fails to prevent HCM-AF stroke (E)."
+  },
+  {
+    "id": 27,
+    "topic": "Class IC Antiarrhythmic Proarrhythmia (1:1 Atrial Flutter)",
+    "stem": "A 56-year-old man with a structurally normal heart (LVEF 62%, normal coronary CT angiogram) and recurrent symptomatic paroxysmal atrial fibrillation was started on oral flecainide 100 mg twice daily 2 weeks ago without any concomitant AV nodal blocking medication. He presents to the emergency department with sudden rapid palpitations and dizziness. His 12-lead ECG reveals a regular, monomorphic wide-complex tachycardia at 228 beats/min (QRS duration 148 ms; baseline QRS 88 ms) with flutter waves visible in the inferior leads—diagnosed as flecainide-induced atrial flutter with 1:1 AV conduction.\n\nVitals: BP 112/70 mmHg | HR 228/min (regular) | SpO2 97% RA | Awake and conversant\n\nWhich preventive prescribing rule was violated, and what is a key safety rule when prescribing Class IC antiarrhythmic drugs (flecainide or propafenone)?",
+    "options": [
+      "A. Class IC drugs should always be combined with sotalol rather than beta-blockers",
+      "B. Class IC drugs can organize AF into slower atrial flutter (~200–240 bpm) permitting 1:1 AV conduction with use-dependent QRS widening; therefore, they MUST always be co-prescribed with an AV nodal blocker (beta-blocker or non-DHP CCB), and therapy should be reduced/stopped if QRS widens >25% over baseline",
+      "C. Increasing flecainide to 200 mg twice daily prevents atrial flutter conversion",
+      "D. Class IC drugs require concomitant digoxin monotherapy because digoxin reliably blocks 1:1 AV conduction during exercise",
+      "E. Class IC drugs should never be used in patients with structurally normal hearts"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2023/2024 ACC/AHA AF Guideline — Class IC Safety Rules). Flecainide and propafenone slow atrial conduction velocity, which can organize chaotic AF into a slower atrial flutter (200–240 bpm) that conducts 1:1 across an unblocked AV node—producing a dangerous, rapid wide-complex tachycardia (often mimicking VT because of Class IC use-dependent sodium-channel QRS widening). To prevent 1:1 flutter, ACC/AHA guidelines mandate ALWAYS co-prescribing an AV nodal blocking agent (beta-blocker, diltiazem, or verapamil—NOT digoxin alone, which fails to blunt adrenergic AV conduction during stress/exercise [D]) with Class IC agents (both chronic and pill-in-the-pocket dosing). Also monitor serial ECGs and reduce/stop Class IC therapy if QRS widens >25% above baseline. Why not others: Combining two AADs like flecainide + sotalol is proarrhythmic (A); escalating flecainide worsens toxicity (C); structurally normal hearts ARE the exact approved population for Class IC drugs (E)."
+  },
+  {
+    "id": 28,
+    "topic": "Life-Threatening Bleeding on Dabigatran (Idarucizumab Reversal)",
+    "stem": "A 74-year-old man with persistent atrial fibrillation (CHA2DS2-VASc 4) taking dabigatran 150 mg twice daily (last dose taken 5 hours ago) is brought to the emergency department with brisk hematemesis and melena. He is diaphoretic and hypotensive despite 1 liter of IV crystalloid and 2 units of packed red blood cells. Urgent upper endoscopy is being mobilized.\n\nVitals & Labs: BP 84/50 mmHg | HR 122/min | Hb 7.8 g/dL (baseline 13.1) | CrCl 58 mL/min | aPTT 68 sec | Thrombin Time >150 sec (markedly prolonged)\n\nAlongside stopping dabigatran and ongoing resuscitation, which targeted hemostatic reversal agent is MOST appropriate?",
+    "options": [
+      "A. IV idarucizumab 5 g (administered as two consecutive 2.5 g IV boluses)",
+      "B. IV protamine sulfate 50 mg",
+      "C. IV vitamin K 10 mg plus fresh frozen plasma (FFP)",
+      "D. IV andexanet alfa",
+      "E. Oral activated charcoal alone without parenteral reversal"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: RE-VERSE AD [NEJM 2017] / ACC/AHA Bleeding Management). For life-threatening or uncontrolled major hemorrhage (or emergent high-risk surgery) in a patient taking the direct thrombin inhibitor DABIGATRAN, IV idarucizumab 5 g (two consecutive 2.5 g boluses) is the Class 1 specific reversal agent—binding dabigatran with ~350-fold higher affinity than thrombin and normalizing diluted thrombin time/ecarin clotting time within minutes in >98% of patients (RE-VERSE AD). (Contrast: For life-threatening bleeding on Factor Xa inhibitors like apixaban or rivaroxaban, IV 4-factor prothrombin complex concentrate [4F-PCC] is the U.S. standard of care; andexanet alfa [D] was never active against dabigatran and was withdrawn from the U.S. market in December 2025 due to excess thromboembolism/mortality.) Why not others: Protamine reverses UFH (B), vitamin K/FFP reverses warfarin (C), and activated charcoal (E) is only an adjunct within ~2 hours of ingestion."
+  },
+  {
+    "id": 29,
+    "topic": "Dofetilide Inpatient Initiation, QTc Safety & Contraindicated Drugs",
+    "stem": "A 67-year-old man with symptomatic persistent atrial fibrillation and prior myocardial infarction (LVEF 45%, NYHA Class II) is scheduled for antiarrhythmic drug initiation with oral dofetilide. His current outpatient medications include apixaban 5 mg twice daily, metoprolol succinate 100 mg daily, lisinopril 20 mg daily, atorvastatin 80 mg daily, and hydrochlorothiazide 25 mg daily.\n\nVitals & Labs: BP 126/74 mmHg | HR 74/min | CrCl 68 mL/min | K+ 3.9 mEq/L | Mg2+ 2.0 mg/dL | Baseline QTc 422 ms\n\nWhich of the following protocols is MANDATORY before and during dofetilide initiation?",
+    "options": [
+      "A. Start dofetilide 500 mcg twice daily as an outpatient and repeat an office ECG in 2 weeks",
+      "B. Discontinue hydrochlorothiazide (strictly contraindicated with dofetilide), admit for a mandatory 3-day inpatient telemetry initiation, confirm CrCl-adjusted dosing and K+ >=4.0 / Mg2+ >=2.0 mEq/L, and check an ECG 2–3 hours after every dose (reducing/stopping if QTc >500 ms or increases >15% above baseline)",
+      "C. Switch metoprolol to verapamil 240 mg daily prior to starting dofetilide",
+      "D. Add trimethoprim-sulfamethoxazole prophylaxis during the 3-day inpatient stay",
+      "E. Target a QTc of 520–550 ms to confirm therapeutic Class III potassium-channel blockade"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: DIAMOND-AF / FDA Dofetilide Initiation Protocol / 2023/2024 ACC/AHA AF Guideline). Dofetilide is a potent Class III IKr blocker safe in CAD and HFrEF (DIAMOND-AF), but carries a dose-dependent risk of torsades de pointes requiring strict safety steps: (1) Mandatory 3-day (minimum 6-dose) INPATIENT initiation on continuous telemetry with CrCl-based dosing (>60 mL/min = 500 mcg BID; 40–60 = 250 mcg BID; 20–39 = 125 mcg BID; <20 = contraindicated) and ECG 2–3 hours after EVERY dose (reduce dose or discontinue if QTc exceeds 500 ms [550 ms in BBB/paced] or rises >15% above baseline; A, E); (2) Maintain K+ >=4.0 and Mg2+ >=2.0 mEq/L; and (3) Strictly STOP contraindicated drugs that block renal OCT2 cation transport or deplete K+—specifically hydrochlorothiazide, verapamil (C), trimethoprim (D), cimetidine, ketoconazole, prochlorperazine, and dolutegravir."
+  },
+  {
+    "id": 30,
+    "topic": "AF Triggered by Acute Non-Cardiac Medical Illness (Sepsis / Pneumonia)",
+    "stem": "A 71-year-old man with hypertension, diabetes mellitus, and obesity (CHA2DS2-VASc 4; ESC CHA2DS2-VA 4) is hospitalized for community-acquired pneumonia with sepsis. On hospital day 2, he develops new-onset atrial fibrillation with rapid ventricular response (HR 136/min) lasting 18 hours, which is rate-controlled with IV/oral metoprolol. By hospital day 4, his sepsis has resolved and he spontaneously converts back to normal sinus rhythm. He is ready for discharge and asks whether this episode was a one-time 'provoked' event that requires no further follow-up.\n\nVitals & Labs: BP 126/74 mmHg | HR 70/min (sinus rhythm) | CrCl 76 mL/min | LVEF 58% | Normal thyroid panel | CHA2DS2-VASc = 4\n\nWhich of the following counseling and follow-up plans BEST reflects the 2023/2024 ACC/AHA AF Guideline?",
+    "options": [
+      "A. Reassure him that AF triggered by pneumonia/sepsis is benign and self-limited, with <5% risk of ever recurring, so no follow-up monitoring is needed",
+      "B. Counsel him that AF occurring during acute non-cardiac illness or non-cardiac surgery carries a substantial long-term risk of AF recurrence (~30–50%) and stroke; arrange structured outpatient rhythm surveillance and risk-factor modification (Class 1), and perform shared decision-making regarding anticoagulation given his CHA2DS2-VASc of 4",
+      "C. Schedule immediate prophylactic catheter ablation before hospital discharge",
+      "D. Discharge on lifelong oral amiodarone 400 mg daily to prevent recurrent sepsis-related AF",
+      "E. Prescribe aspirin 325 mg daily indefinitely as definitive stroke protection"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2023/2024 ACC/AHA AF Guideline — AF Triggered by Acute Medical Illness / Non-Cardiac Surgery). Contrary to historical assumptions that secondary AF during sepsis, pneumonia, or non-cardiac surgery is a benign isolated event (A), contemporary cohort and Framingham data demonstrate 30–50%+ AF recurrence rates within 1–5 years and elevated long-term thromboembolic stroke risk—showing the acute illness unmasked an underlying atrial substrate. The 2023/2024 ACC/AHA guideline issues a Class 1 recommendation to counsel patients on high recurrence risk and institute structured outpatient follow-up, lifestyle/risk-factor modification, and rhythm surveillance (such as ambulatory ECG monitoring), paired with individualized shared decision-making regarding oral anticoagulation based on stroke/bleeding risk. Immediate ablation (C), chronic high-dose amiodarone (D), and aspirin (E) are inappropriate."
   }
+]
 ]
