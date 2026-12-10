@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "topic": "Universal Lp(a) Screening & PREVENT-ASCVD Borderline Risk",
+    "stem": "A 49-year-old man with no history of cardiovascular disease, diabetes, or smoking presents for preventive care. His 10-year AHA PREVENT-ASCVD risk is calculated at 3.8% (Borderline Risk). As part of routine adult preventive screening under the 2026 ACC/AHA Dyslipidemia Guideline, a once-per-lifetime lipoprotein(a) level is obtained and returns at 185 nmol/L.\n\nVitals & Labs: BP 126/78 mmHg | TC 198 mg/dL | HDL-C 46 mg/dL | TG 140 mg/dL | LDL-C 124 mg/dL | Lp(a) 185 nmol/L (>=125 nmol/L)\n\nWhich of the following is the most appropriate next step in management?",
+    "options": [
+      "A. Start extended-release niacin 2,000 mg daily to directly lower Lp(a) by 20% and prevent MACE",
+      "B. Reassure him and withhold statin therapy because Lp(a) is only relevant in secondary prevention",
+      "C. Recognize Lp(a) >=125 nmol/L as a major risk-enhancing factor, initiate a moderate-intensity statin (goal LDL-C <100, Non-HDL-C <130 mg/dL), and recommend cascade Lp(a) screening of his first-degree relatives",
+      "D. Repeat Lp(a) every 3 months to track response to dietary saturated fat restriction",
+      "E. Start aspirin 81 mg daily and fenofibrate 145 mg daily"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: 2026 ACC/AHA Universal Lp(a) / AIM-HIGH / HPS2-THRIVE). The 2026 ACC/AHA Dyslipidemia Guideline elevates universal once-per-lifetime Lp(a) testing (molar nmol/L preferred) to Class 1, LOE B-NR in all adults. An Lp(a) >=125 nmol/L (>=50 mg/dL) is a major risk-enhancing factor justifying moderate-intensity statin therapy in Borderline Risk (3% to <5% PREVENT-ASCVD; Class 2a; goals LDL-C <100 and Non-HDL-C <130 mg/dL) along with cascade screening of first-degree relatives. Why not others: Niacin lowers Lp(a) ~20% but failed to reduce MACE while causing severe toxicity (diabetes, bleeding, myopathy, infections) in AIM-HIGH and HPS2-THRIVE (Class 3: No Benefit / Harm). Lp(a) is >90% genetically determined and does not require serial monitoring on diet. Fenofibrate does not lower ASCVD risk or Lp(a)."
+  },
+  {
+    "id": 2,
+    "topic": "PREVENT-ASCVD High-Risk Primary Prevention Goals",
+    "stem": "A 58-year-old woman with treated hypertension and no history of ASCVD, diabetes, CKD, or HIV presents for a primary prevention risk discussion. Her fasting lipid panel shows LDL-C 138 mg/dL, HDL-C 50 mg/dL, TG 130 mg/dL, and Non-HDL-C 164 mg/dL. Her 10-year AHA PREVENT-ASCVD risk is 11.4% (High Risk). She prefers to start pharmacotherapy now rather than obtain a CAC score.\n\nClinical & Labs: Age 58 | No ASCVD/DM/CKD | 10-Yr PREVENT-ASCVD = 11.4% (>=10% High Risk) | LDL-C 138 mg/dL | Non-HDL-C 164 mg/dL\n\nUnder the 2026 ACC/AHA Dyslipidemia Guideline, which of the following statin intensities and numeric lipid goals apply to her?",
+    "options": [
+      "A. Moderate-intensity statin targeting only >=30% LDL-C reduction with no numeric LDL-C goal",
+      "B. High-intensity statin targeting >=50% LDL-C reduction, LDL-C <70 mg/dL, and Non-HDL-C <100 mg/dL (Class 1, LOE A)",
+      "C. High-intensity statin + upfront evolocumab targeting LDL-C <40 mg/dL",
+      "D. Lifestyle modification alone until 10-year PREVENT-ASCVD risk reaches >=20%",
+      "E. Simvastatin 80 mg daily targeting LDL-C <100 mg/dL"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: HOPE-3 / CTT Primary Prevention / 2026 PREVENT-ASCVD). The 2026 ACC/AHA Dyslipidemia Guideline replaces the 2013 Pooled Cohort Equations with AHA PREVENT-ASCVD (Low <3%, Borderline 3 to <5%, Intermediate 5 to <10%, High >=10%) and reinstates explicit numeric goals. In High-Risk primary prevention (10-yr PREVENT-ASCVD >=10%), a High-Intensity Statin is Class 1, LOE A targeting >=50% LDL-C reduction, LDL-C <70 mg/dL, and Non-HDL-C <100 mg/dL (adding ezetimibe [Class 2a] if LDL-C remains >=70 on maximal statin). Why not others: The old >=20% PCE high-risk cutoff was recalibrated to >=10% in PREVENT-ASCVD. Simvastatin 80 mg is avoided due to a ~26-fold surge in myopathy (SEARCH). The <40 mg/dL extreme-risk target is an ESC Class IIb tier for recurrent ASCVD events, not primary prevention."
+  },
+  {
+    "id": 3,
+    "topic": "Severe Hypercholesterolemia (LDL-C >=190) & HeFH",
+    "stem": "A 38-year-old man with no history of diabetes, hypertension, or clinical ASCVD has a baseline lipid panel showing Total Cholesterol 296 mg/dL, HDL-C 48 mg/dL, TG 115 mg/dL, and LDL-C 225 mg/dL (confirmed on repeat testing; normal TSH, urinalysis, and liver panel). Physical examination reveals subtle Achilles tendon thickening, and his father had an MI at age 44. He is started on rosuvastatin 40 mg daily; 8 weeks later, his LDL-C is 108 mg/dL (52% reduction).\n\nClinical & Labs: Age 38 | Baseline LDL-C 225 mg/dL (HeFH) | On Rosuvastatin 40 mg QD -> Current LDL-C 108 mg/dL | Non-HDL-C 129 mg/dL\n\nWhich of the following is the most appropriate next management step under the 2026 ACC/AHA Dyslipidemia Guideline?",
+    "options": [
+      "A. Make no further changes because he achieved a >=50% LDL-C reduction from baseline",
+      "B. Calculate his 10-year PREVENT-ASCVD score and discontinue rosuvastatin if risk is <5%",
+      "C. Add ezetimibe 10 mg daily (and a PCSK9 mAb if needed) to achieve the 2026 numeric goals of LDL-C <70 mg/dL and Non-HDL-C <100 mg/dL, and perform cascade family screening",
+      "D. Start intravenous evinacumab 15 mg/kg monthly as first-line add-on therapy",
+      "E. Switch rosuvastatin 40 mg to pravastatin 40 mg daily"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: WOSCOPS / RUTHERFORD-2 / ODYSSEY FH / ELIPSE HoFH). Adults with baseline LDL-C >=190 mg/dL or Heterozygous Familial Hypercholesterolemia (HeFH) bypass risk calculators and receive immediate high-intensity statin therapy (Class 1; WOSCOPS 20-year legacy survival benefit) plus cascade family screening (Class 1). Under the 2026 guideline, achieving >=50% reduction alone is no longer sufficient—numeric goals are LDL-C <70 mg/dL and Non-HDL-C <100 mg/dL (<55 if clinical ASCVD/VHR). Stepwise addition of ezetimibe (Class 2a) and a PCSK9 mAb (Class 1 in FH; RUTHERFORD-2 / ODYSSEY FH) is indicated. Why not others: Never use PREVENT-ASCVD to withhold statins when baseline LDL-C >=190 mg/dL. Evinacumab (ANGPTL3 mAb, ELIPSE HoFH) is reserved for Homozygous FH (HoFH), not routine HeFH."
+  },
+  {
+    "id": 4,
+    "topic": "High-Risk Diabetes & VESALIUS-CV",
+    "stem": "A 57-year-old man with a 12-year history of type 2 diabetes mellitus, hypertension, and persistent microalbuminuria (UACR 140 mg/g)—but NO prior myocardial infarction, stroke, or PAD—presents for follow-up. He has been adherent to atorvastatin 80 mg daily for 6 months without side effects. His fasting lipid panel today shows LDL-C 94 mg/dL, HDL-C 40 mg/dL, TG 165 mg/dL, and Non-HDL-C 127 mg/dL.\n\nClinical & Labs: Age 57 | T2D + HTN + Albuminuria (High-Risk DM, No Prior MI/Stroke) | On Atorvastatin 80 mg -> LDL-C 94 mg/dL | Non-HDL-C 127 mg/dL\n\nWhich of the following statements best aligns with the 2026 ACC/AHA guideline and the landmark VESALIUS-CV trial?",
+    "options": [
+      "A. Maintain atorvastatin 80 mg alone because LDL-C <100 mg/dL is sufficient for all diabetic patients without prior MI or stroke",
+      "B. This patient meets High-Risk Diabetes criteria (target LDL-C <70 mg/dL and Non-HDL-C <100 mg/dL); adding ezetimibe and/or evolocumab (Class 2a, VESALIUS-CV) is reasonable to achieve goal",
+      "C. Add pemafibrate 0.2 mg twice daily because PROMINENT proved fibrates cut MACE in diabetic patients with TG >150 mg/dL",
+      "D. Stop atorvastatin because Look AHEAD proved lifestyle intervention alone reduces MACE equally in T2D",
+      "E. PCSK9 inhibitors are strictly contraindicated in patients without prior MI or stroke"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: CARDS / HPS Diabetes / VESALIUS-CV [NEJM Jan 2026]). In the 2026 ACC/AHA guideline, adults aged 40-75 with High-Risk Diabetes (multiple ASCVD risk factors, microvascular end-organ damage such as albuminuria/retinopathy, or 10-yr PREVENT-ASCVD >=10%) require High-Intensity Statin targeting >=50% reduction, LDL-C <70 mg/dL, and Non-HDL-C <100 mg/dL (whereas standard-risk diabetes targets <100 / <130 mg/dL). When LDL-C remains >=70 mg/dL on maximal statin, adding ezetimibe or evolocumab is Class 2a: VESALIUS-CV (N=12,257) proved evolocumab reduced 3-point MACE by 25% (HR 0.75, p<0.001) and MI by 36% in high-risk diabetes or subclinical atherosclerosis without prior MI/stroke. Why not others: PROMINENT proved pemafibrate added to statins in T2D had ZERO MACE benefit (HR 1.03) and doubled VTE (Class 3: No Benefit). Look AHEAD showed lifestyle alone did not reduce MACE without pharmacotherapy."
+  },
+  {
+    "id": 5,
+    "topic": "Non-Dialysis CKD vs. Maintenance Hemodialysis (SHARP / 4D / AURORA)",
+    "stem": "You are reviewing two patients with chronic kidney disease who have NO history of clinical ASCVD and are not currently taking any lipid-lowering therapy. Patient A is a 64-year-old woman with stage 3b non-dialysis CKD (eGFR 34 mL/min/1.73m², LDL-C 122 mg/dL). Patient B is a 64-year-old man with end-stage kidney disease who has been on maintenance hemodialysis for 3 years (LDL-C 122 mg/dL).\n\nClinical Data: Patient A: Non-Dialysis CKD Stage 3b (eGFR 34), LDL-C 122 | Patient B: Maintenance Hemodialysis (No ASCVD), LDL-C 122\n\nUnder the 2026 ACC/AHA Dyslipidemia Guideline, what is the correct lipid management for Patient A versus Patient B?",
+    "options": [
+      "A. Initiate a high-intensity statin in both Patient A and Patient B targeting LDL-C <55 mg/dL",
+      "B. Withhold statin therapy in both patients until eGFR recovers above 60 mL/min/1.73m²",
+      "C. Patient A: Initiate moderate-intensity statin +/- ezetimibe targeting LDL-C <70 mg/dL (Class 1, SHARP). Patient B: Do NOT initiate de novo statin therapy on maintenance dialysis without ASCVD (Class 3: No Benefit, 4D & AURORA)",
+      "D. Patient A: Withhold statin due to renal toxicity. Patient B: Initiate atorvastatin 80 mg daily because 4D reduced mortality by 30%",
+      "E. Initiate gemfibrozil 600 mg twice daily in both patients"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: SHARP / 4D / AURORA). In non-dialysis CKD Stage 3-4 (eGFR 15-59), moderate-intensity statin +/- ezetimibe is Class 1, LOE A targeting LDL-C <70 mg/dL and Non-HDL-C <100 mg/dL (SHARP: 17% overall reduction in major atherosclerotic events [RR 0.83] and ~22% reduction in non-dialysis CKD [RR 0.78]). Conversely, in patients already on maintenance hemodialysis without clinical ASCVD, initiating de novo statin therapy is Class 3: No Benefit (LOE A) because both 4D (RR 0.92, p=0.37) and AURORA (HR 0.96, p=0.59) showed zero MACE reduction despite ~42% LDL-C lowering. (If a patient was already on a statin before starting dialysis, continuation is reasonable.) Why not others: Non-dialysis CKD carries high atherosclerotic risk warranting SHARP-guided therapy, whereas dialysis mortality is dominated by sudden arrhythmic/non-atherosclerotic causes unresponsive to de novo statins."
+  },
+  {
+    "id": 6,
+    "topic": "HIV Primary Prevention & ART Interactions (REPRIEVE)",
+    "stem": "A 48-year-old man living with HIV (virologically suppressed for 8 years on a ritonavir-boosted protease inhibitor antiretroviral regimen) presents for routine care. He has no history of clinical ASCVD, diabetes, or smoking. His fasting LDL-C is 106 mg/dL and his 10-year AHA PREVENT-ASCVD risk is 3.4%.\n\nClinical & Labs: Age 48 | HIV on ritonavir-boosted ART (strong CYP3A4 inhibitor) | 10-Yr PREVENT-ASCVD = 3.4% | LDL-C 106 mg/dL | eGFR 92\n\nBased on the 2026 ACC/AHA Dyslipidemia Guideline and the REPRIEVE trial, which of the following is the most appropriate recommendation?",
+    "options": [
+      "A. Defer statin therapy because his 10-year PREVENT-ASCVD risk is below 5% and his LDL-C is low",
+      "B. Initiate simvastatin 40 mg daily because it has zero interaction with ritonavir",
+      "C. Initiate pitavastatin 4 mg daily (Class 1, LOE A—REPRIEVE) given both its 35% MACE reduction in HIV and its lack of CYP3A4 antiretroviral drug interaction",
+      "D. Initiate lovastatin 40 mg daily",
+      "E. Initiate aspirin 81 mg daily instead of a statin"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: REPRIEVE [NEJM 2023]). Based on the landmark REPRIEVE trial (N=7,769—stopped early after Pitavastatin 4 mg daily reduced MACE by 35% [HR 0.65, p=0.002] in low-to-moderate risk adults aged 40-75 living with HIV), the 2026 ACC/AHA Dyslipidemia Guideline adds a new Class 1, LOE A recommendation for moderate-intensity statin therapy in people living with HIV aged 40-75 years. Pitavastatin (glucuronidated, minimal CYP3A4 metabolism) is uniquely safe alongside ritonavir/cobicistat-boosted ART. Why not others: Simvastatin and lovastatin are strictly CONTRAINDICATED with strong CYP3A4 inhibitors like ritonavir/cobicistat due to life-threatening rhabdomyolysis. Standard risk calculators underestimate chronic inflammatory HIV ASCVD risk."
+  },
+  {
+    "id": 7,
+    "topic": "CAC = 0 Override Exceptions",
+    "stem": "A 55-year-old woman who smokes 1 pack of cigarettes daily and has type 2 diabetes mellitus undergoes a self-referred coronary artery calcium (CAC) scan that returns a score of 0 Agatston units (AU). Her fasting LDL-C is 128 mg/dL, and she asks if her CAC score of 0 means she can safely stop/avoid statin therapy for the next 5 years.\n\nClinical Data: Age 55 | Type 2 Diabetes + Active Cigarette Smoking | LDL-C 128 mg/dL | CAC Score = 0 AU\n\nWhich of the following is the most accurate counseling and management decision?",
+    "options": [
+      "A. Defer statin therapy for 5 years because a CAC score of 0 universally eliminates ASCVD risk in all patients",
+      "B. Do NOT defer statin therapy: although CAC = 0 supports deferring statins in borderline/intermediate risk (Class 2a), diabetes mellitus and active cigarette smoking are explicit exceptions where statin therapy must still be initiated",
+      "C. Defer statin therapy but start high-dose over-the-counter fish oil",
+      "D. Repeat the CAC scan in 6 months to check for rapid calcification",
+      "E. Start ezetimibe monotherapy instead of a statin because statins accelerate coronary calcification"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: MESA CAC / 2026 ACC/AHA CAC Override Rules). While CAC = 0 AU ('Power of Zero') carries a Class 2a recommendation to defer statin therapy and repeat CAC in 3-5 years for borderline (3-<5%) or intermediate (5-<10%) risk adults, the 2026 ACC/AHA guideline explicitly states four exceptions where CAC = 0 must NOT be used to withhold statins: (1) Diabetes mellitus, (2) Current cigarette smoking, (3) Strong family history of premature ASCVD, and (4) Severe hypercholesterolemia (LDL-C >=190 mg/dL). Why not others: Non-calcified lipid-rich plaque frequently precedes calcification in active smokers and diabetic patients, producing meaningful near-term ASCVD risk despite CAC = 0. Statin-induced plaque calcification reflects plaque stabilization, not harm."
+  },
+  {
+    "id": 8,
+    "topic": "2026 5-Tier Graded CAC Numeric Goal System (CAC >=1000 AU)",
+    "stem": "A 61-year-old asymptomatic man with no prior MI, stroke, or diabetes undergoes a coronary artery calcium scan for intermediate PREVENT-ASCVD risk (7.2%). His scan reveals an extensive Agatston CAC score of 1,140 AU (98th percentile for age and sex). He is started on rosuvastatin 40 mg daily, and 8 weeks later his LDL-C drops from 158 mg/dL to 76 mg/dL (52% reduction; Non-HDL-C 98 mg/dL).\n\nClinical & Labs: Age 61 | Asymptomatic Primary Prevention | CAC = 1,140 AU (>=1000 AU) | On Rosuvastatin 40 mg -> LDL-C 76 mg/dL | Non-HDL-C 98 mg/dL\n\nUnder the 2026 ACC/AHA 5-Tier Graded CAC Goal System, what is his numeric LDL-C goal and next treatment step?",
+    "options": [
+      "A. No further treatment needed because he achieved LDL-C <100 mg/dL in primary prevention",
+      "B. No further treatment needed because he achieved >=50% LDL-C reduction",
+      "C. CAC >=1000 AU places him in Very High-Risk Subclinical Atherosclerosis with a 2026 goal of LDL-C <55 mg/dL and Non-HDL-C <85 mg/dL (Class 1); add ezetimibe 10 mg daily (and evolocumab if still >=55 mg/dL)",
+      "D. Stop rosuvastatin and refer immediately for prophylactic coronary artery bypass grafting",
+      "E. Target LDL-C <70 mg/dL only if he develops exertional angina"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: MESA CAC / SCOT-HEART / VESALIUS-CV / 2026 5-Tier CAC Goals). A flagship innovation of the 2026 ACC/AHA Dyslipidemia Guideline is the 5-Tier Graded CAC Numeric Goal System: CAC = 0 (defer), CAC 1-99 & <75th %ile (<100 mg/dL), CAC 100-299 / >=75th %ile (<70 mg/dL, Class 1), CAC 300-999 (<70 Class 1 -> <55 Class 2a), and CAC >=1000 AU (<55 mg/dL & Non-HDL-C <85 mg/dL, Class 1). MESA showed CAC >=1000 AU carries event rates exceeding secondary prevention cohorts, and VESALIUS-CV proved evolocumab cuts MACE 25% in high-risk subclinical atherosclerosis. Why not others: Asymptomatic high CAC is an indication for aggressive medical/lipid plaque stabilization (SCOT-HEART), NOT prophylactic surgical revascularization."
+  },
+  {
+    "id": 9,
+    "topic": "Very High-Risk ASCVD Goals (<55 mg/dL) & Stepwise Ezetimibe",
+    "stem": "A 66-year-old man with a history of NSTEMI 8 months ago, hypertension, and a newly measured Lp(a) of 160 nmol/L presents for lipid follow-up. He is currently taking atorvastatin 40 mg daily; prior attempts to increase atorvastatin to 80 mg caused reproducible bilateral thigh myalgias. Today's fasting lipid panel shows LDL-C 74 mg/dL, HDL-C 42 mg/dL, TG 130 mg/dL, and Non-HDL-C 100 mg/dL.\n\nClinical & Labs: NSTEMI 8 mo ago (1 Major) + Age >=65, HTN, Lp(a) 160 nmol/L (3 High-Risk -> VHR ASCVD) | On Atorvastatin 40 mg -> LDL-C 74 mg/dL\n\nWhich of the following is the most appropriate next management step under the 2026 ACC/AHA Dyslipidemia Guideline?",
+    "options": [
+      "A. Continue atorvastatin 40 mg alone because he is not at Very High Risk and his LDL-C is near 70 mg/dL",
+      "B. Switch atorvastatin 40 mg to simvastatin 80 mg daily for greater LDL-C lowering",
+      "C. Classify him as Very High-Risk ASCVD (goal LDL-C <55 mg/dL & Non-HDL-C <85 mg/dL) and add ezetimibe 10 mg daily (followed by a PCSK9 mAb if LDL-C remains >=55 mg/dL)",
+      "D. Discontinue atorvastatin and switch to niacin 2,000 mg daily to target his Lp(a)",
+      "E. Add coenzyme Q10 200 mg daily and force atorvastatin 80 mg"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: IMPROVE-IT / RACING / SEARCH). He meets 2026 Very High-Risk ASCVD criteria (1 Major Event [recent ACS <=12 mo] + >=2 High-Risk Conditions [age >=65, HTN, and the newly added Lp(a) >=125 nmol/L]), mandating >=50% reduction, LDL-C <55 mg/dL, and Non-HDL-C <85 mg/dL (Class 1, LOE A). Adding Ezetimibe 10 mg daily (lowering LDL-C an extra ~22% -> projected ~58 mg/dL; IMPROVE-IT, RACING) and escalating to a PCSK9 mAb (Class 1) if still >=55 mg/dL is the guideline pathway. Why not others: Simvastatin 80 mg causes ~26x myopathy/rhabdomyolysis (SEARCH). Niacin is Class 3: No Benefit/Harm (AIM-HIGH, HPS2-THRIVE), and routine CoQ10 is Class 3: No Benefit for SAMS."
+  },
+  {
+    "id": 10,
+    "topic": "PCSK9 Monoclonal Antibodies in Very High-Risk ASCVD",
+    "stem": "A 62-year-old woman with two prior myocardial infarctions and symptomatic peripheral artery disease (Very High-Risk ASCVD) is taking maximally tolerated rosuvastatin 40 mg daily plus ezetimibe 10 mg daily. Despite confirmed adherence, her fasting LDL-C remains 84 mg/dL (Non-HDL-C 110 mg/dL, ApoB 86 mg/dL). She is comfortable with self-injection and asks which injectable PCSK9-directed therapy currently has the highest (Class 1, LOE A) guideline recommendation backed by completed cardiovascular outcome trials.\n\nClinical & Labs: 2 Prior MIs + Symptomatic PAD (VHR ASCVD) | On Rosuvastatin 40 + Ezetimibe 10 -> LDL-C 84 mg/dL (Goal <55)\n\nWhich of the following therapies carries a Class 1, LOE A recommendation in the 2026 ACC/AHA Dyslipidemia Guideline?",
+    "options": [
+      "A. A fully human PCSK9 monoclonal antibody (evolocumab or alirocumab)",
+      "B. Inclisiran 284 mg SC every 6 months because ORION-4 has already proven a 30% mortality reduction",
+      "C. Bococizumab 150 mg SC every 2 weeks",
+      "D. Olezarsen 80 mg SC monthly",
+      "E. Gemfibrozil 600 mg twice daily"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: FOURIER & FOURIER-OLE / ODYSSEY OUTCOMES / HUYGENS / PACMAN-AMI). In Very High-Risk ASCVD with LDL-C >=55 mg/dL on maximally tolerated statin + ezetimibe, fully human PCSK9 monoclonal antibodies (Evolocumab or Alirocumab) carry a Class 1, LOE A recommendation—backed by completed hard-outcome trials FOURIER (20% lower CV death/MI/stroke; 23% lower CV death in FOURIER-OLE down to LDL <20 mg/dL), ODYSSEY OUTCOMES (15% lower MACE & all-cause death), and plaque-stabilizing trials HUYGENS and PACMAN-AMI. Why not others: Inclisiran carries a Class 2a, LOE B-R recommendation while its dedicated CVOTs (ORION-4 and VICTORION-2 PREVENT) remain pending. Humanized bococizumab was discontinued due to neutralizing anti-drug antibodies in SPIRE-1/2. Olezarsen is an ApoC-III ASO for severe HTG/FCS, and gemfibrozil + statin is Class 3: Harm."
+  },
+  {
+    "id": 11,
+    "topic": "Statin-Associated Muscle Symptoms (SAMS) & Nocebo Effect",
+    "stem": "A 61-year-old woman with stable coronary artery disease (status post PCI 2 years ago) stopped taking atorvastatin 40 mg daily 3 weeks ago because of diffuse symmetrical thigh soreness that began 10 days after starting the medication. She has full 5/5 proximal muscle strength, no dark urine, and normal renal function. Her serum creatine kinase (CK) is 118 U/L (normal) and her TSH is normal. She is anxious about restarting any statin and asks whether she should take over-the-counter coenzyme Q10 instead.\n\nClinical & Labs: Stable CAD (Goal LDL-C <70) | Normal strength (5/5) | Normal CK (118 U/L) | Normal TSH | Stopped Atorvastatin 40 mg\n\nBased on the 2026 ACC/AHA Dyslipidemia Guideline and the SAMSON / StatinWISE trials, which of the following is the most appropriate next step?",
+    "options": [
+      "A. Label her permanently statin-intolerant today and start coenzyme Q10 200 mg daily",
+      "B. Reassure her with structured education on the nocebo effect (SAMSON: ~90% of muscle symptoms occur on placebo tablets), perform a dechallenge-rechallenge using a lower-dose or alternative hydrophilic statin (e.g., rosuvastatin 5-10 mg daily or twice weekly, or pitavastatin) +/- ezetimibe, and avoid routine CoQ10 (Class 3: No Benefit)",
+      "C. Start simvastatin 80 mg daily because simvastatin causes fewer myalgias than atorvastatin",
+      "D. Perform an immediate quadriceps muscle biopsy to exclude statin-induced necrotizing myopathy",
+      "E. Discontinue all lipid-lowering therapy permanently because mild myalgias predict imminent rhabdomyolysis"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: SAMSON [NEJM 2020] / StatinWISE [BMJ 2021]). Double-blind N-of-1 crossover trials demonstrated that ~90% of statin-associated muscle symptom (SAMS) burden is driven by the nocebo effect, and half of previously 'statin-intolerant' patients successfully restart statins after structured counseling. The 2026 ACC/AHA guideline gives Class 1, LOE A support for dechallenge-rechallenge, switching to an alternative/hydrophilic statin (rosuvastatin, pravastatin, pitavastatin), or using alternate-day/twice-weekly dosing before diagnosing complete statin intolerance. Routine CoQ10 is Class 3: No Benefit. Why not others: Simvastatin 80 mg carries a ~26-fold myopathy risk (SEARCH). Muscle biopsy is reserved for severe progressive weakness with markedly elevated CK (>10x ULN) or suspected anti-HMGCR immune-mediated necrotizing myopathy that persists after statin cessation."
+  },
+  {
+    "id": 12,
+    "topic": "Complete Statin Intolerance: Bempedoic Acid vs. PCSK9 mAb",
+    "stem": "A 67-year-old man with established peripheral artery disease and a prior non-ST-elevation MI has rigorously confirmed complete statin intolerance after failing rechallenge trials of atorvastatin, rosuvastatin, and low-dose pitavastatin. He has a history of recurrent podagra (gout flares, most recent 4 months ago; serum uric acid 8.4 mg/dL) and asymptomatic gallstones. On ezetimibe 10 mg daily alone, his LDL-C is 128 mg/dL (Goal <55 mg/dL).\n\nClinical & Labs: Prior MI + PAD (VHR ASCVD, Goal <55) | Confirmed Complete Statin Intolerance | On Ezetimibe 10 mg -> LDL-C 128 mg/dL | History of Gout (Uric Acid 8.4) & Gallstones\n\nWhich of the following statements accurately compares Bempedoic Acid versus a PCSK9 mAb in this patient?",
+    "options": [
+      "A. Bempedoic acid is contraindicated because it is activated in skeletal muscle and causes severe myalgia",
+      "B. Bempedoic acid (Class 1 in statin intolerance, CLEAR Outcomes: 13% lower MACE, 23% lower MI, zero myalgia) is an effective oral option, BUT carries increased risks of hyperuricemia/gout (3.1% vs 2.1%) and cholelithiasis (2.2% vs 1.2%)—making a PCSK9 mAb (GAUSS-3: -53% LDL-C) particularly favorable here given his gout, gallstones, and large LDL-C gap to <55 mg/dL",
+      "C. Bempedoic acid lowers LDL-C by 60% as monotherapy and prevents gout flares",
+      "D. Neither bempedoic acid nor PCSK9 mAbs have cardiovascular outcome data in statin-intolerant patients",
+      "E. Niacin 2,000 mg daily is preferred over both bempedoic acid and PCSK9 mAbs in patients with gout"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: CLEAR Outcomes [NEJM 2023] / GAUSS-3). Bempedoic acid (180 mg daily; oral ATP citrate lyase inhibitor prodrug activated by hepatic ACSVL1, which is absent in skeletal muscle -> zero myotoxicity) carries a 2026 Class 1, LOE A recommendation for statin-intolerant patients after CLEAR Outcomes proved a 13% reduction in 4-point MACE and 23% reduction in MI (-21% LDL-C; ~38% combined with ezetimibe). However, bempedoic acid inhibits renal OAT2 uric acid excretion, raising gout (3.1% vs 2.1%) and cholelithiasis (2.2% vs 1.2%). Given his active gout, gallstones, and need for a >55% further LDL-C drop from 128 to <55 mg/dL, a PCSK9 mAb (GAUSS-3: -52.8% LDL-C) is especially well suited. Why not others: Bempedoic acid causes zero skeletal muscle myopathy because ACSVL1 is absent in muscle. Niacin also precipitates severe gout flares and is Class 3: No Benefit/Harm."
+  },
+  {
+    "id": 13,
+    "topic": "Inclisiran Positioning & Adherence Barriers",
+    "stem": "A 65-year-old man with clinical ASCVD (prior CABG, not very high risk; LDL-C goal <70 mg/dL) takes atorvastatin 80 mg daily plus ezetimibe 10 mg daily, with a residual LDL-C of 98 mg/dL. He previously tried self-injectable evolocumab every 2 weeks, but frequently forgot doses due to travel and mild needle anxiety. He asks whether a twice-yearly clinician-administered option exists and how it ranks in the 2026 ACC/AHA guideline.\n\nClinical & Labs: Stable ASCVD (Prior CABG, Goal <70) | On Atorvastatin 80 + Ezetimibe 10 -> LDL-C 98 mg/dL | Poor adherence to Q2W self-injection\n\nWhich of the following accurately describes Inclisiran in the 2026 ACC/AHA Dyslipidemia Guideline?",
+    "options": [
+      "A. Inclisiran 284 mg SC (Day 0, Month 3, then every 6 months in clinic) lowers LDL-C by ~50% (ORION-10/11) and carries a Class 2a, LOE B-R recommendation—ideal when self-injection adherence is a barrier while hard CVOTs (ORION-4 / VICTORION-2 PREVENT) are awaited",
+      "B. Inclisiran should be combined simultaneously with evolocumab for synergistic 95% LDL-C lowering",
+      "C. Inclisiran is an oral daily pill requiring fasting administration",
+      "D. Inclisiran is Class 3: Harm due to neutralizing anti-drug antibodies",
+      "E. Inclisiran is restricted strictly to patients with Familial Chylomicronemia Syndrome"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: ORION-10 & ORION-11). Inclisiran is a GalNAc-conjugated siRNA targeting hepatic PCSK9 mRNA, administered by a healthcare professional at Day 0, Month 3, and every 6 months thereafter. In ORION-10 and ORION-11, it reduced LDL-C by ~50-52% (with an exploratory 26% MACE reduction in pooled analyses). The 2026 ACC/AHA guideline assigns Inclisiran Class 2a, LOE B-R (while keeping PCSK9 mAbs at Class 1, LOE A pending completion of ORION-4 and VICTORION-2 PREVENT), making it an ideal choice when Q2W self-injection adherence is a barrier. Why not others: Never combine a PCSK9 mAb and inclisiran (redundant mechanism). Neutralizing antibody failure occurred with humanized bococizumab (SPIRE-1/2), not inclisiran. Olezarsen/plozasiran (not inclisiran) treat FCS."
+  },
+  {
+    "id": 14,
+    "topic": "Dyslipidemia Management in Pregnancy Planning",
+    "stem": "A 32-year-old woman with Heterozygous Familial Hypercholesterolemia (baseline untreated LDL-C 248 mg/dL, no prior clinical ASCVD) is currently taking rosuvastatin 40 mg daily plus ezetimibe 10 mg daily (on-treatment LDL-C 82 mg/dL). She informs you that she and her partner plan to stop contraception and try to conceive in the next 3 months.\n\nClinical Data: Age 32 | HeFH (No prior ASCVD) | Current Rx: Rosuvastatin 40 mg + Ezetimibe 10 mg | Planning pregnancy in 3 months\n\nWhich of the following medication counseling steps is most appropriate under the 2026 ACC/AHA Dyslipidemia Guideline?",
+    "options": [
+      "A. Continue rosuvastatin 40 mg and ezetimibe 10 mg throughout pregnancy without interruption",
+      "B. Discontinue rosuvastatin and ezetimibe 1 to 2 months before attempting conception (Class 3: Harm in pregnancy); if pharmacologic lipid lowering is needed during pregnancy, use a bile acid sequestrant (e.g., colesevelam) or lipoprotein apheresis in extreme cases",
+      "C. Switch rosuvastatin to bempedoic acid 180 mg daily because bempedoic acid is Class 1 safe in pregnancy",
+      "D. Switch rosuvastatin to evolocumab 140 mg Q2W because monoclonal antibodies never cross the placenta",
+      "E. Switch rosuvastatin to fenofibrate 145 mg daily during the first trimester"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2026 ACC/AHA Pregnancy & Dyslipidemia Guidance). Statins, ezetimibe, bempedoic acid, and PCSK9 inhibitors should be discontinued 1 to 2 months before planned conception (and immediately upon discovery of an unplanned pregnancy) (Class 3: Harm; limited case-by-case exceptions only for extreme-risk HoFH or established severe ASCVD under multidisciplinary care). Bile acid sequestrants (colesevelam/cholestyramine) are non-systemically absorbed and safe in pregnancy (monitor fat-soluble vitamins/folate), and lipoprotein apheresis is an option for severe FH/HoFH. Why not others: Bempedoic acid is contraindicated in pregnancy, IgG monoclonal antibodies cross the placenta in the 2nd-3rd trimesters and lack pregnancy safety approval, and fibrates are avoided in pregnancy unless severe refractory TG-induced pancreatitis occurs."
+  },
+  {
+    "id": 15,
+    "topic": "Moderate Hypertriglyceridemia & Icosapent Ethyl (REDUCE-IT)",
+    "stem": "A 64-year-old man with established coronary artery disease (prior LAD stent) and type 2 diabetes is taking atorvastatin 80 mg daily plus ezetimibe 10 mg daily. His fasting lipid panel shows LDL-C 52 mg/dL, HDL-C 36 mg/dL, Non-HDL-C 98 mg/dL, and Triglycerides 245 mg/dL. He has no history of atrial fibrillation, drinks no alcohol, and has well-controlled HbA1c (6.7%). He asks about adding an omega-3 fatty acid therapy to further cut his cardiovascular risk.\n\nClinical & Labs: Prior PCI + T2D | On Atorvastatin 80 + Ezetimibe 10 | LDL-C 52 mg/dL | TG 245 mg/dL (150-499) | No AFib | HbA1c 6.7%\n\nBased on the 2026 ACC/AHA guideline, REDUCE-IT, and STRENGTH, which omega-3 prescription and counseling point is most accurate?",
+    "options": [
+      "A. Recommend over-the-counter fish oil 4,000 mg daily because all fish oil supplements provide equivalent MACE reduction",
+      "B. Prescribe mixed omega-3 carboxylic acids (EPA + DHA 4 g/day) because STRENGTH reduced MACE by 25% without causing atrial fibrillation",
+      "C. Prescribe purified Icosapent Ethyl (IPE 2 g PO twice daily with food; Class 2a, REDUCE-IT: 25% lower 5-point MACE & 20% lower CV death), while counseling on a modest increase in atrial fibrillation/flutter (5.3% vs 3.9%) and minor bleeding",
+      "D. Prescribe low-dose omega-3 ethyl esters 1 g daily (VITAL/ASCEND dose)",
+      "E. Avoid all omega-3 therapies unless fasting triglycerides exceed 500 mg/dL"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: REDUCE-IT / STRENGTH / OMEMI / EVAPORATE). In statin-treated patients with clinical ASCVD or diabetes + >=2 ASCVD risk factors and persistent fasting triglycerides 150-499 mg/dL, purified EPA—Icosapent Ethyl (IPE 2 g PO BID with food)—carries a Class 2a, LOE B-R recommendation. REDUCE-IT (NEJM 2019, N=8,179) showed a 25% reduction in 5-point MACE (HR 0.75, NNT = 21) and 20% reduction in CV death (confirmed mechanistically by EVAPORATE plaque regression and JELIS), with a small excess in AFib/flutter hospitalization (3.1% vs 2.1%; overall AFib 5.3% vs 3.9%). Why not others: High-dose mixed EPA+DHA (STRENGTH: HR 0.99, p=0.84; +69% AFib; OMEMI: HR 1.08), low-dose omega-3 (ASCEND/VITAL), and OTC dietary fish oil supplements carry Class 3: No Benefit for ASCVD risk reduction."
+  },
+  {
+    "id": 16,
+    "topic": "Fibrates Added to Statins: Class 3 Traps (PROMINENT / ACCORD-Lipid)",
+    "stem": "A 60-year-old woman with type 2 diabetes, obesity, and stable coronary artery disease is taking rosuvastatin 40 mg daily. Her fasting lipid panel shows LDL-C 58 mg/dL, HDL-C 33 mg/dL, and Triglycerides 290 mg/dL. A colleague suggests adding a fibrate (pemafibrate, fenofibrate, or gemfibrozil) on top of rosuvastatin to 'correct her atherogenic diabetic dyslipidemia (high TG, low HDL-C)' and reduce future myocardial infarctions.\n\nClinical & Labs: CAD + T2D | On Rosuvastatin 40 mg QD | LDL-C 58 mg/dL | HDL-C 33 mg/dL | TG 290 mg/dL\n\nWhat do the PROMINENT trial, ACCORD-Lipid, and the 2026 ACC/AHA guideline dictate regarding adding a fibrate to statin therapy here?",
+    "options": [
+      "A. Adding a fibrate (pemafibrate or fenofibrate) to statin therapy for ASCVD reduction is Class 3: No Benefit (PROMINENT: HR 1.03 despite 26% TG drop, with 2x VTE and unchanged ApoB), and combining Gemfibrozil with a statin is strictly Class 3: Harm (rhabdomyolysis)",
+      "B. Pemafibrate 0.2 mg twice daily is Class 1, LOE A because PROMINENT reduced MACE by 26% in T2D with low HDL-C",
+      "C. Gemfibrozil 600 mg twice daily is the safest fibrate to combine with rosuvastatin 40 mg",
+      "D. Fenofibrate 160 mg daily proved a significant 30% reduction in overall MACE in ACCORD-Lipid",
+      "E. Stop rosuvastatin and treat with fenofibrate monotherapy because triglycerides are more atherogenic than LDL-C"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: PROMINENT [NEJM 2022] / ACCORD-Lipid). In the landmark 10,497-patient PROMINENT trial of T2D patients with TG 200-499 and HDL-C <=40 on statins, pemafibrate lowered TG by 26% yet completely FAILED to reduce MACE (10.9% vs 10.6%; HR 1.03, p=0.67) because lipolysis converted remnants into LDL particles (+12.3% LDL-C, unchanged ApoB) while DOUBLING VTE (HR 2.05) and increasing renal events. Together with neutral ACCORD-Lipid, routine fibrates added to statins for ASCVD reduction are Class 3: No Benefit (LOE A), and Gemfibrozil + statin is Class 3: Harm due to OATP1B1/glucuronidation inhibition causing severe rhabdomyolysis. Why not others: Fibrates (specifically fenofibrate, never gemfibrozil with statins) are reserved for severe hypertriglyceridemia (TG >=500-1000 mg/dL) to prevent acute pancreatitis, not ASCVD reduction in moderate HTG."
+  },
+  {
+    "id": 17,
+    "topic": "Familial Chylomicronemia Syndrome & ApoC-III RNA Therapies",
+    "stem": "A 36-year-old man with genetically confirmed Familial Chylomicronemia Syndrome (FCS) has suffered 3 hospitalizations for hypertriglyceridemic acute pancreatitis over the past 2 years despite strict <5% dietary fat restriction, complete alcohol abstinence, fenofibrate 145 mg daily, and prescription omega-3 ethyl esters 4 g daily. His fasting triglyceride level remains 2,180 mg/dL.\n\nClinical & Labs: Age 36 | Genetically Confirmed FCS | 3 Prior Acute Pancreatitis Episodes | Fasting TG 2,180 mg/dL despite maximal diet + fenofibrate + Rx omega-3\n\nUnder the 2026 ACC/AHA Dyslipidemia Guideline, which of the following therapies carries a new Class 2a recommendation to prevent recurrent acute pancreatitis, and what important caveat emerged from the 2026 ESSENCE-TIMI 73b CTA substudy?",
+    "options": [
+      "A. Start high-dose atorvastatin 80 mg plus evolocumab, which lowers chylomicron triglycerides by 85%",
+      "B. Initiate ApoC-III targeted RNA therapy (Olezarsen or Plozasiran—2026 Class 2a, BALANCE & PALISADE: 44-80% lower TG and 83-88% lower acute pancreatitis); note that ESSENCE-TIMI 73b showed ApoC-III inhibition did NOT regress coronary plaque in moderate HTG, keeping its primary role focused on pancreatitis prevention in severe HTG/chylomicronemia",
+      "C. Start extended-release niacin 2,000 mg daily to cure FCS",
+      "D. Perform elective cholecystectomy to prevent triglyceride-induced pancreatitis",
+      "E. Start bempedoic acid 180 mg daily"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: BALANCE [Olezarsen, NEJM 2024] / PALISADE [Plozasiran, NEJM 2024] / ESSENCE-TIMI 73b). A major 2026 ACC/AHA addition is Class 2a, LOE B-R support for ApoC-III targeted RNA therapy—GalNAc-ASO Olezarsen (BALANCE, NEJM 2024: -43.5% TG and 88% lower acute pancreatitis, RR 0.12 in FCS; with BRIDGE-TIMI 73a demonstrating ~50% TG lowering in non-FCS HTG) or quarterly siRNA Plozasiran (PALISADE, NEJM 2024: -80% TG and 83% lower acute pancreatitis, OR 0.17)—in FCS or refractory chylomicronemia (TG >=880-1000 mg/dL). Crucially, the ESSENCE-TIMI 73b serial coronary CTA substudy showed that despite ~60% TG lowering in moderate HTG (150-499), Olezarsen did NOT reduce 12-month coronary plaque progression—confirming LDL-C/ApoB therapies drive plaque regression while ApoC-III RNA therapy targets severe HTG pancreatitis. Why not others: Statins, PCSK9 mAbs, and bempedoic acid act via LDL-receptor upregulation and have minimal effect on massive chylomicronemia in LPL-deficient FCS."
+  },
+  {
+    "id": 18,
+    "topic": "Primary Prevention Statins in Older Adults >75 Years (STAREE)",
+    "stem": "A healthy, physically active 76-year-old woman with no history of clinical ASCVD, diabetes, or cognitive impairment presents for an annual wellness visit. Her fasting LDL-C is 146 mg/dL, HDL-C 58 mg/dL, TG 105 mg/dL, and BP is 128/76 mmHg on amlodipine. She asks whether starting a primary prevention statin at her age actually prevents heart attacks and strokes, and whether statins cause dementia.\n\nClinical & Labs: Age 76 | Healthy, independent, no CVD/DM/dementia | LDL-C 146 mg/dL | Asking about primary prevention statin\n\nHow do the March 2026 ACC/AHA guideline and the subsequent August 2026 ESC Congress STAREE trial (N=9,971) inform your shared decision-making?",
+    "options": [
+      "A. De novo statins are Class 3: Harm in all adults aged >75 years because STAREE showed increased dementia and myopathy",
+      "B. While the March 2026 guideline assigned Class 2b to de novo moderate-intensity statin/ezetimibe in primary prevention adults >75 yrs (EWTOPIA 75), the subsequent August 2026 STAREE trial (Atorvastatin 40 mg in healthy adults >=70 yrs, mean age 74.7) proved a 30% relative reduction in hard MACE with zero increase in cognitive decline or myopathy (though the co-primary geriatric disability-free survival composite was neutral)",
+      "C. STAREE proved atorvastatin 40 mg reduced Alzheimer's dementia by 45% in healthy older adults",
+      "D. Only ezetimibe monotherapy has ever shown cardiovascular benefit in adults >=70 years",
+      "E. Only adults with LDL-C >=190 mg/dL benefit from statins after age 75"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: STAREE [Aug 2026] / EWTOPIA 75 / PROSPER). At the March 2026 ACC/AHA data lock, continuing an existing statin >75 yrs was Class 2a while initiating a de novo moderate-intensity statin or ezetimibe (EWTOPIA 75: 34% lower MACE) was Class 2b. Five months later at ESC Congress (Aug 2026), STAREE (N=9,971 healthy adults >=70 yrs without CVD/DM/dementia) demonstrated that Atorvastatin 40 mg daily achieved a 30% relative reduction in Major Cardiovascular Events (CV death, MI, or stroke) over 5.9 years with zero excess cognitive decline or myopathy, while the co-primary disability-free survival composite was neutral (12.8% vs 13.6%). Why not others: Statins neither cause dementia nor have proven primary Alzheimer's prevention; PREVENTABLE (N=20,000, age >=75) will add further US data."
+  },
+  {
+    "id": 19,
+    "topic": "Early Post-MI PCSK9 Inhibition & AMUNDSEN Trial Nuance",
+    "stem": "A 58-year-old man is admitted with an acute STEMI and undergoes successful primary PCI. During rounds, a resident cites the August 2026 AMUNDSEN trial (JAMA 2026) and asks how to reconcile its neutral 1-year clinical composite result with HUYGENS, PACMAN-AMI, and FOURIER when deciding on early PCSK9 monoclonal antibody initiation after acute MI.\n\nClinical & Labs: Acute STEMI post-PCI | Baseline LDL-C 142 mg/dL | Started Atorvastatin 80 mg + Ezetimibe 10 mg | Considering early Evolocumab\n\nWhich of the following is the most accurate interpretation of the AMUNDSEN trial (Aug 2026) in clinical context?",
+    "options": [
+      "A. AMUNDSEN proved Evolocumab fails to lower LDL-C during acute myocardial infarction",
+      "B. AMUNDSEN proved Evolocumab increases 1-year mortality and is now Class 3: Harm in acute MI",
+      "C. In AMUNDSEN, immediate pre-PCI Evolocumab dramatically improved 12-month dual goal attainment (<55 mg/dL & >=50% drop) with excellent safety, but the 1-year clinical composite (death/unplanned CV hospitalization) was neutral (14.6% vs 15.4%; OR 0.94, p=0.59)—reinforcing that while early PCSK9i rapidly stabilizes vulnerable plaque (HUYGENS/PACMAN-AMI), clinical MACE curve separation requires >12 months of sustained exposure (FOURIER/ODYSSEY)",
+      "D. AMUNDSEN proved 12 months of Evolocumab can permanently replace statins after MI",
+      "E. AMUNDSEN proved that LDL-C <55 mg/dL provides no benefit after acute MI"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: AMUNDSEN [Aug 2026] / HUYGENS / PACMAN-AMI / FOURIER). In AMUNDSEN (ESC Aug 2026 / JAMA 2026, N~2,400), immediate pre-PCI Evolocumab + high-intensity statin dramatically improved 12-month <55 mg/dL attainment safely, but 1-year all-cause death or unplanned CV hospitalization did not differ significantly (14.6% vs 15.4%; OR 0.94, p=0.59). This mirrors the landmark biology of FOURIER and ODYSSEY OUTCOMES: plaque fibrous-cap thickening occurs within 12 months (HUYGENS, PACMAN-AMI), while hard clinical MACE divergence widens substantially beyond Year 1 (being tested over multi-year follow-up in EVOLVE-MI). Why not others: Evolocumab safely and potently lowers LDL-C in acute MI and remains Class 1, LOE A for Very High-Risk ASCVD not at <55 mg/dL on maximal statin +/- ezetimibe."
+  },
+  {
+    "id": 20,
+    "topic": "2026 ACC/AHA vs. ESC/EAS Targets & Oral Lipid Pipeline",
+    "stem": "A 63-year-old man with recurrent myocardial infarctions (second MI occurred 14 months after his first despite rosuvastatin 40 mg + ezetimibe 10 mg; current LDL-C 52 mg/dL) asks two questions during a lipid clinic visit: (1) whether European guidelines set an even lower LDL-C goal than the 2026 US guideline for recurrent events within 2 years, and (2) whether any once-daily oral pills are emerging that lower LDL-C by 40-60% like injectable PCSK9 antibodies.\n\nClinical Data: 2 MIs within 2 years on maximal statin + ezetimibe | Current LDL-C 52 mg/dL | Comparing 2026 ACC/AHA vs ESC/EAS & oral pipeline\n\nWhich of the following answers is completely accurate?",
+    "options": [
+      "A. Both 2026 ACC/AHA and ESC/EAS mandate a Class 1 target of LDL-C <40 mg/dL for all ASCVD patients, and no oral PCSK9 or selective CETP inhibitors exist",
+      "B. While the 2026 ACC/AHA guideline sets <55 mg/dL as its lowest VHR ASCVD goal (without a <40 tier), ESC/EAS includes an Extreme-Risk Class IIb target of LDL-C <40 mg/dL for a 2nd vascular event within 2 years; meanwhile, once-daily oral PCSK9i Enlicitide (~56-61% lower LDL-C, CORALreef) and selective oral CETPi Obicetrapib (-33-41% LDL-C & -33-45% Lp(a), BROADWAY; -48.6% w/ ezetimibe, TANDEM) are in Phase 3 CVOTs",
+      "C. Legacy torcetrapib (ILLUMINATE) is approved as the first-line oral CETP inhibitor for recurrent MI",
+      "D. The 2026 ACC/AHA guideline classifies all stable ASCVD patients as <55 mg/dL and uses SCORE2 instead of PREVENT-ASCVD",
+      "E. Oral PCSK9 inhibitors lower LDL-C by only 10% and raise Lp(a) by 30%"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2026 ACC/AHA vs ESC/EAS / CORALreef / BROADWAY & TANDEM). The 2026 ACC/AHA guideline converges heavily with ESC/EAS by reinstating numeric goals (<55 for VHR ASCVD, <70 for Not-VHR ASCVD), but key transatlantic differences remain: (1) ESC/EAS classifies ALL clinical ASCVD as <55 mg/dL and offers a Class IIb <40 mg/dL Extreme-Risk target for a 2nd vascular event within 2 years; (2) ACC/AHA uses race-free PREVENT-ASCVD (Cutoffs <3 / 3-<5 / 5-<10 / >=10%) vs European SCORE2. In the oral pipeline, Enlicitide (CORALreef: ~56-61% lower LDL-C, ~25% lower Lp(a)) and Obicetrapib (BROADWAY/TANDEM: 33-49% lower LDL-C, ~33-45% lower Lp(a), zero BP toxicity) await hard CVOTs (CORALreef Outcomes, PREVAIL). Why not others: Torcetrapib (ILLUMINATE) caused +58% mortality via off-target aldosterone/BP rise (Class 3: Harm). ACC/AHA splits ASCVD into Not-VHR (<70) and VHR (<55) and uses PREVENT-ASCVD (not SCORE2)."
+  },
+  {
+    "id": 21,
+    "topic": "Secondary Dyslipidemia: Overt Hypothyroidism & Statin Myopathy",
+    "stem": "A 56-year-old woman with no history of ASCVD presents with 3 months of worsening fatigue, cold intolerance, mild weight gain, and diffuse thigh aching that started 4 weeks after her prior clinician began atorvastatin 40 mg daily for a markedly elevated LDL-C. Physical examination shows dry skin, mild periorbital puffiness, delayed relaxation phase of ankle reflexes, and normal 5/5 muscle strength.\n\nLabs: TC 298 mg/dL | HDL-C 44 mg/dL | TG 200 mg/dL | LDL-C 214 mg/dL | CK 540 U/L (ULN 200) | TSH 48 mIU/L | Free T4 0.4 ng/dL | Normal urinalysis\n\nWhich of the following is the MOST appropriate next step in management?",
+    "options": [
+      "A. Add evolocumab 140 mg SC every 2 weeks immediately because her LDL-C exceeds 190 mg/dL",
+      "B. Hold atorvastatin temporarily, initiate levothyroxine replacement for overt hypothyroidism, and recheck her lipid panel and CK once euthyroid (in ~6-8 weeks) before deciding on long-term lipid-lowering therapy",
+      "C. Increase atorvastatin to 80 mg daily and add ezetimibe 10 mg daily",
+      "D. Order genetic testing for Familial Hypercholesterolemia today",
+      "E. Start prednisone 60 mg daily for presumed statin-induced autoimmune myositis"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: ACC/AHA Secondary Dyslipidemia Evaluation). Before diagnosing primary severe hypercholesterolemia (LDL-C >=190 mg/dL) or escalating statin therapy, clinicians MUST exclude secondary causes—classically overt hypothyroidism (reduces hepatic LDL receptor expression), nephrotic syndrome (urinalysis/urine protein), cholestatic liver disease (primary biliary cholangitis), poorly controlled diabetes, and medications. Furthermore, untreated hypothyroidism is a major reversible risk factor for statin-induced myopathy and CK elevation. Holding the statin temporarily, correcting hypothyroidism with levothyroxine, and repeating the lipid panel once euthyroid frequently normalizes LDL-C completely without unnecessary lifelong lipid drugs. Why not others: Adding evolocumab (A) or escalating atorvastatin (C) during overt hypothyroidism risks severe rhabdomyolysis and fails to treat the root cause."
+  },
+  {
+    "id": 22,
+    "topic": "Anti-HMGCR Immune-Mediated Necrotizing Myopathy (IMNM)",
+    "stem": "A 64-year-old man who had been taking atorvastatin 80 mg daily for 3 years without issue developed progressive difficulty rising from chairs and lifting his arms overhead 2 months ago. Atorvastatin was completely discontinued 6 weeks ago when his serum CK was 4,200 U/L. Despite being off all statins for 6 weeks, his proximal muscle weakness has WORSENED (now 3/5 hip flexion and shoulder abduction), and repeat CK today has climbed to 7,850 U/L. TSH is normal, and no cutaneous rash is present.\n\nLabs: Off statin x 6 weeks | Progressive proximal weakness (3/5) | CK 7,850 U/L (rising) | AST 210 U/L | ALT 185 U/L | Normal GGT & Bilirubin | Serum Anti-HMGCR IgG Antibody: Strongly Positive\n\nWhich of the following is the MOST appropriate management?",
+    "options": [
+      "A. Reassure him that benign statin myalgia takes up to 6 months to resolve and observe off therapy",
+      "B. Switch to hydrophilic rosuvastatin 5 mg twice weekly plus coenzyme Q10",
+      "C. Permanently contraindicate ALL statins (including low-dose hydrophilic statins), initiate immunosuppressive therapy (systemic corticosteroids plus a steroid-sparing agent such as methotrexate, azathioprine, mycophenolate, or IVIG), and use nonstatins (ezetimibe/PCSK9i) for lipid control",
+      "D. Perform a liver biopsy because AST/ALT >180 U/L indicates acute statin-induced liver failure",
+      "E. Initiate bempedoic acid plus pitavastatin 1 mg daily"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: Anti-HMGCR Statin-Associated Immune-Mediated Necrotizing Myopathy). Unlike self-limited toxic statin myopathy (which resolves within weeks of drug cessation), anti-HMGCR immune-mediated necrotizing myopathy (IMNM) is a rare autoimmune myopathy characterized by progressive symmetric proximal weakness and markedly elevated CK (often >2,000-10,000 U/L) that PERSISTS OR WORSENS after statin discontinuation, confirmed by anti-HMGCR antibodies (and myofiber necrosis with minimal inflammation on biopsy). Management requires permanent avoidance of ALL statins (never rechallenge—B, E) and prompt immunosuppression (glucocorticoids + methotrexate/azathioprine/IVIG/rituximab). Note that AST/ALT elevation here originates from skeletal muscle necrosis (normal GGT/bilirubin), NOT acute liver failure (D)."
+  },
+  {
+    "id": 23,
+    "topic": "Statin Safety in MASLD (NAFLD) & Liver Enzyme Monitoring",
+    "stem": "A 55-year-old man with type 2 diabetes, obesity (BMI 34 kg/m²), hypertension, and metabolic dysfunction-associated steatotic liver disease (MASLD; confirmed on abdominal ultrasound with mild F1 fibrosis on elastography) presents for preventive cardiology care. His 10-year PREVENT-ASCVD risk is 12.6% and his fasting LDL-C is 144 mg/dL. Baseline liver enzymes show mild stable transaminase elevation.\n\nLabs: ALT 68 U/L (ULN 40) | AST 52 U/L (ULN 40) | Total Bilirubin 0.7 mg/dL | Alkaline Phosphatase 84 U/L | Platelets 235,000/uL | INR 1.0 | LDL-C 144 mg/dL\n\nWhich of the following is the MOST appropriate statin initiation and hepatic monitoring plan?",
+    "options": [
+      "A. Initiate a high-intensity statin (e.g., atorvastatin 40-80 mg or rosuvastatin 20-40 mg daily) because statins are safe and reduce CV mortality in MASLD/compensated chronic liver disease, and do NOT perform routine periodic LFT monitoring unless symptoms of hepatotoxicity develop",
+      "B. Withhold all statin therapy permanently because baseline ALT >40 U/L is an absolute contraindication",
+      "C. Start a moderate-intensity statin only if ALT falls below 40 U/L after 12 months of vitamin E",
+      "D. Initiate atorvastatin 40 mg daily and mandate monthly liver enzyme checks indefinitely, stopping the statin if ALT reaches 1.5x ULN",
+      "E. Substitute fenofibrate 145 mg daily because fibrates never elevate transaminases"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: GREACE / IDEAL / FDA Statin Labeling / AASLD MASLD Guidance). Mild baseline transaminase elevations (<3x ULN) due to MASLD/NAFLD or compensated chronic liver disease are NOT contraindications to statin therapy (only acute liver failure or decompensated cirrhosis is a contraindication). Post-hoc RCT analyses (GREACE, IDEAL) demonstrated that patients with baseline fatty-liver transaminitis derive even GREATER relative CV risk reduction on statins while transaminases frequently IMPROVE rather than worsen. Per FDA and ACC/AHA guidance, obtain baseline LFTs before starting a statin, but do NOT perform routine serial LFT monitoring in asymptomatic patients—recheck only if clinical symptoms of liver injury (jaundice, dark urine, RUQ pain, severe fatigue) arise (D)."
+  },
+  {
+    "id": 24,
+    "topic": "Acute Hypertriglyceridemia-Induced Pancreatitis",
+    "stem": "A 44-year-old man with poorly controlled type 2 diabetes and heavy alcohol use presents to the emergency department with 12 hours of severe epigastric pain radiating to his back and intractable vomiting. Abdominal CT confirms acute interstitial edematous pancreatitis without gallstones or biliary dilation. Laboratory serum is visibly lipemic.\n\nVitals & Labs: BP 124/76 mmHg | HR 108/min | Temp 37.6°C | Lipase 1,420 U/L | Triglycerides 2,450 mg/dL | Glucose 286 mg/dL | Venous pH 7.39 | HCO3- 23 mEq/L | Anion Gap 11 | Cr 1.0 mg/dL | Calcium 8.4 mg/dL\n\nIn addition to NPO status, aggressive IV lactated Ringer's resuscitation, and analgesia, which targeted triglyceride-lowering therapy is MOST appropriate on admission?",
+    "options": [
+      "A. Start oral atorvastatin 80 mg daily plus oral ezetimibe 10 mg daily",
+      "B. Initiate a continuous intravenous regular insulin infusion (e.g., 0.1 units/kg/hr with dextrose supplementation once glucose <200-250 mg/dL) and serial monitoring of potassium and triglycerides until TG <500 mg/dL",
+      "C. Administer a single IV bolus of unfractionated heparin 10,000 units as standalone definitive therapy",
+      "D. Perform emergent laparoscopic cholecystectomy tonight",
+      "E. Start oral gemfibrozil 600 mg twice daily and allow a low-fat oral diet immediately"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: Endocrine Society & ACG Acute Pancreatitis HTG Guidelines). Severe hypertriglyceridemia (typically TG >1,000 mg/dL) triggers acute pancreatitis via pancreatic lipase-mediated generation of toxic free fatty acids and capillary hyperviscosity. Alongside NPO status, IV crystalloid resuscitation, and pain control, continuous IV REGULAR INSULIN infusion (even without DKA—co-infusing D5W/D10W once glucose drops <200-250 mg/dL and repleting K+) rapidly activates endothelial lipoprotein lipase (LPL), typically cutting TG by 50-75% within 24-48 hours until safely <500 mg/dL (followed by oral fenofibrate/omega-3/diabetes control once eating). Plasmapheresis is reserved for refractory severe organ failure, worsening lactic acidosis/hypocalcemia, or pregnancy. Why not others: Oral statins/ezetimibe (A) and oral fibrates in an NPO vomiting patient (E) act too slowly acutely; heparin monotherapy (C) causes transient LPL release followed by rebound HTG and bleeding risk."
+  },
+  {
+    "id": 25,
+    "topic": "Statin-Associated New-Onset Diabetes: Risk-Benefit Counseling",
+    "stem": "A 61-year-old man with stable coronary artery disease (prior NSTEMI 1 year ago), obesity (BMI 32 kg/m²), and baseline prediabetes (HbA1c 6.3% prior to statin therapy) returns for follow-up 9 months after starting rosuvastatin 40 mg daily. His LDL-C has fallen from 152 mg/dL to 54 mg/dL without muscle symptoms. Routine metabolic testing today shows his HbA1c has increased to 6.6% (confirmed on repeat testing at 6.6%), meeting criteria for new-onset type 2 diabetes mellitus. He asks whether he should stop rosuvastatin to reverse his diabetes.\n\nClinical & Labs: Prior NSTEMI | BMI 32 kg/m² | Baseline HbA1c 6.3% -> Repeat HbA1c 6.6% | On Rosuvastatin 40 mg -> LDL-C 54 mg/dL\n\nWhich of the following is the MOST appropriate clinical recommendation?",
+    "options": [
+      "A. Discontinue rosuvastatin immediately and switch to dietary management alone",
+      "B. Reduce rosuvastatin 40 mg to pravastatin 10 mg daily to prioritize glycemic normalization over LDL-C control",
+      "C. Continue rosuvastatin 40 mg daily uninterrupted—counseling that statin-associated new-onset diabetes occurs primarily in patients already near the diagnostic threshold (~0.1-0.2% absolute excess/year) and is vastly outweighed by the large reduction in MI, stroke, and CV death—while intensifying lifestyle intervention and diabetes management",
+      "D. Stop rosuvastatin and replace it with extended-release niacin 1,500 mg daily",
+      "E. Stop rosuvastatin and replace it with fenofibrate 145 mg daily"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: JUPITER / CTT Meta-Analysis / 2026 ACC/AHA Dyslipidemia Guideline). High-intensity statins modestly accelerate crossing the HbA1c >=6.5% threshold (~10-20% relative increase; ~0.1-0.2% absolute excess per year), overwhelmingly concentrated in patients who already have prediabetes or metabolic syndrome (baseline HbA1c 6.3%, BMI 32). Across JUPITER and the CTT meta-analyses, the number of major cardiovascular events prevented vastly exceeds new diabetes diagnoses (roughly 5-9+ MACE prevented per 1 excess diabetes case in secondary prevention), and patients who develop diabetes on statins still enjoy the full CV mortality benefit. Therefore, guidelines issue a Class 1 recommendation to CONTINUE statin therapy alongside lifestyle/glycemic care (A, B). Niacin worsens hyperglycemia even more severely without CV benefit (D)."
+  },
+  {
+    "id": 26,
+    "topic": "Statin Drug-Drug Interactions in Solid-Organ Transplant Recipients",
+    "stem": "A 57-year-old man who underwent orthotopic heart transplantation 2 years ago presents with persistent hyperlipidemia (LDL-C 148 mg/dL, Non-HDL-C 178 mg/dL). His immunosuppressive regimen includes cyclosporine (a potent inhibitor of both CYP3A4 and hepatic OATP1B1 transporters), mycophenolate mofetil, and low-dose prednisone. His renal function is stable (eGFR 62 mL/min/1.73m²).\n\nClinical & Labs: Heart Transplant Recipient on Cyclosporine | LDL-C 148 mg/dL | eGFR 62 | Baseline CK 95 U/L\n\nTo minimize the risk of severe statin-induced rhabdomyolysis while providing transplant vasculopathy protection, which of the following statin regimens is SAFEST to initiate?",
+    "options": [
+      "A. Simvastatin 40 mg daily",
+      "B. Low-dose pravastatin 20 mg daily (or fluvastatin 20-40 mg daily)",
+      "C. Lovastatin 40 mg daily",
+      "D. Pitavastatin 4 mg daily",
+      "E. Atorvastatin 80 mg daily plus gemfibrozil 600 mg twice daily"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: AHA Scientific Statement on Statin Drug-Drug Interactions). Cyclosporine inhibits BOTH CYP3A4 and the hepatic uptake transporter OATP1B1, causing massive 5- to 20-fold surges in systemic statin exposure and high risk of rhabdomyolysis. Simvastatin (A), lovastatin (C), and pitavastatin (D—heavily OATP1B1-dependent; cyclosporine increases pitavastatin AUC ~4.6-fold, FDA contraindicated!) are strictly CONTRAINDICATED with cyclosporine, and high-dose atorvastatin (E) or gemfibrozil carries prohibitive myotoxicity risk. Low-dose PRAVASTATIN (20-40 mg; non-CYP metabolized, proven to reduce cardiac allograft vasculopathy and improve survival post-heart transplant) or FLUVASTATIN (20-40 mg; CYP2C9 metabolized) are the safest first-line statins alongside cyclosporine (low-dose rosuvastatin <=5 mg or atorvastatin <=10 mg only with extreme caution)."
+  },
+  {
+    "id": 27,
+    "topic": "ApoB & Non-HDL-C Discordance in Hypertriglyceridemia",
+    "stem": "A 59-year-old man with type 2 diabetes mellitus, central obesity, and prior non-ST-elevation MI 2 years ago (on atorvastatin 40 mg daily) returns for routine lipid follow-up. His fasting lipid panel shows Total Cholesterol 172 mg/dL, HDL-C 38 mg/dL, Triglycerides 340 mg/dL, and calculated LDL-C 66 mg/dL. Because of his elevated triglycerides, you also check Non-HDL-C (134 mg/dL) and Apolipoprotein B (108 mg/dL).\n\nLabs: Prior MI + T2D | On Atorvastatin 40 mg | LDL-C 66 mg/dL | TG 340 mg/dL | Non-HDL-C 134 mg/dL | ApoB 108 mg/dL\n\nWhich of the following interpretations and management plans is MOST accurate?",
+    "options": [
+      "A. Reassure him and make no medication changes because his LDL-C is below 70 mg/dL",
+      "B. Discontinue atorvastatin because his Total Cholesterol is only 172 mg/dL",
+      "C. Add gemfibrozil 600 mg twice daily to lower triglycerides while keeping atorvastatin 40 mg",
+      "D. Recognize that elevated triglycerides cause discordance where LDL-C underestimates true atherogenic particle burden (high Non-HDL-C 134 and ApoB 108 mg/dL); intensify ApoB-lowering therapy (uptitrate atorvastatin to 80 mg + add ezetimibe 10 mg, and consider PCSK9i/IPE as indicated) alongside glycemic and lifestyle optimization",
+      "E. Repeat the lipid panel in 2 years because ApoB has no relationship to ASCVD risk"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: 2026 ACC/AHA Non-HDL-C & ApoB Guidance / Discordance Analyses). Each atherogenic lipoprotein particle (LDL, VLDL, IDL, chylomicron remnants, Lp(a)) carries exactly ONE Apolipoprotein B (ApoB) molecule. In diabetes, obesity, and hypertriglyceridemia, cholesterol-depleted small dense LDL particles and triglyceride-rich remnants accumulate—causing classic 'discordance' where calculated LDL-C looks reassuring (66 mg/dL) while actual atherogenic particle number (ApoB 108 mg/dL; target <65-70 mg/dL in VHR/high-risk ASCVD) and Non-HDL-C (134 mg/dL; target <85-100 mg/dL) remain dangerously high. Cardiovascular risk tracks with ApoB and Non-HDL-C, NOT LDL-C alone (A). Intensifying statin + ezetimibe (and PCSK9i/IPE if needed) directly lowers ApoB and residual ASCVD risk. Gemfibrozil + statin is Class 3: Harm (C)."
+  },
+  {
+    "id": 28,
+    "topic": "Homozygous Familial Hypercholesterolemia (HoFH) & Evinacumab",
+    "stem": "A 22-year-old woman with genetically confirmed Homozygous Familial Hypercholesterolemia (biallelic null mutations in the LDLR gene with <2% residual LDL receptor activity) has had planar and tuberous cutaneous xanthomas since age 6 and mild supravalvular aortic root atherosclerosis. Her untreated baseline LDL-C was 540 mg/dL. Despite maximally tolerated rosuvastatin 40 mg daily, ezetimibe 10 mg daily, and evolocumab 420 mg SC monthly for 4 months, her LDL-C remains severely elevated at 318 mg/dL.\n\nClinical & Labs: Age 22 | HoFH (LDLR-null biallelic mutations) | Baseline LDL-C 540 -> On Rosuvastatin 40 + Ezetimibe 10 + Evolocumab 420 mg: LDL-C 318 mg/dL\n\nWhy did evolocumab produce minimal response, and which FDA-approved LDL-receptor-independent therapy is MOST effective next?",
+    "options": [
+      "A. PCSK9 inhibitors require functional LDL receptors to work; initiate IV Evinacumab (ANGPTL3 monoclonal antibody; ELIPSE HoFH: ~49% LDL-C reduction independent of LDLR activity) alongside consideration of lipoprotein apheresis (or lomitapide)",
+      "B. Switch evolocumab to inclisiran 284 mg SC every 6 months because siRNA PCSK9 inhibition works independently of LDL receptors",
+      "C. Switch rosuvastatin to bempedoic acid 180 mg monotherapy because bempedoic acid bypasses LDL receptors completely",
+      "D. Double evolocumab to 840 mg weekly because receptor-null HoFH simply requires higher PCSK9 antibody levels",
+      "E. Add colesevelam monotherapy, which lowers HoFH LDL-C by 70%"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: ELIPSE HoFH [NEJM 2020] / EAS HoFH Consensus). Statins, bempedoic acid, PCSK9 monoclonal antibodies (evolocumab/alirocumab), and inclisiran all clear circulating LDL predominantly by upregulating hepatic LDL receptors—so patients with receptor-negative (LDLR-null) Homozygous FH show blunted or absent responses to PCSK9-directed therapies (B, C, D). Evinacumab (15 mg/kg IV every 4 weeks) inhibits ANGPTL3, accelerating VLDL/IDL remnant clearance via endothelial lipase completely INDEPENDENT of LDL receptor activity: in ELIPSE HoFH (NEJM 2020), evinacumab reduced LDL-C by 49% vs placebo even in LDLR-null patients. Lipoprotein apheresis and lomitapide (MTP inhibitor) are additional LDLR-independent modalities."
+  },
+  {
+    "id": 29,
+    "topic": "Non-Fasting Lipid Testing & Friedewald Equation Failure",
+    "stem": "A 53-year-old man with hypertension and metabolic syndrome undergoes a routine non-fasting screening lipid panel 2 hours after eating lunch. The laboratory report shows Total Cholesterol 248 mg/dL, HDL-C 38 mg/dL, Non-HDL-C 210 mg/dL, and Triglycerides 520 mg/dL; the automated lab software prints 'Unable to calculate LDL-C (Friedewald invalid)' in the LDL-C field.\n\nLabs (Non-Fasting): TC 248 mg/dL | HDL-C 38 mg/dL | Non-HDL-C 210 mg/dL | TG 520 mg/dL | Calculated Friedewald LDL-C: Invalid\n\nWhich of the following statements regarding lipid panel measurement and next steps is MOST accurate?",
+    "options": [
+      "A. Non-fasting lipid panels are never acceptable for initial cardiovascular risk screening in adults",
+      "B. Manually compute his LDL-C using the Friedewald formula (248 - 38 - 520/5 = 106 mg/dL) and rely on it as completely accurate",
+      "C. While non-fasting lipid panels are valid for routine initial screening in most adults, a non-fasting TG >=400 mg/dL invalidates the Friedewald equation and triggers a repeat FASTING lipid panel (using the Martin-Hopkins/Sampson equation, direct LDL-C, Non-HDL-C, or ApoB to assess atherogenic risk)",
+      "D. Admit the patient immediately for IV insulin infusion because TG 520 mg/dL causes imminent pancreatitis even without abdominal pain",
+      "E. Order a 24-hour urine lipid excretion assay"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: ACC/AHA Lipid Measurement Standards / Martin-Hopkins & Sampson Equations). Non-fasting lipid panels are endorsed (Class 1) for initial screening and routine follow-up in most adults because Total Cholesterol, HDL-C, Non-HDL-C, ApoB, and Lp(a) change minimally postprandially (A). However, the classic Friedewald equation (LDL-C = TC - HDL-C - TG/5) assumes a fixed 5:1 TG:VLDL-C ratio and becomes inaccurate when TG >=400 mg/dL (overestimating VLDL-C and falsely underestimating LDL-C; B) or when LDL-C <70 mg/dL. Whenever non-fasting TG >=400 mg/dL, guidelines recommend repeating a FASTING lipid panel and relying on updated equations (Martin-Hopkins or NIH Sampson equation, valid up to TG 800 mg/dL), direct LDL-C, Non-HDL-C, or ApoB. IV insulin is reserved for acute HTG pancreatitis (D)."
+  },
+  {
+    "id": 30,
+    "topic": "Type III Dysbetalipoproteinemia (Remnant Lipoprotein Disease)",
+    "stem": "A 51-year-old man with obesity, mild hypothyroidism, and premature peripheral artery disease (claudication at 2 blocks) is referred to lipid clinic after his routine fasting lipid panel showed marked, nearly equal elevations of both total cholesterol and triglycerides. Physical examination reveals distinctive yellow-orange lipid deposits within the creases of his palms (xanthoma striata palmaris) and firm tuberous xanthomas over both elbows.\n\nLabs: TC 392 mg/dL | TG 410 mg/dL | HDL-C 38 mg/dL | Non-HDL-C 354 mg/dL | ApoB 78 mg/dL (ApoB/TC ratio 0.20; Non-HDL-C/ApoB ratio 4.5) | Ultracentrifugation: Broad beta-VLDL band\n\nWhich underlying genetic defect and management strategy are MOST likely?",
+    "options": [
+      "A. Homozygous Lipoprotein Lipase (LPL) deficiency — treat with strict <5% fat diet and olezarsen only",
+      "B. Heterozygous PCSK9 gain-of-function mutation — treat with evolocumab monotherapy",
+      "C. Abetalipoproteinemia (MTP deficiency) — treat with fat-soluble vitamin supplementation",
+      "D. Apolipoprotein E2/E2 homozygosity (Type III Dysbetalipoproteinemia / Familial Dysbetalipoproteinemia)—treat secondary triggers (obesity, hypothyroidism, diabetes, alcohol) and initiate statin therapy (adding fenofibrate if severe residual hypertriglyceridemia persists)",
+      "E. Sitosterolemia (ABCG5/ABCG8 deficiency) — treat exclusively with high-dose niacin"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: Type III Familial Dysbetalipoproteinemia). Yellow-orange palmar crease xanthomas (xanthoma striata palmaris—virtually pathognomonic!), tuberous xanthomas on extensor elbows/knees, premature PAD/CAD, nearly equimolar TC and TG (~300-500 mg/dL each), and a disproportionately LOW ApoB relative to Total Cholesterol/Non-HDL-C (because cholesterol- and TG-rich beta-VLDL/chylomicron remnants carry far more lipid per ApoB molecule; Non-HDL-C/ApoB ratio >2.6) define Type III Dysbetalipoproteinemia. It results from ApoE2/E2 homozygosity (impairing hepatic remnant receptor binding) unmasked by a 'second hit' (obesity, hypothyroidism, diabetes, alcohol, estrogen). Management addresses secondary metabolic triggers aggressively plus statin therapy (highly responsive; add fenofibrate if persistent severe HTG). Why not others: LPL deficiency (A) causes massive chylomicronemia (TG >1,000-2,000) with eruptive xanthomas and pancreatitis; abetalipoproteinemia (C) causes near-zero ApoB/TC and acanthocytosis; sitosterolemia (E) is treated with ezetimibe (blocks plant sterol absorption via NPC1L1)."
+  }
+]
