@@ -14,5 +14,13 @@
     "files": [
       "banks/gastroenterology/ibd.json"
     ]
+  },
+  {
+    "id": "pulmonary",
+    "name": "Pulmonary Disease",
+    "weight": 9,
+    "files": [
+      "banks/pulmonary/pe.json"
+    ]
   }
 ]
