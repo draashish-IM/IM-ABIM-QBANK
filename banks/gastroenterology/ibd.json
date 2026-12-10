@@ -278,5 +278,146 @@
     ],
     "answer": 1,
     "rationale": "Correct: B. Patients who are HBsAg-positive carry a high risk of severe or fulminant Hepatitis B reactivation upon starting anti-TNF therapy and/or immunomodulators. Antiviral prophylaxis with a high-barrier nucleos(t)ide analogue (entecavir or tenofovir) must be started prior to or concurrently with immunosuppression and continued for >=6–12 months after cessation (ACG 2025 Preventive Care Update, PMID: 40701559). Additionally, patients on thiopurines require regular full-body dermatology exams for non-melanoma skin cancer (which persists even AFTER stopping thiopurines, making D false) and anti-TNF therapy warrants melanoma vigilance. Monitoring ALT alone risks fatal reactivation (A), HBV vaccine is ineffective in active HBsAg+ infection (C), and isoniazid treats latent TB, not HBV (E)."
+  },
+  {
+    "id": 21,
+    "topic": "Pregnancy & Lactation Management in IBD (PIANO)",
+    "stem": "A 29-year-old woman with moderate-to-severe ileocolonic Crohn's disease maintained in deep steroid-free endoscopic remission on infliximab 5 mg/kg IV every 8 weeks presents at 10 weeks' gestation for prenatal IBD counseling. She feels completely well with 1 formed stool daily and a normal fecal calprotectin (32 µg/g). She asks whether she should stop infliximab in the third trimester to avoid fetal drug transfer, or switch to an oral small-molecule agent such as upadacitinib or methotrexate during pregnancy.\n\nClinical & Labs: 10 weeks' gestation | Crohn's disease in remission on infliximab q8w | Hb 12.1 g/dL | CRP 1.8 mg/L | Fecal calprotectin 32 µg/g\n\nWhich of the following counseling recommendations is MOST appropriate per the PIANO registry and AGA/ACG IBD pregnancy guidance?",
+    "options": [
+      "A. Discontinue infliximab immediately in the first trimester and rely solely on prednisone if a flare occurs",
+      "B. Continue infliximab on schedule throughout all three trimesters and during breastfeeding (avoiding unnecessary third-trimester discontinuation that risks maternal flare), while confirming that methotrexate, JAK inhibitors (upadacitinib/tofacitinib), and S1P modulators are contraindicated in pregnancy",
+      "C. Switch infliximab to oral upadacitinib 15 mg daily because oral small molecules do not cross the placenta",
+      "D. Switch infliximab to subcutaneous methotrexate 15 mg weekly during the second trimester",
+      "E. Stop infliximab at week 22 and prohibit breastfeeding while on any biologic therapy"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: PIANO Registry [Gastroenterology 2021] / AGA IBD in Pregnancy Care Pathway). The single greatest threat to pregnancy outcomes in IBD (preterm birth, low birth weight, spontaneous abortion) is ACTIVE MATERNAL DISEASE, not biologic therapy. In the prospective PIANO cohort (>1,400 pregnancies), continuing anti-TNF agents (infliximab, adalimumab, certolizumab), vedolizumab, and ustekinumab throughout pregnancy—including the third trimester—was NOT associated with congenital malformations, developmental delay, or increased serious infant infections; uninterrupted dosing prevents third-trimester/postpartum flares (A, E). Negligible biologic levels enter breast milk and are degraded in the infant gut, making breastfeeding safe (E). Why not others: Methotrexate (D) is strictly teratogenic (must be stopped >=3 months preconception), and oral small molecules—JAK inhibitors (upadacitinib/tofacitinib, C) and S1P receptor modulators (ozanimod/etrasimod)—cross the placenta with teratogenic risk and are contraindicated in pregnancy and lactation."
+  },
+  {
+    "id": 22,
+    "topic": "Thiopurine-Induced Acute Pancreatitis",
+    "stem": "A 34-year-old woman with steroid-dependent ulcerative colitis was started on oral azathioprine 150 mg daily 3 weeks ago (pre-treatment TPMT and NUDT15 genotypes were both normal). She presents to the emergency department with 18 hours of severe, constant epigastric pain radiating straight through to her back and persistent nausea. She drinks no alcohol, takes no other new medications, and has normal serum triglycerides and calcium. Right upper quadrant ultrasound demonstrates a normal gallbladder without gallstones or biliary dilation.\n\nVitals & Labs: BP 122/74 mmHg | HR 96/min | Temp 37.5°C | Serum Lipase 1,140 U/L (ULN 60) | AST 28 U/L | ALT 32 U/L | Total Bilirubin 0.6 mg/dL | Triglycerides 118 mg/dL | Normal CBC\n\nAlongside supportive IV fluid resuscitation and analgesia, which of the following long-term IBD medication decisions is MOST appropriate?",
+    "options": [
+      "A. Continue azathioprine at half dose (75 mg daily) once abdominal pain resolves",
+      "B. Discontinue azathioprine and switch immediately to oral 6-mercaptopurine 50 mg daily",
+      "C. Permanently discontinue azathioprine AND permanently avoid 6-mercaptopurine (idiosyncratic thiopurine-induced pancreatitis carries near-universal cross-reactivity between both agents), transitioning to an alternative non-thiopurine IBD therapy",
+      "D. Add oral allopurinol 100 mg daily to low-dose azathioprine to eliminate pancreatic toxicity",
+      "E. Rechallenge with azathioprine after checking 6-TGN and 6-MMP metabolite levels"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: ACG IBD Guidelines — Thiopurine Toxicity). Acute pancreatitis occurs in ~3–5% of IBD patients typically within the first 2–6 weeks of initiating azathioprine or 6-mercaptopurine. Crucially, thiopurine-induced pancreatitis is an IDIOSYNCRATIC (HLA-DQA1/DRB1-associated) hypersensitivity reaction completely independent of TPMT/NUDT15 status or drug dose (A, E). Because cross-reactivity between azathioprine (a prodrug of 6-MP) and 6-mercaptopurine for acute pancreatitis approaches 100%, BOTH azathioprine and 6-MP are permanently contraindicated (B). (Contrast: mild dose-independent nausea/dyspepsia on AZA can sometimes tolerate a careful switch to 6-MP, and high 6-MMP hepatotoxic shunting can respond to low-dose AZA + allopurinol [D]—neither applies to pancreatitis.)"
+  },
+  {
+    "id": 23,
+    "topic": "Reactive Therapeutic Drug Monitoring: Immunogenic Loss of Response",
+    "stem": "A 31-year-old man with moderate-to-severe ileocolonic Crohn's disease achieved clinical and endoscopic remission on infliximab 5 mg/kg IV every 8 weeks as monotherapy. Twelve months into maintenance therapy, he develops recurrent abdominal cramping, 5 loose stools/day, CRP 28 mg/L, and fecal calprotectin 890 µg/g. Stool C. difficile and enteric PCR panels are negative, and colonoscopy confirms recurrent active ileocolonic ulcerations. Reactive therapeutic drug monitoring (TDM) drawn immediately before his next scheduled infusion returns.\n\nLabs: Infliximab trough concentration <0.4 µg/mL (undetectable) | High-titer Anti-Infliximab Antibodies (ATI): 480 ng/mL (strongly positive)\n\nWhich of the following therapeutic adjustments is MOST appropriate per AGA Therapeutic Drug Monitoring guidelines?",
+    "options": [
+      "A. Escalate infliximab to 10 mg/kg every 4 weeks as monotherapy to overcome the antibodies",
+      "B. Discontinue infliximab and switch within class to another anti-TNF agent (e.g., adalimumab) combined with an immunomodulator (azathioprine or methotrexate) to prevent recurrent immunogenicity—or switch out of class",
+      "C. Continue infliximab 5 mg/kg every 8 weeks and add oral mesalamine 4.8 g daily",
+      "D. Administer a single dose of IV hydrocortisone before future infliximab infusions without changing his maintenance biologic",
+      "E. Permanently avoid all anti-TNF agents because high-titer anti-infliximab antibodies cross-react with adalimumab"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: AGA 2017 TDM Guideline / Roblin RCT [Gastroenterology 2020]). Reactive TDM categorizes secondary loss of response into three distinct pathways: (1) Low trough + NO/low antibodies (pharmacokinetic clearance) -> escalate dose or shorten interval; (2) Therapeutic/high trough + NO antibodies (mechanistic/pharmacodynamic failure) -> switch OUT of class; and (3) Undetectable trough + HIGH-TITER anti-drug antibodies (immunogenic failure, seen here) -> dose escalation alone is futile (A) and risks severe infusion reactions (D). Because anti-infliximab antibodies do NOT cross-react with other anti-TNF molecules (E), switching within class to adalimumab PLUS adding an immunomodulator (which significantly prevented secondary immunogenicity and failure in the Roblin RCT)—or switching out of class—is the evidence-based strategy. Oral 5-ASA is ineffective in CD (C)."
+  },
+  {
+    "id": 24,
+    "topic": "Cytomegalovirus (CMV) Colitis in Steroid-Refractory UC",
+    "stem": "A 47-year-old woman with extensive ulcerative colitis is on hospital day 5 of IV methylprednisolone 60 mg/day for an acute severe flare. Her stool frequency remains 10 bloody stools/day with persistent fever (38.3°C) and CRP 78 mg/L. Stool C. difficile PCR is negative. Unprepped flexible sigmoidoscopy performed on hospital day 2 demonstrated deep, punched-out longitudinal ulcers in the rectosigmoid colon. Pathology from ulcer-base biopsies returns today showing markedly enlarged endothelial and stromal cells with intranuclear 'owl's-eye' inclusions and dense positive CMV immunohistochemistry (>10 positive cells per high-power field).\n\nVitals & Labs: Temp 38.3°C | BP 112/70 mmHg | HR 104/min | Hb 9.4 g/dL | Biopsy IHC: High-density colonic tissue CMV infection\n\nWhich of the following is the MOST appropriate management step?",
+    "options": [
+      "A. Initiate IV ganciclovir 5 mg/kg every 12 hours (transitioning to oral valganciclovir once clinically improving to complete 2–3 weeks total), taper corticosteroids as tolerated, and coordinate multidisciplinary IBD rescue therapy/surgical oversight",
+      "B. Withhold antiviral therapy unless peripheral blood CMV viral load exceeds 100,000 copies/mL",
+      "C. Escalate IV methylprednisolone to 1,000 mg daily pulse therapy because CMV is always an innocent bystander",
+      "D. Start oral acyclovir 400 mg three times daily for 7 days",
+      "E. Perform immediate elective 1-stage IPAA without antiviral therapy"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: ACG 2025 UC Guideline / ECCO Opportunistic Infection Guidelines). Significant colonic tissue CMV reactivation—confirmed on ulcer-base histology by H&E intranuclear 'owl's-eye' inclusions and high-density immunohistochemistry (IHC) or high-level tissue PCR—is an important driver of steroid-refractory ASUC and increases colectomy risk if untreated. Note that peripheral blood CMV PCR has poor sensitivity for isolated colonic CMV disease and must NOT be required to treat biopsy-proven high-burden tissue CMV (B). Standard treatment is IV ganciclovir 5 mg/kg q12h for 3–5 days followed by oral valganciclovir 900 mg BID (total 14–21 days), while avoiding further steroid escalation (C) and continuing close IBD/surgical comanagement. Acyclovir has no meaningful activity against CMV (D), and 1-stage IPAA is contraindicated in acutely ill ASUC patients (E)."
+  },
+  {
+    "id": 25,
+    "topic": "Penetrating Crohn's Disease: Intra-Abdominal Abscess",
+    "stem": "A 28-year-old man with known ileal Crohn's disease (currently off biologic therapy due to lapse in insurance) presents to the emergency department with 4 days of worsening right lower quadrant pain, subjective chills, and decreased appetite. Examination reveals localized right lower quadrant guarding and a tender, indistinct fullness without diffuse peritoneal rigidity. CT enterography demonstrates active mural thickening of the distal terminal ileum with an adjacent 4.8-cm rim-enhancing fluid collection abutting the right psoas muscle consistent with an intra-abdominal abscess.\n\nVitals & Labs: Temp 38.8°C | BP 114/68 mmHg | HR 110/min | WBC 16,800/µL | CRP 124 mg/L | Lactate 1.5 mmol/L | CT: 4.8-cm RLQ abscess\n\nWhich of the following is the MOST appropriate initial management sequence?",
+    "options": [
+      "A. Start IV methylprednisolone 60 mg/day and infliximab 5 mg/kg IV immediately to close the underlying Crohn's fistula",
+      "B. Discharge home on oral budesonide 9 mg daily and oral metronidazole for 10 days",
+      "C. Perform immediate emergent open hemicolectomy with primary anastomosis tonight without antibiotics",
+      "D. Initiate broad-spectrum IV antibiotics (covering enteric gram-negatives and anaerobes) and arrange percutaneous image-guided drainage (interventional radiology), holding corticosteroids and biologics until sepsis and the abscess are controlled",
+      "E. Start oral azathioprine 2 mg/kg daily and observe without antibiotics or drainage"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: 2025 ACG Crohn's Disease Guideline / ECCO Surgical Guidelines). Penetrating (B3) Crohn's disease complicated by a localized intra-abdominal abscess (>3 cm) requires urgent source control BEFORE any immunosuppression: broad-spectrum IV antibiotics (e.g., piperacillin-tazobactam or ceftriaxone + metronidazole) plus percutaneous CT- or ultrasound-guided catheter drainage (high technical success and allows bowel-sparing resolution or safer delayed single-stage surgery). Starting IV steroids or anti-TNF therapy over an undrained abscess risks fatal intra-abdominal sepsis and perforation (A, B, E). Emergent surgery (C) is reserved for diffuse peritonitis/free perforation or failure of percutaneous drainage, and primary anastomosis is avoided in active gross sepsis."
+  },
+  {
+    "id": 26,
+    "topic": "Post-Ileal Resection: Bile Acid Diarrhea & Enteric Hyperoxaluria",
+    "stem": "A 49-year-old woman with Crohn's disease who underwent a 60-cm terminal ileal resection 3 years ago presents with 8 months of persistent watery, non-bloody diarrhea (6–7 stools/day) and a recent emergency department visit for an acute 5-mm calcium oxalate kidney stone. She has no abdominal pain, fever, or weight loss. Laboratory workup shows normal CRP (1.4 mg/L), normal fecal calprotectin (24 µg/g), and negative stool infectious studies. Recent ileocolonoscopy shows a completely healthy neo-terminal ileum and anastomosis (Rutgeerts score i0) and normal colon.\n\nLabs: CRP 1.4 mg/L | Fecal calprotectin 24 µg/g | Rutgeerts i0 | 24-hr Urine Oxalate: 78 mg/day (elevated; normal <40) | Serum B12 190 pg/mL (low)\n\nWhich of the following diagnoses and targeted interventions BEST address her diarrhea and recurrent nephrolithiasis?",
+    "options": [
+      "A. Active subclinical Crohn's flare — escalate biologic therapy to upadacitinib 45 mg daily",
+      "B. Bile acid malabsorption (choleretic diarrhea) and enteric hyperoxaluria from terminal ileal loss — start a bile acid sequestrant (cholestyramine or colesevelam) for diarrhea, recommend high fluids + low-oxalate/low-fat diet + oral calcium with meals to bind colonic oxalate (and replete Vitamin B12)",
+      "C. Bile acid diarrhea and uric acid nephrolithiasis — advise strict avoidance of all dietary calcium and start oral mesalamine",
+      "D. Short bowel syndrome — initiate lifelong total parenteral nutrition immediately",
+      "E. Pancreatic exocrine insufficiency — start pancrelipase monotherapy and restrict all fluid intake"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: Post-Ileal Resection Pathophysiology in Crohn's Disease). Normal CRP, normal fecal calprotectin, and Rutgeerts i0 confirm complete endoscopic remission—meaning escalating IBD immunosuppression will NOT help (A). Resection of the terminal ileum (<100 cm) impairs enterohepatic bile acid reabsorption (plus Vitamin B12 absorption): (1) Unabsorbed bile acids enter the colon and stimulate watery secretory diarrhea—treated with bile acid sequestrants (cholestyramine or colesevelam, separated from other oral meds by 2–4h); and (2) Unabsorbed intraluminal fatty acids bind dietary calcium (saponification), leaving free soluble oxalate to be hyperabsorbed by an intact colon (enteric hyperoxaluria -> calcium oxalate stones). Stone prevention requires high hydration, low-oxalate/low-fat diet, and ORAL CALCIUM WITH MEALS to bind dietary oxalate in the gut (strictly avoiding calcium restriction, which WORSENS enteric hyperoxaluria [C])."
+  },
+  {
+    "id": 27,
+    "topic": "Colorectal Dysplasia Surveillance & Resectable Polypoid LGD (SCENIC)",
+    "stem": "A 52-year-old man with a 14-year history of left-sided ulcerative colitis (maintained in deep endoscopic remission on vedolizumab) undergoes high-definition surveillance colonoscopy with virtual chromoendoscopy (narrow-band imaging). A single, well-circumscribed 1.2-cm sessile polypoid lesion is identified in the descending colon and resected completely en bloc via endoscopic mucosal resection (EMR). Pathology confirms low-grade dysplasia (LGD) with completely negative horizontal and vertical margins. Targeted biopsies of the flat mucosa surrounding the resection site and throughout the remaining colon show quiescent colitis with NO dysplasia.\n\nEndoscopy & Pathology: Quiescent UC | Single 1.2-cm well-demarcated polypoid LGD resected en bloc | Negative margins | Surrounding flat mucosa negative for dysplasia\n\nWhich of the following is the MOST appropriate next step per the SCENIC consensus and AGA Dysplasia Surveillance Update?",
+    "options": [
+      "A. Refer immediately for total proctocolectomy with ileal pouch-anal anastomosis (IPAA)",
+      "B. Return to routine average-risk colonoscopy screening every 10 years",
+      "C. Continue endoscopic surveillance (no colectomy required), scheduling close follow-up high-definition colonoscopy with chromoendoscopy in 3–6 to 12 months",
+      "D. Stop vedolizumab and switch to high-dose oral mesalamine monotherapy",
+      "E. Order annual stool multitarget DNA (Cologuard) testing instead of repeat colonoscopy"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: SCENIC Consensus / AGA 2021 IBD Dysplasia Clinical Practice Update / ACG 2025 UC Guideline). Under modern high-definition chromoendoscopy guidelines, VISIBLE, clearly demarcated polypoid or non-polypoid dysplasia (including LGD) that is completely resected endoscopically with negative margins and no surrounding flat dysplasia should be managed with ENDOSCOPIC SURVEILLANCE (repeat HD colonoscopy with chromoendoscopy initially at 3–6 to 12 months)—NOT automatic total proctocolectomy (A). Colectomy is reserved for unresectable visible dysplasia, invisible multifocal or high-grade dysplasia confirmed by a GI pathologist, or colorectal cancer. Returning to 10-year intervals (B) or stool DNA testing (E) is inappropriate in chronic IBD."
+  },
+  {
+    "id": 28,
+    "topic": "Extraintestinal Manifestations Paralleling Luminal IBD Activity",
+    "stem": "A 30-year-old woman with ileocolonic Crohn's disease (poorly adherent to adalimumab over the past 4 months) presents with 2 weeks of worsening abdominal pain, 6 loose bloody stools/day, and low-grade fever. Over the past 5 days, she also developed exquisitely tender, warm, raised erythematous subcutaneous nodules over both anterior shins (without ulceration) and acute painful swelling of her left knee and right ankle. Diagnostic arthrocentesis of the left knee yields inflammatory fluid (WBC 14,000/µL, 70% neutrophils) with negative Gram stain, negative culture, and no crystals.\n\nVitals & Labs: Temp 38.0°C | CRP 54 mg/L | Fecal calprotectin 1,040 µg/g | Tender pretibial nodules (erythema nodosum) + asymmetric large-joint oligoarthritis\n\nWhich of the following statements regarding the clinical course and primary management of her skin and joint manifestations is MOST accurate?",
+    "options": [
+      "A. Both erythema nodosum and Type 1 pauciarticular peripheral arthritis parallel luminal IBD activity; primary management focuses on inducing remission of the underlying Crohn's flare (e.g., short-course corticosteroids and optimizing/re-establishing biologic therapy) while avoiding routine high-dose NSAIDs",
+      "B. Both manifestations run completely independent of luminal Crohn's activity and require surgical excision of the shin nodules",
+      "C. High-dose oral indomethacin 50 mg three times daily for 4 weeks is first-line therapy without adjusting her Crohn's treatment",
+      "D. Start oral colchicine monotherapy and defer Crohn's disease optimization",
+      "E. Perform immediate incisional biopsy and debridement of all pretibial nodules"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: 2024 ECCO Extraintestinal Manifestations Guideline). Distinguishing EIMs that PARALLEL luminal IBD activity from those that run INDEPENDENTLY is a classic ABIM concept. Erythema nodosum (tender red pretibial nodules—never debride or routinely biopsy when classic [B, E]), Type 1 peripheral arthritis (acute, asymmetric, pauciarticular [<5 large joints], non-erosive), episcleritis, and aphthous stomatitis all parallel luminal disease activity and resolve rapidly when the underlying IBD flare is treated (systemic steroids/biologic optimization). Avoid routine systemic NSAIDs as they exacerbate intestinal mucosal ulceration (C). (Contrast: axial spondyloarthritis, Type 2 polyarticular small-joint arthritis, uveitis, PSC, and usually pyoderma gangrenosum run independently of gut inflammation.)"
+  },
+  {
+    "id": 29,
+    "topic": "S1P Receptor Modulators (Ozanimod / Etrasimod): Safety & Contraindications",
+    "stem": "A 56-year-old man with moderate-to-severe extensive ulcerative colitis (failed 5-ASA and vedolizumab) asks about starting an oral sphingosine-1-phosphate (S1P) receptor modulator (ozanimod or etrasimod). His medical history is notable for type 2 diabetes mellitus (HbA1c 7.4%) and asymptomatic intermittent Mobitz type II second-degree atrioventricular block documented on a Holter monitor 6 months ago; he does NOT have a permanent pacemaker.\n\nVitals & Labs: BP 132/78 mmHg | HR 54/min | ECG: Sinus rhythm with intermittent Mobitz II 2nd-degree AV block | CBC: ALC 1,600/µL | Normal LFTs | VZV IgG positive\n\nWhich of the following statements regarding S1P receptor modulator eligibility and required pre-treatment screening is MOST accurate?",
+    "options": [
+      "A. Ozanimod and etrasimod are safe first-line choices here because S1P modulators have no cardiac conduction effects",
+      "B. S1P receptor modulators require only a baseline lipid panel and carry no risk of lymphopenia or macular edema",
+      "C. S1P receptor modulators are safe in Mobitz type II AV block as long as a 7-day dose-titration pack is used",
+      "D. S1P receptor modulators are CONTRAINDICATED in patients with Mobitz type II second-degree or third-degree AV block (or sick sinus syndrome) without a functioning pacemaker; in eligible candidates, baseline ECG, CBC, LFTs, VZV immunity verification, and an ophthalmologic exam (for macular edema in diabetes or uveitis history) are mandatory before initiation",
+      "E. S1P receptor modulators are strictly contraindicated in all patients with type 2 diabetes mellitus regardless of retinal status"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: ACG 2025 UC Guideline / FDA Ozanimod & Etrasimod Prescribing Information). S1P receptor modulators (ozanimod, etrasimod) act on cardiac S1P1/S1P3 receptors and cause transient first-dose bradycardia and AV conduction delay. Consequently, they are strictly CONTRAINDICATED in Mobitz type II 2nd-degree AV block, 3rd-degree AV block, or sick sinus syndrome unless a functioning pacemaker is present (even with dose titration; A, C), as well as recent MI/unstable angina/stroke/decompensated HF within 6 months or concurrent MAO inhibitors (ozanimod). Mandatory pre-treatment workup in eligible patients includes: (1) ECG; (2) CBC (baseline absolute lymphocyte count); (3) LFTs; (4) VZV IgG (vaccinate if seronegative); and (5) Baseline ophthalmic/macular OCT exam in patients with diabetes mellitus or history of uveitis (diabetes is NOT an absolute contraindication, E, but mandates macular edema screening)."
+  },
+  {
+    "id": 30,
+    "topic": "Toxic Megacolon in Ulcerative Colitis & Emergent Surgery",
+    "stem": "A 34-year-old man hospitalized with acute severe ulcerative colitis (on IV methylprednisolone 60 mg/day since yesterday) develops rapidly worsening diffuse abdominal distension, severe generalized tenderness with involuntary guarding, and confusion on hospital day 2. Supine abdominal radiograph reveals a markedly dilated transverse colon measuring 7.4 cm with loss of haustrations and mucosal thumbprinting (no subdiaphragmatic free air). Blood cultures are drawn.\n\nVitals & Labs: Temp 39.2°C | BP 86/52 mmHg | HR 132/min | RR 26/min | WBC 19,600/µL | Hb 8.6 g/dL | Lactate 3.4 mmol/L | Transverse colon diameter: 7.4 cm\n\nAlongside aggressive IV fluid resuscitation, NPO status, nasogastric decompression, and broad-spectrum IV antibiotics, which of the following is the MOST appropriate definitive intervention?",
+    "options": [
+      "A. Perform an emergent full colonoscopy to decompress the transverse colon and obtain CMV biopsies",
+      "B. Proceed to emergent surgical subtotal (total abdominal) colectomy with end ileostomy (preserving the rectal stump for future staged reconstruction once recovered)",
+      "C. Perform an emergent single-stage total proctocolectomy with ileal pouch-anal anastomosis (IPAA) today",
+      "D. Administer rescue IV infliximab 10 mg/kg and observe medically for 72 hours despite shock and peritonitis",
+      "E. Administer IV loperamide and morphine PCA to control bowel motility and pain"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: ACG 2025 UC Guideline — Toxic Megacolon & Emergent Colectomy). Toxic megacolon is defined by radiographic colonic dilatation (>6 cm transverse colon) accompanied by systemic toxicity (fever >38°C, HR >120/min, leukocytosis >10.5k, anemia, hypotension, or altered mental status). While stable toxic megacolon without peritonitis may rarely undergo a brief 24–48h intensive medical trial under surgical oversight, this patient has septic shock (BP 86/52, lactate 3.4) and peritoneal signs (involuntary guarding)—mandating immediate resuscitation, broad-spectrum IV antibiotics, and EMERGENT SUBTOTAL (TOTAL ABDOMINAL) COLECTOMY WITH END ILEOSTOMY (leaving a closed rectal stump/Hartmann pouch so a staged restorative IPAA can be performed safely months later after steroid taper and nutritional recovery). Why not others: Colonoscopy (A) carries extreme perforation risk in toxic megacolon; 1-stage IPAA (C) in an unstable, septic, steroid-treated patient carries prohibitive anastomotic leak/pelvic sepsis mortality; delaying surgery for medical rescue in shock/peritonitis (D) is fatal; and opioids/antimotility agents (E) worsen colonic dilatation and perforation risk."
   }
+]
 ]
