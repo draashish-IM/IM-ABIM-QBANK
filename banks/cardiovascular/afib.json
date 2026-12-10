@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "topic": "Diagnosis, Staging & Consumer Wearables",
+    "stem": "A 68-year-old man with well-controlled hypertension and diabetes (CHA2DS2-VASc 3) visits clinic after his consumer smartwatch alerted him twice to an 'irregular heart rhythm' over the past week. He feels completely asymptomatic. Office pulse is regular at 70/min, and a 12-lead ECG shows normal sinus rhythm. He saved a 30-second single-lead ECG tracing from his watch showing an irregularly irregular rhythm without discernible P waves. Which action is MOST appropriate per the 2023/2024 ACC/AHA and 2024 ESC guidelines?",
+    "options": [
+      "A. Start apixaban immediately based solely on the automated smartwatch irregular-pulse alert without reviewing any tracing",
+      "B. Have a qualified physician review the 30-second single-lead ECG tracing (or confirm with ambulatory ECG monitoring/12-lead ECG) to verify clinical AF before initiating OAC",
+      "C. Implant a subcutaneous loop recorder in all asymptomatic 68-year-old patients with hypertension because continuous ILR screening significantly cuts stroke rates",
+      "D. Reassure him that brief asymptomatic episodes represent Stage 1 AF and never require anticoagulation",
+      "E. Order a coronary angiogram as the first diagnostic step for asymptomatic irregular pulse alerts"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Both the 2023/2024 ACC/AHA (PMID: 38033089) and 2024 ESC AF-CARE (PMID: 39210723) guidelines mandate physician review of a standard 12-lead ECG or a >=30-second single-lead/multi-lead ECG tracing to confirm clinical AF before initiating oral anticoagulation—automated photoplethysmography (PPG) alerts alone are insufficient (A). Indiscriminate ILR screening tripled AF detection without significantly reducing stroke in the LOOP trial (PMID: 34469766) (C). Confirmed clinical paroxysmal AF is Stage 3A (not Stage 1) and carries stroke risk independent of symptoms (D), and coronary angiography is not indicated without ischemic signs (E)."
+  },
+  {
+    "id": 2,
+    "topic": "Lifestyle & Risk Factor Modification (LRFM)",
+    "stem": "A 59-year-old man with paroxysmal AF (Stage 3A), BMI 33 kg/m2, hypertension (BP 134/82 mm Hg), and daily intake of 3 glasses of wine asks what lifestyle changes will actually reduce his AF recurrences. He also drinks 2 cups of black coffee every morning and asks if he must quit caffeine. Which counseling statement BEST reflects the 2023/2024 ACC/AHA guideline and RCT evidence?",
+    "options": [
+      "A. Abstain strictly from all caffeinated coffee because randomized trials proved caffeine doubles daily PACs and AF recurrence",
+      "B. Target >=10% sustained weight loss (avoiding >5% weight fluctuation), build toward >=210 min/week of aerobic exercise, minimize/abstain from alcohol, and advise that routine caffeine abstinence is NOT required unless it triggers his personal symptoms",
+      "C. Avoid structured aerobic exercise above 60 min/week because vigorous training worsens paroxysmal AF burden",
+      "D. Maintain current alcohol intake because only binge drinking (>10 drinks at once) affects AF recurrence",
+      "E. Focus exclusively on antiarrhythmic medications because weight loss has no effect on arrhythmia-free survival"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Lifestyle & Risk Factor Modification (LRFM) is a Class 1 foundational pillar in ACC/AHA 2023/24 (PMID: 38033089): sustained >=10% weight loss with <5% fluctuation produced 6-fold better arrhythmia-free survival in LEGACY (PMID: 25792361), structured aerobic exercise up to 210 min/wk cut recurrence in ACTIVE-AF (PMID: 36752479), and alcohol abstinence cut AF recurrence (53% vs 73%) in Alcohol-AF (PMID: 31893513; ESC 2024 targets <=3 drinks/wk). Conversely, ACC/AHA gives a Class 3 (No Benefit) recommendation against routine caffeine abstinence based on CRAVE (PMID: 36947466) and further supported by the 2026 DECAF RCT (PMID: 41206802)."
+  },
+  {
+    "id": 3,
+    "topic": "Stroke Risk, Antiplatelets & HAS-BLED Misuse",
+    "stem": "A 76-year-old man with persistent AF, hypertension (BP 166/92 mm Hg), diabetes, and a history of an NSAID-related duodenal ulcer 3 years ago (now healed; Hb 13.4 g/dL, CrCl 68 mL/min) is currently taking aspirin 81 mg daily plus clopidogrel 75 mg daily because a prior clinician noted a HAS-BLED score of 3. He has no coronary stents or recent ACS. Which stroke-prevention adjustment is MOST appropriate?",
+    "options": [
+      "A. Continue aspirin plus clopidogrel because DAPT equals oral anticoagulation with far less bleeding",
+      "B. Switch to aspirin 325 mg daily alone to lower his HAS-BLED score",
+      "C. Discontinue aspirin and clopidogrel, initiate a DOAC (e.g., apixaban 5 mg BID), aggressively control his blood pressure, stop NSAIDs, and add a PPI",
+      "D. Withhold all antithrombotic therapy because a HAS-BLED score >=3 is an absolute contraindication to oral anticoagulation",
+      "E. Start low-dose rivaroxaban 10 mg daily off-label to reduce bleeding risk"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C. With a CHA2DS2-VASc score of 4 (ESC CHA2DS2-VA of 4), his annual stroke risk far exceeds 2%/yr, making DOAC therapy a Class 1 recommendation. Antiplatelet monotherapy (AVERROES, PMID: 21309657) and DAPT (ACTIVE W, PMID: 16765759) are Class 3 (Harm/Not Recommended) for AF stroke prevention because they are markedly inferior to OAC while carrying comparable major bleeding (A, B). A HAS-BLED score >=3 should NEVER be used alone to withhold OAC (D); instead, it triggers fixing modifiable bleeding risks (uncontrolled BP, NSAIDs, unnecessary antiplatelets, adding PPI). Off-label DOAC underdosing increases stroke without reliably preventing bleeding (E)."
+  },
+  {
+    "id": 4,
+    "topic": "DOAC Renal Dosing Integrity & Underdosing Pitfalls",
+    "stem": "A 77-year-old woman (weight 64 kg, serum creatinine 1.6 mg/dL, Cockcroft-Gault CrCl 34 mL/min) with newly diagnosed nonvalvular persistent AF and hypertension (CHA2DS2-VASc 4) is being started on apixaban. She takes no strong CYP3A4/P-gp inhibitors. Which apixaban regimen is MOST appropriate per FDA labeling and the ARISTOTLE trial?",
+    "options": [
+      "A. Apixaban 2.5 mg orally twice daily because her serum creatinine is >=1.5 mg/dL",
+      "B. Apixaban 2.5 mg orally twice daily because her Cockcroft-Gault CrCl is <50 mL/min",
+      "C. Apixaban 5 mg orally twice daily because she meets only 1 of the 3 dose-reduction criteria",
+      "D. Apixaban 5 mg orally once daily to minimize bleeding in Stage 3b CKD",
+      "E. Switch to edoxaban 60 mg daily because edoxaban requires no renal adjustment at CrCl 34 mL/min"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C. Per ARISTOTLE (PMID: 21870978) and FDA labeling, apixaban dose reduction to 2.5 mg BID requires meeting AT LEAST TWO of three criteria: (1) age >=80 years, (2) weight <=60 kg, or (3) serum creatinine >=1.5 mg/dL. This patient (age 77, weight 64 kg, SCr 1.6 mg/dL) meets ONLY ONE criterion, so full-dose apixaban 5 mg BID is mandatory (A, B). Inappropriate off-label dose reduction raises ischemic stroke risk (Class 1 recommendation to adhere to label criteria). Once-daily apixaban is never approved (D), and edoxaban requires reduction to 30 mg QD for CrCl 15–50 mL/min (and has a boxed warning against use if CrCl >95 mL/min) (E)."
+  },
+  {
+    "id": 5,
+    "topic": "Valvular AF: Rheumatic Mitral Stenosis vs. Bioprosthetic Valves",
+    "stem": "Two patients with persistent AF (each with CHA2DS2-VASc 3 and CrCl 72 mL/min) present to clinic for anticoagulation selection. Patient X has moderate-to-severe rheumatic mitral stenosis (mitral valve area 1.2 cm2). Patient Y underwent bioprosthetic mitral valve replacement 18 months ago for degenerative mitral regurgitation. Which pairing of anticoagulants is MOST appropriate?",
+    "options": [
+      "A. Patient X: Rivaroxaban 20 mg daily; Patient Y: Warfarin (INR 2.0–3.0)",
+      "B. Patient X: Warfarin (INR 2.0–3.0); Patient Y: DOAC (e.g., apixaban or rivaroxaban) is safe and reasonable",
+      "C. Both Patient X and Patient Y must receive Warfarin ONLY because all mitral valve disease contraindicates DOACs",
+      "D. Both Patient X and Patient Y should receive Apixaban 5 mg twice daily",
+      "E. Patient X: Dabigatran 150 mg twice daily; Patient Y: Aspirin 81 mg daily"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Only two valvular conditions strictly contraindicate DOACs and mandate Warfarin (Class 1 warfarin / Class 3 Harm DOAC): (1) mechanical heart valves (RE-ALIGN, PMID: 23991661) and (2) moderate-to-severe rheumatic mitral stenosis, confirmed by the INVICTUS RCT (PMID: 36036525), where rivaroxaban caused higher stroke and mortality than VKA in rheumatic AF. In contrast, patients with AF and bioprosthetic mitral or aortic valves (including TAVR) CAN safely receive DOACs, directly proven in the RIVER RCT (PMID: 33196155), where rivaroxaban was noninferior to warfarin in bioprosthetic mitral valve AF."
+  },
+  {
+    "id": 6,
+    "topic": "Perioperative Anticoagulation Interruption (BRIDGE / PAUSE)",
+    "stem": "A 71-year-old man with persistent AF (CHA2DS2-VASc 3: age, hypertension, diabetes; no prior stroke and no mechanical valve) maintained on apixaban 5 mg twice daily (CrCl 74 mL/min) is scheduled for an elective laparoscopic colectomy (high procedural bleeding risk). Which perioperative anticoagulation plan is MOST appropriate?",
+    "options": [
+      "A. Hold apixaban 5 days before surgery and bridge with therapeutic enoxaparin 1 mg/kg twice daily until 12 hours pre-op",
+      "B. Hold apixaban for 2 full days before surgery (last dose 3 days pre-op) without heparin bridging, and resume 2–3 days post-op once hemostasis is secured",
+      "C. Continue apixaban uninterrupted through the morning of colectomy to prevent perioperative stroke",
+      "D. Check a preoperative anti-Xa level and PT/INR on the morning of surgery to decide whether to cancel colectomy",
+      "E. Hold apixaban for 10 days before surgery and substitute aspirin 325 mg daily"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Per the PAUSE prospective trial (PMID: 31380891) and ACC/AHA 2023/24 guidelines (PMID: 38033089), patients with non-mechanical-valve AF undergoing high-bleeding-risk procedures should follow a standardized 2-day pre-op DOAC interruption (1 day for low-bleeding-risk procedures; longer for dabigatran if CrCl <50) WITHOUT heparin/LMWH bridging and without routine coagulation testing (D), resuming 2–3 days post-op once hemostasis is established. Routine heparin bridging triples major bleeding without reducing thromboembolism (BRIDGE, PMID: 26095867) (A). Continuing DOACs through major abdominal surgery risks severe hemorrhage (C), and prolonged holds or aspirin substitution leave the patient unprotected (E)."
+  },
+  {
+    "id": 7,
+    "topic": "Percutaneous vs. Concomitant Surgical LAA Occlusion",
+    "stem": "A 74-year-old man with persistent AF (CHA2DS2-VASc 4) and severe symptomatic aortic stenosis is scheduled for surgical bioprosthetic aortic valve replacement (SAVR) and 2-vessel CABG. He tolerates apixaban 5 mg twice daily well with no history of bleeding. His cardiac surgeon asks whether to perform concomitant surgical left atrial appendage (LAA) exclusion during the operation, and whether apixaban can then be permanently discontinued postoperatively. What is the MOST appropriate guidance?",
+    "options": [
+      "A. Decline surgical LAA exclusion because it increases perioperative bleeding and stroke",
+      "B. Perform concomitant surgical LAA exclusion (Class 1) AND continue long-term oral anticoagulation (apixaban) postoperatively",
+      "C. Perform concomitant surgical LAA exclusion and permanently discontinue all oral anticoagulation on postoperative Day 5",
+      "D. Defer surgical LAA exclusion and schedule a separate percutaneous Watchman FLX implant 3 months later instead",
+      "E. Perform partial suture ligation of the LAA base and transition to aspirin monotherapy"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Based on the landmark LAAOS III RCT (PMID: 33999547), concomitant surgical LAA exclusion during cardiac surgery in AF patients with CHA2DS2-VASc >=2 is a Class 1 recommendation in ACC/AHA 2023/24—reducing ischemic stroke/systemic embolism by 33% (HR 0.67; P=0.001) with zero excess bleeding. Crucially, 77% of LAAOS III patients REMAINED on oral anticoagulation, proving additive protection ON TOP of OAC; therefore, surgical LAAO does NOT justify stopping OAC in OAC-eligible patients (C). Complete exclusion (amputation/clip/stapler) is required, as incomplete suture ligation leaves a thrombogenic stump (E)."
+  },
+  {
+    "id": 8,
+    "topic": "Rate Control Targets & HFrEF Pharmacotherapy",
+    "stem": "A 66-year-old woman with permanent AF and HFrEF (LVEF 30%, NYHA Class II, BP 116/72 mm Hg, euvolemic on GDMT) presents with palpitations and resting ventricular rate of 126/min. She is currently taking metoprolol succinate 50 mg daily, sacubitril-valsartan, spironolactone, empagliflozin, and apixaban. Which rate-control strategy is MOST appropriate?",
+    "options": [
+      "A. Add oral diltiazem extended-release 180 mg daily for synergistic AV nodal blockade",
+      "B. Add oral verapamil 120 mg twice daily and target a strict resting heart rate <60 bpm",
+      "C. Uptitrate metoprolol succinate (and add low-dose digoxin if needed to achieve target resting rate <110 bpm, or <80 bpm if symptomatic/tachycardia-mediated dysfunction)",
+      "D. Start oral dronedarone 400 mg twice daily for ventricular rate slowing in permanent AF",
+      "E. Start oral flecainide 100 mg twice daily to control ventricular rate"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C. In patients with AF and HFrEF (LVEF <=40%), beta-blockers and/or low-dose digoxin (target serum 0.5–0.9 ng/mL; supported by RATE-AF, PMID: 33351042) are the ONLY guideline-recommended pharmacologic rate-control agents. Non-dihydropyridine calcium channel blockers (diltiazem, verapamil) are Class 3 (Harm) in HFrEF due to negative inotropy and risk of acute decompensation (A, B). Lenient rate control (<110 bpm) is an acceptable initial target per RACE II (PMID: 20231232), tightened if symptomatic or if tachycardia-induced cardiomyopathy is suspected. Dronedarone is Class 3 (Harm) in BOTH permanent AF (PALLAS, PMID: 22082198) and severe/decompensated HFrEF (ANDROMEDA, PMID: 18565860) (D), and flecainide is contraindicated in structural heart disease/HFrEF (E)."
+  },
+  {
+    "id": 9,
+    "topic": "Early Rhythm Control & Elective Cardioversion Safety",
+    "stem": "A 70-year-old woman with hypertension and Stage 3 CKD (CHA2DS2-VASc 3) presents to clinic with 5 days of fatigue and exertional dyspnea. ECG confirms new-onset AF at 96/min; BP is 128/78 mm Hg and she has no pulmonary edema or chest pain. She has never taken anticoagulation. She desires rhythm control. Which strategy aligns BEST with the 2023/2024 ACC/AHA guideline?",
+    "options": [
+      "A. Perform immediate electrical cardioversion in clinic today and discharge on aspirin 81 mg daily",
+      "B. Start a DOAC today and either complete >=3 consecutive weeks of therapeutic OAC before elective cardioversion OR obtain a TEE (or cardiac CT) to exclude LAA thrombus before cardioversion, followed by >=4 weeks (and long-term) OAC plus early rhythm control",
+      "C. Defer rhythm control indefinitely because AFFIRM proved early rhythm control worsens mortality in newly diagnosed AF",
+      "D. Cardiovert after 48 hours of therapeutic enoxaparin without TEE, then stop OAC after 7 days if sinus rhythm holds",
+      "E. Wait 48 hours for spontaneous conversion without anticoagulation because RACE 7 ACWAS applies to 5-day AF"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Because AF duration is >=48 hours (5 days) without prior anticoagulation, immediate un-imaged cardioversion risks catastrophic thromboembolism (A, D). Class 1 guideline management requires initiating therapeutic OAC immediately and either (1) completing >=3 consecutive weeks of therapeutic OAC before cardioversion OR (2) performing TEE/cardiac CT to rule out LAA thrombus prior to cardioversion, followed by mandatory >=4 weeks post-cardioversion OAC (and lifelong OAC given CHA2DS2-VASc 3). Furthermore, EAST-AFNET 4 (PMID: 32865375) established that early rhythm control (within 1 yr of diagnosis) on top of continued OAC reduces CV death, stroke, and HF/ACS hospitalization (C). RACE 7 ACWAS applied only to recent-onset AF <36h (E)."
+  },
+  {
+    "id": 10,
+    "topic": "Safety-First Antiarrhythmic Drug (AAD) Selection",
+    "stem": "A 64-year-old man with symptomatic recurrent paroxysmal AF, prior inferior ST-elevation myocardial infarction 4 years ago (current LVEF 50%, no angina, normal QTc 415 ms, CrCl 82 mL/min), and hypertension asks for an oral antiarrhythmic medication while awaiting electrophysiology consultation. Which antiarrhythmic choice MUST BE STRICTLY AVOIDED (Class 3: Harm)?",
+    "options": [
+      "A. Flecainide (Class IC agent)",
+      "B. Dronedarone",
+      "C. Sotalol (with monitored initiation)",
+      "D. Dofetilide (with inpatient QTc/CrCl-guided initiation)",
+      "E. Amiodarone"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A. Class IC antiarrhythmic agents (flecainide and propafenone) carry a strict Class 3 (Harm) contraindication in patients with prior myocardial infarction, coronary artery disease, or significant structural heart disease, stemming from the landmark CAST trial (PMID: 1900101), which was halted early after Class IC therapy more than doubled arrhythmic mortality post-MI. In CAD with preserved LVEF (50%) and non-permanent AF, dronedarone (ATHENA, PMID: 19213680), sotalol, dofetilide, and amiodarone are all guideline-endorsed options (with appropriate QTc/renal/organ toxicity monitoring)."
+  },
+  {
+    "id": 11,
+    "topic": "First-Line Catheter Ablation in Paroxysmal AF",
+    "stem": "A 52-year-old previously healthy man (BMI 24 kg/m2, LVEF 62%, normal LA volume, CHA2DS2-VASc 0) experiences recurrent, highly symptomatic episodes of paroxysmal AF (3–4 times per month) causing lightheadedness and exercise intolerance despite metoprolol. He has never tried a Class I or Class III antiarrhythmic drug and asks whether he must fail an antiarrhythmic medication before considering catheter ablation. What is the MOST appropriate recommendation per the 2023/2024 ACC/AHA guideline?",
+    "options": [
+      "A. Inform him that catheter ablation is only approved after failing at least two antiarrhythmic drugs",
+      "B. Recommend catheter ablation as a Class 1 first-line rhythm-control option to improve symptoms and reduce progression to persistent AF",
+      "C. Start oral amiodarone 400 mg daily as first-line therapy because it has the fewest long-term adverse effects in young adults",
+      "D. Start oral flecainide monotherapy without any AV nodal blocker to avoid beta-blocker fatigue",
+      "E. Advise against rhythm control entirely because rate control is mandatory in all paroxysmal AF"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. In the 2023/2024 ACC/AHA guideline (PMID: 38033089), catheter ablation was upgraded to a Class 1 FIRST-LINE therapy for selected younger patients with symptomatic paroxysmal AF and few comorbidities to improve symptoms and prevent progression to persistent AF—anchored by EARLY-AF (PMID: 33197159), where initial cryoballoon ablation cut 1-year atrial tachyarrhythmia recurrence vs AADs (42.9% vs 67.8%; HR 0.48; P<0.001) and reduced 3-year persistent AF progression. Failing AADs first is no longer required in this profile (A), amiodarone carries high cumulative organ toxicity in young patients (C), and Class IC drugs must ALWAYS be paired with an AV nodal blocker to prevent 1:1 atrial flutter conduction (D)."
+  },
+  {
+    "id": 12,
+    "topic": "Catheter Ablation in AF with HFrEF (CASTLE-AF)",
+    "stem": "A 61-year-old man with non-ischemic cardiomyopathy (LVEF 30%, NYHA Class II, on maximally tolerated ARNI, beta-blocker, MRA, and SGLT2i with a primary-prevention ICD) has symptomatic persistent AF diagnosed 9 months ago despite rate control and apixaban. His resting heart rate is 84/min, and echocardiogram shows moderate left atrial dilation (LA diameter 4.6 cm). Which intervention is upgraded to a Class 1 recommendation in the 2023/2024 ACC/AHA guideline to improve survival, LVEF, and HF hospitalizations?",
+    "options": [
+      "A. Initiate oral dronedarone 400 mg twice daily",
+      "B. Perform catheter ablation of atrial fibrillation",
+      "C. Add oral diltiazem 240 mg daily to slow ventricular rate further",
+      "D. Discontinue beta-blocker and start oral sotalol monotherapy",
+      "E. Transition apixaban to aspirin 81 mg daily to reduce bleeding risk"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. In appropriately selected patients with AF and HFrEF on guideline-directed medical therapy (GDMT), catheter ablation holds an upgraded Class 1 recommendation in the 2023/2024 ACC/AHA guideline (PMID: 38033089) based on CASTLE-AF (PMID: 29385358), where ablation reduced composite all-cause death or HF hospitalization by 38% (HR 0.62; P=0.007) and cut all-cause mortality (13.4% vs 25.0%)—with further survival/LVAD/transplant benefit even in selected end-stage HF in CASTLE-HTx (PMID: 37634135). Dronedarone (A) and diltiazem (C) are Class 3 (Harm) in HFrEF, sotalol risks proarrhythmia/worsening HF in LVEF 30% (D), and stopping OAC for aspirin is harmful (E)."
+  },
+  {
+    "id": 13,
+    "topic": "Refractory Permanent AF with HF: Pace-and-Ablate (APAF-CRT)",
+    "stem": "A 78-year-old woman with permanent AF (Stage 4), narrow QRS (92 ms), LVEF 48%, and two heart failure hospitalizations in the past year has persistent resting ventricular rates of 125–138/min despite maximal tolerated carvedilol and digoxin (serum level 0.9 ng/mL). She develops symptomatic hypotension whenever diltiazem is added. She is not a candidate for AF ablation. Which intervention provides the strongest mortality reduction in this clinical scenario?",
+    "options": [
+      "A. AV junction ablation plus single-chamber right ventricular apical pacing alone",
+      "B. AV junction ablation plus biventricular cardiac resynchronization therapy (CRT) pacing",
+      "C. Start oral dronedarone 400 mg twice daily for ventricular rate slowing",
+      "D. Increase digoxin to target a serum trough level of 2.0–2.5 ng/mL",
+      "E. Perform emergent surgical Maze procedure without pacemaker backup"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. In severely symptomatic permanent AF with narrow QRS and prior HF hospitalization refractory to pharmacologic rate control, AV node ablation combined with CRT (biventricular pacing) dramatically reduced all-cause mortality compared with pharmacologic rate control in the APAF-CRT Mortality Trial (PMID: 34453840; 4-yr mortality 14% vs 41%; HR 0.26; P=0.004) regardless of baseline LVEF—avoiding the pacing-induced dyssynchrony of RV-only pacing (A). Dronedarone is contraindicated in permanent AF (PALLAS, C), digoxin levels >1.2 ng/mL increase mortality/toxicity (D), and surgical Maze is not indicated for refractory permanent AF rate control (E)."
+  },
+  {
+    "id": 14,
+    "topic": "AF + Acute Coronary Syndrome & PCI (AUGUSTUS)",
+    "stem": "A 69-year-old man with persistent AF (CHA2DS2-VASc 4, CrCl 78 mL/min) taking apixaban 5 mg twice daily undergoes uncomplicated percutaneous coronary intervention (PCI) with a drug-eluting stent to the mid-LAD for NSTEMI. He receives aspirin 325 mg and clopidogrel loading in the cath lab and has average bleeding risk without complex bifurcation or left main disease. What is the MOST appropriate antithrombotic regimen at hospital discharge (Day 3)?",
+    "options": [
+      "A. Triple therapy (warfarin + aspirin 81 mg + clopidogrel 75 mg) for 12 full months",
+      "B. Discontinue aspirin early (at discharge or within 1 week) and continue dual antithrombotic therapy with apixaban 5 mg BID + clopidogrel 75 mg QD (plus a PPI) for up to 12 months",
+      "C. Switch apixaban to prasugrel 10 mg daily plus aspirin 81 mg daily and hold all anticoagulation for 12 months",
+      "D. Continue apixaban 5 mg BID + aspirin 81 mg + prasugrel 10 mg for 6 months",
+      "E. Discharge on apixaban 5 mg BID monotherapy immediately on Day 3 post-stent"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Per ACC/AHA 2023/24 and ESC 2024 guidelines anchored by AUGUSTUS (PMID: 30883055), patients with AF undergoing PCI/ACS should receive a DOAC (apixaban cut major/CRNM bleeding vs VKA, HR 0.69) plus a P2Y12 inhibitor (clopidogrel preferred), with EARLY aspirin discontinuation (within 1 week / at discharge in standard-risk cases; up to 30 days max only for very high stent-thrombosis risk). Dropping aspirin slashed bleeding by 47% (HR 0.53) without excess ischemic events. Prolonged triple therapy (A) or combining OAC with prasugrel (D) causes prohibitive bleeding, omitting OAC exposes him to cardioembolic stroke (C), and omitting P2Y12 therapy right after stenting risks acute stent thrombosis (E)."
+  },
+  {
+    "id": 15,
+    "topic": "AF + Stable Chronic Coronary Syndrome >1 Year Post-PCI (AFIRE / AQUATIC)",
+    "stem": "A 73-year-old man with persistent AF (CHA2DS2-VASc 4) and type 2 diabetes underwent drug-eluting stent placement to the RCA 2.5 years ago for an NSTEMI. He has been completely free of angina or recurrent ischemic events since then. He currently takes rivaroxaban 20 mg daily with dinner plus aspirin 81 mg daily. Based on current guidelines and the AFIRE and AQUATIC trials, what is the MOST appropriate antithrombotic adjustment?",
+    "options": [
+      "A. Discontinue aspirin and continue rivaroxaban 20 mg daily as monotherapy",
+      "B. Continue rivaroxaban plus aspirin indefinitely because diabetes + prior stent requires lifelong dual therapy",
+      "C. Add clopidogrel 75 mg daily to rivaroxaban and aspirin for maximal vascular protection",
+      "D. Stop rivaroxaban and continue aspirin 81 mg daily alone",
+      "E. Reduce rivaroxaban to 10 mg daily and keep aspirin 81 mg daily"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A. Beyond 12 months after uncomplicated PCI/ACS in patients with AF and stable chronic coronary syndrome, Class 1 guidelines mandate stopping antiplatelet therapy and continuing OAC monotherapy alone—established by AFIRE (PMID: 31475793; lower major bleeding and improved survival). Crucially, the double-blind AQUATIC RCT (NEJM Oct 2025, PMID: 40888725) specifically tested high-risk stented CCS patients (including diabetics and multivessel CAD) and was halted early for HARM because adding aspirin to OAC tripled major bleeding (10.2% vs 3.4%) and increased all-cause death (13.4% vs 8.4%) (B, C). Stopping OAC (D) or off-label underdosing (E) raises stroke risk."
+  },
+  {
+    "id": 16,
+    "topic": "Device-Detected Subclinical AF (AHREs: ARTESIA vs. NOAH-AFNET 6)",
+    "stem": "A 75-year-old woman with hypertension, diabetes, and a dual-chamber pacemaker for sinus node dysfunction (CHA2DS2-VASc 4; no prior clinical AF on surface ECG) undergoes routine device interrogation. Electrophysiologist review of the intracardiac electrogram confirms a true atrial high-rate episode (AHRE / subclinical AF) lasting 14 hours with no artifact. Her bleeding risk is low (CrCl 66 mL/min). Which interpretation BEST reflects the 2023/2024 ACC/AHA guideline and recent SCAF trials?",
+    "options": [
+      "A. Anticoagulation is strictly contraindicated until clinical AF appears on a 12-lead ECG",
+      "B. Because the confirmed SCAF episode is between 5 minutes and 24 hours with CHA2DS2-VASc >=3 (and here 4), initiating a DOAC (e.g., apixaban) may be considered via shared decision-making—balancing a modest stroke reduction (ARTESIA) against higher major bleeding (ARTESIA / NOAH-AFNET 6)",
+      "C. Prescribe aspirin 81 mg daily because aspirin matched apixaban for stroke prevention in ARTESIA",
+      "D. Treat any AHRE under 5 minutes identically to a 14-hour episode with mandatory Class 1 OAC",
+      "E. Immediately schedule pulmonary vein isolation before discussing anticoagulation"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. ACC/AHA 2023/24 stratifies physician-verified device-detected subclinical AF (AHREs) by BOTH duration and CHA2DS2-VASc: >=24 hours with CHA2DS2-VASc >=2 is Class 2a OAC; 5 minutes to <24 hours with CHA2DS2-VASc >=3 is Class 2b (shared decision-making); <5 minutes is Class 3 (No Benefit, D). In ARTESIA (PMID: 37952132; SCAF 6 min–24h), apixaban reduced stroke/SE by 37% vs aspirin (0.78% vs 1.24%/yr; HR 0.63) and halved disabling strokes, while increasing major bleeding (1.71% vs 0.94%/yr; similar fatal bleeding). NOAH-AFNET 6 (PMID: 37622677) stopped early for higher bleeding with edoxaban without significant stroke reduction—underscoring individualized risk–benefit discussion, especially at CHA2DS2-VASc >=4."
+  },
+  {
+    "id": 17,
+    "topic": "AF in End-Stage Kidney Disease on Hemodialysis",
+    "stem": "A 67-year-old man with ESKD on thrice-weekly hemodialysis, hypertension, diabetes, and a prior ischemic stroke 2 years ago (CHA2DS2-VASc 5; weight 78 kg) has persistent AF. After shared decision-making acknowledging high dialysis bleeding risk and limited RCT certainty (RENAL-AF, AXADIA-AFNET 8), he and his nephrologist elect to initiate oral anticoagulation. Which agent is CONTRAINDICATED / AVOIDED in hemodialysis?",
+    "options": [
+      "A. Warfarin (INR 2.0–3.0)",
+      "B. Apixaban (FDA-labeled dosing, or 2.5 mg BID per common clinical practice)",
+      "C. Dabigatran",
+      "D. None—all four DOACs have equal renal clearance and safety on hemodialysis",
+      "E. Unfractionated heparin during dialysis circuit priming"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C. In ESKD on hemodialysis (Class 2b for OAC overall given high bleeding rates in RENAL-AF [PMID: 36335914] and AXADIA-AFNET 8 [PMID: 36335915]), if OAC is chosen after shared decision-making, guidelines identify warfarin or apixaban (which has only ~27% renal clearance) as the reasonable choices. Dabigatran (~80% renal clearance, dialyzable, and associated with severe bleeding in ESKD registries) and edoxaban are contraindicated/avoided in ESKD and hemodialysis."
+  },
+  {
+    "id": 18,
+    "topic": "Postoperative Atrial Fibrillation After Cardiac Surgery",
+    "stem": "A 68-year-old woman (CHA2DS2-VASc 3) develops new-onset AF on postoperative Day 2 after isolated 3-vessel CABG. She is hemodynamically stable (BP 126/74 mm Hg, HR 118/min) with mild palpitations and no chest pain or pulmonary edema. By Day 4 (52 hours of AF), her rate is controlled at 92/min on oral metoprolol, and her surgical chest tubes have been removed with stable hemoglobin. Which management plan aligns BEST with RCT evidence and current guidelines?",
+    "options": [
+      "A. Perform emergent electrical cardioversion and load IV amiodarone immediately because rhythm control reduces hospital stay and mortality after CABG",
+      "B. Continue rate control (equally effective to rhythm control for hospital days and 60-day AF freedom), initiate therapeutic oral anticoagulation given >48h duration and stroke risk, and reassess rhythm/OAC need at 60–90 days",
+      "C. Withhold anticoagulation entirely because postoperative AF is always a benign, one-time event that carries zero future stroke risk",
+      "D. Start oral flecainide 100 mg twice daily post-CABG to restore sinus rhythm",
+      "E. Discharge on aspirin 81 mg daily alone without rhythm follow-up"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. In hemodynamically stable post-cardiac surgery AF, the landmark Gillinov NEJM RCT (PMID: 27043047) proved that rate control and rhythm control (amiodarone +/- cardioversion) yield identical hospital days (5.0 vs 5.1 days; P=0.76) and >84% freedom from AF at 60 days—so aggressive rhythm control is not mandatory unless symptoms or hemodynamics warrant it (A). However, postoperative AF carries substantial risk of late AF recurrence and ischemic stroke (C); ACC/AHA 2023/24 recommends initiating OAC for post-op AF >=48h (Class 2a) once surgical hemostasis is safe, with structured 60–90 day follow-up to reassess rhythm and ongoing OAC need. Flecainide is strictly contraindicated in CAD/post-CABG (D)."
+  },
+  {
+    "id": 19,
+    "topic": "Hemodynamically Unstable AF vs. Recent-Onset Wait-and-See Strategy",
+    "stem": "A 63-year-old man presents to the emergency department with 3 hours of sudden-onset palpitations and dyspnea. ECG shows AF with a rapid ventricular rate of 162/min. Blood pressure is 78/48 mm Hg, oxygen saturation is 88% on room air, and lung exam reveals diffuse bilateral crackles consistent with acute pulmonary edema. He takes no anticoagulants. What is the IMMEDIATE next step in management?",
+    "options": [
+      "A. Initiate IV diltiazem bolus and wait 48 hours for spontaneous conversion per RACE 7 ACWAS",
+      "B. Perform immediate synchronized direct-current (DC) electrical cardioversion, followed promptly by anticoagulation",
+      "C. Defer cardioversion for 3 weeks of oral apixaban because he is not currently anticoagulated",
+      "D. Administer IV adenosine 6 mg rapid push to terminate atrial fibrillation",
+      "E. Obtain a transesophageal echocardiogram (TEE) before delivering a synchronized shock"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Hemodynamically unstable AF (hypotension/shock, acute pulmonary edema, or ongoing myocardial ischemia driven by rapid AF) requires IMMEDIATE synchronized electrical cardioversion (Class 1) regardless of anticoagulation status or duration—do NOT delay for TEE (E) or 3 weeks of OAC (C), and initiate therapeutic anticoagulation as soon as feasible afterward. IV diltiazem is contraindicated in shock/acute pulmonary edema, and the RACE 7 ACWAS wait-and-see approach (PMID: 30883054) applies ONLY to hemodynamically STABLE recent-onset AF (A). Adenosine does not convert AF (D)."
+  },
+  {
+    "id": 20,
+    "topic": "Post-Ablation Anticoagulation & 2025–2026 Horizon Trial Nuances",
+    "stem": "A 64-year-old man with paroxysmal AF, hypertension, and diabetes (CHA2DS2-VASc 2; ESC CHA2DS2-VA 2) underwent successful pulsed field pulmonary vein isolation 14 months ago. Serial ambulatory monitoring shows zero AF recurrences since ablation. He tolerates apixaban 5 mg BID with no bleeding, but asks why his cardiologist originally told him to stay on OAC long term and what newer 2025–2026 trials (ALONE-AF, OCEAN) have shown. Which statement is MOST accurate?",
+    "options": [
+      "A. Existing 2023/2024 ACC/AHA and 2024 ESC guidelines recommend stopping OAC immediately at 3 months in all patients who feel free of AF symptoms",
+      "B. Existing 2023/2024 guidelines still recommend continuing long-term OAC based on stroke risk score (not apparent AF freedom); however, newer RCTs (ALONE-AF 2025, OCEAN 2026) suggest low stroke rates and less bleeding when stopping OAC in carefully selected, recurrence-free lower-risk patients >=1 year post-ablation—pending formal guideline incorporation",
+      "C. Pulsed field ablation eliminates the need for even the initial 3-month blanking-period anticoagulation",
+      "D. In the 2026 CLOSURE-AF trial, percutaneous LAAO proved superior to medical therapy in frail, very high-risk AF patients (CHA2DS2-VASc >5)",
+      "E. Oral FXIa inhibitor asundexian outperformed apixaban in OCEANIC-AF and is now first-line post-ablation therapy"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Current published 2023/2024 ACC/AHA (PMID: 38033089) and 2024 ESC (PMID: 39210723) guidelines require >=3 months OAC after ANY AF ablation (including PFA, C) and recommend deciding long-term OAC strictly by stroke risk score rather than symptom-free status (A). In the horizon landscape, ALONE-AF (JAMA 2025, PMID: 40886309) and OCEAN (NEJM 2026, PMID: 41211931) demonstrated very low stroke rates and reduced bleeding when withdrawing OAC in selected, monitored, recurrence-free lower-risk patients >=1 yr post-ablation—findings expected to inform upcoming focused updates. Meanwhile, CLOSURE-AF (NEJM 2026, PMID: 41849741) was NEGATIVE for LAAO noninferiority in frail high-risk patients (D), and OCEANIC-AF (NEJM 2025, PMID: 39225267) halted asundexian early for inferiority to apixaban (E)."
+  }
+]
