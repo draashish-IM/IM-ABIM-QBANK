@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "topic": "Triage & Initial Stabilization",
+    "stem": "A 68-year-old man arrives at the emergency department 90 minutes after the onset of substernal chest pressure and diaphoresis. Physical examination reveals bibasilar crackles (Killip Class II), an S3 gallop, and cool fingers. A 12-lead ECG obtained within 6 minutes shows 3-mm ST-segment elevations in leads V1 through V4. The cath lab is activated for primary PCI.\n\nVitals: BP 104/68 mmHg | HR 114/min | RR 20/min | SpO2 94% on room air | No prior aspirin allergy\n\nWhich of the following immediate ED stabilization regimens is most appropriate?",
+    "options": [
+      "A. High-flow oxygen 8 L/min via face mask, IV metoprolol 5 mg x 3 boluses, and enteric-coated aspirin 81 mg",
+      "B. Chewed non-enteric aspirin 325 mg, withhold routine supplemental oxygen, and avoid early IV metoprolol",
+      "C. Chewed aspirin 325 mg, supplemental oxygen 6 L/min by nasal cannula, and IV metoprolol 15 mg total",
+      "D. IV morphine 6 mg stat, supplemental oxygen 6 L/min, and defer aspirin until coronary anatomy is known",
+      "E. IV tenecteplase immediately before primary PCI to minimize myocardial necrosis"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: ISIS-2 / DETO2X-AMI / COMMIT). Immediate chewed non-enteric aspirin (162-325 mg) is Class 1, LOE A (ISIS-2: 23% reduction in 5-week vascular mortality). Supplemental oxygen is indicated ONLY when SpO2 <90%; routine oxygen in normoxic ACS (SpO2 94%) is Class 3: No Benefit (DETO2X-AMI, AVOID). Early IV metoprolol is Class 3: Harm in patients with acute HF (Killip II), tachycardia (>110/min), or borderline BP (<120 mmHg) because COMMIT proved a 30% relative increase in cardiogenic shock. Why not others: High-flow O2 in normoxic STEMI increased MRI infarct size in AVOID. Opiates delay GI P2Y12 absorption (IMPRESSION) and must not delay aspirin. Full-dose fibrinolysis before planned primary PCI (facilitated PCI) is Class 3: Harm (ASSENT-4 PCI)."
+  },
+  {
+    "id": 2,
+    "topic": "STEMI Reperfusion & Pharmaco-Invasive Strategy",
+    "stem": "A 78-year-old woman presents to a rural non-PCI-capable emergency department 75 minutes after the onset of severe crushing chest pain. ECG shows 4-mm ST-segment elevations in leads II, III, and aVF with reciprocal ST depressions in leads I and aVL. Due to winter weather, ground transfer to the nearest PCI center will take an estimated 155 minutes from first medical contact. She has no history of stroke, recent surgery, or active bleeding.\n\nVitals & Exam: BP 138/82 mmHg | HR 76/min | SpO2 96% on room air | Weight 72 kg | Normal neurologic exam\n\nWhich of the following reperfusion strategies is most appropriate?",
+    "options": [
+      "A. Bypass fibrinolysis and transfer directly for primary PCI despite the 155-minute delay",
+      "B. Administer full-dose weight-based tenecteplase and keep her at the rural hospital unless chest pain recurs",
+      "C. Administer half-dose tenecteplase within 30 minutes (plus aspirin, clopidogrel 75 mg without loading dose, and anticoagulation) and arrange immediate transfer to a PCI center for angiography within 2-24 hours",
+      "D. Administer full-dose tenecteplase plus prasugrel 60 mg load and arrange immediate transfer for angiography within 1 hour",
+      "E. Treat conservatively with IV unfractionated heparin and ticagrelor without reperfusion"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: STREAM / TRANSFER-AMI / DANAMI-2). When anticipated FMC-to-device time exceeds 120 minutes in STEMI presenting <12 hours without contraindications, the pharmaco-invasive strategy is Class 1, LOE A: administer fibrin-specific fibrinolysis within 30 minutes followed by immediate transfer to a PCI center for routine angiography within 2-24 hours (TRANSFER-AMI, STREAM, 2025 ACC/AHA). Crucially, STREAM established reducing tenecteplase to HALF-DOSE in patients aged >=75 years to prevent excess intracranial hemorrhage, paired with clopidogrel (given at 75 mg daily WITHOUT a 300 mg loading dose in patients >75 years). Why not others: Waiting 155 minutes (>120 min) forfeits primary PCI survival advantage (DANAMI-2). Keeping her locally misses the 36% MACE reduction of routine transfer angiography (TRANSFER-AMI). Prasugrel is not recommended acutely with fibrinolytics, and routine PCI <2 hours after full-dose lysis mimics harmful facilitated PCI (ASSENT-4)."
+  },
+  {
+    "id": 3,
+    "topic": "Failed Fibrinolysis & Rescue PCI",
+    "stem": "A 60-year-old man with an anterior STEMI received IV tenecteplase at a community hospital because transfer time exceeded 2 hours. Seventy-five minutes after fibrinolytic administration, he arrives at the receiving PCI-capable hospital with persistent 8/10 chest pain. Repeat 12-lead ECG shows only a 20% reduction in ST-segment elevation in leads V2-V5 compared with baseline.\n\nVitals & Telemetry: BP 112/70 mmHg | HR 98/min | SpO2 95% on room air | Frequent premature ventricular contractions on telemetry\n\nWhich of the following is the most appropriate next step?",
+    "options": [
+      "A. Immediate coronary angiography and emergent Rescue PCI",
+      "B. Administer a second half-dose bolus of IV tenecteplase",
+      "C. Wait until at least 3-6 hours post-fibrinolysis before performing coronary angiography",
+      "D. Start an IV alteplase infusion over 90 minutes",
+      "E. Observe on telemetry with IV nitroglycerin and perform stress testing prior to discharge"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: REACT / TRANSFER-AMI). Failure to achieve >=50% ST-segment resolution at 60-90 minutes post-fibrinolysis (especially with persistent ischemic pain or electrical instability) indicates failed reperfusion. Emergent Rescue PCI carries a Class 1, LOE B-R recommendation. In REACT, Rescue PCI achieved 84.6% 6-month event-free survival compared with 70.1% for conservative care and 68.7% for repeat fibrinolysis (HR 0.47, p=0.004). Why not others: Repeat fibrinolysis failed to improve outcomes over conservative care and increased bleeding in REACT. The 2-24 hour routine angiography window applies ONLY after successful fibrinolysis (>=50% ST resolution and pain relief)."
+  },
+  {
+    "id": 4,
+    "topic": "Late-Presenting Totally Occluded Infarct Artery",
+    "stem": "A 65-year-old man presents to clinic 5 days after an episode of prolonged chest pain at home that completely resolved after 8 hours. He has been entirely asymptomatic since, walks up two flights of stairs without angina or dyspnea, and has no arrhythmias. ECG shows deep Q waves and T-wave inversions in leads V1-V4. Echocardiogram demonstrates anterior hypokinesis with LVEF 42% and no LV thrombus. Coronary angiography shows a persistently totally occluded mid-LAD (TIMI 0 flow) with no other significant coronary stenoses.\n\nVitals & Labs: BP 124/76 mmHg | HR 68/min | hs-cTnT trending down | No resting or inducible ischemia\n\nWhich of the following is the most appropriate revascularization recommendation?",
+    "options": [
+      "A. Perform immediate PCI of the occluded mid-LAD to preserve LV remodeling",
+      "B. Administer IV tenecteplase followed by staged PCI in 24 hours",
+      "C. Refer for single-vessel LIMA-to-LAD surgical bypass",
+      "D. Defer PCI of the occluded mid-LAD and treat with optimal guideline-directed medical therapy",
+      "E. Perform manual thrombus aspiration without stenting"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: OAT — Occluded Artery Trial). Routine PCI of a totally occluded infarct-related artery >24-48 hours after STEMI in a hemodynamically and electrically stable, asymptomatic patient without ongoing ischemia is Class 3: No Benefit (LOE A). In OAT (N=2,166, median 8 days post-MI), late PCI plus OMT failed to reduce 4-year death, reinfarction, or Class IV HF (17.2% vs 15.6%; HR 1.16, p=0.20) with a trend toward more nonfatal reinfarctions. Why not others: Fibrinolysis is ineffective and harmful >12-24 hours post-STEMI. CABG is not indicated for isolated asymptomatic occluded single-vessel mid-LAD post-infarction. Manual thrombus aspiration is Class 3: No Benefit (TASTE, TOTAL)."
+  },
+  {
+    "id": 5,
+    "topic": "NSTE-ACS Invasive Timing & P2Y12 Pretreatment",
+    "stem": "A 71-year-old man with diabetes and hypertension presents to the ED with 3 hours of substernal chest tightness that has now resolved after sublingual nitroglycerin. ECG shows 1.5-mm horizontal ST depressions in leads V4-V6. Serial hs-cTnT rises from 42 ng/L at 0h to 186 ng/L at 1h. His calculated GRACE risk score is 158. He is pain-free and hemodynamically stable, and coronary angiography is scheduled for tomorrow morning (14 hours from now).\n\nVitals & Labs: BP 134/78 mmHg | HR 82/min | SpO2 97% on room air | eGFR 68 | Killip Class I\n\nWhich of the following management plans is most aligned with the 2025 ACC/AHA ACS guideline?",
+    "options": [
+      "A. Administer aspirin 325 mg, IV UFH, and upstream prasugrel 60 mg now, with angiography within 24 hours",
+      "B. Administer aspirin 325 mg and IV UFH, withhold upstream P2Y12 loading until coronary anatomy is defined, and perform early invasive angiography within 24 hours",
+      "C. Administer IV tenecteplase immediately given the rising troponin and ST depressions",
+      "D. Defer coronary angiography for 72 hours and treat with conservative medical therapy first",
+      "E. Discharge for outpatient coronary CT angiography because chest pain has resolved"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: TIMACS / VERDICT / ACCOAST / DUBIUS). In high-risk NSTE-ACS (GRACE >140, dynamic ST-T changes, rising hs-cTn), an Early Invasive Strategy (<24 hours) is Class 2a, LOE B-R (TIMACS showed a 35% reduction in death/MI/stroke [HR 0.65] when GRACE >140; reinforced by VERDICT [HR 0.81]). Because angiography will occur within 24 hours, upstream P2Y12 pretreatment should be withheld until coronary anatomy is defined: upstream prasugrel is strictly Class 3: Harm (ACCOAST doubled TIMI major bleeding with zero ischemic gain), and upstream ticagrelor showed no benefit in DUBIUS. Why not others: Fibrinolysis in NSTE-ACS is Class 3: Harm (TIMI IIIB: increased MI and ICH). Delaying cath >24-72 hours in GRACE >140 forfeits the early invasive benefit. Outpatient CCTA is inappropriate for confirmed high-risk NSTEMI."
+  },
+  {
+    "id": 6,
+    "topic": "Radial Access & Intracoronary Imaging in Complex ACS PCI",
+    "stem": "A 64-year-old man with NSTEMI is taken to the cardiac catheterization laboratory. Diagnostic angiography via the right radial artery reveals a severely calcified, true distal left main bifurcation stenosis (Medina 1,1,1) with preserved TIMI 3 flow and a SYNTAX score of 20. The Heart Team and patient elect to proceed with PCI.\n\nVitals & Labs: BP 126/74 mmHg | HR 70/min | LVEF 52% | Strong radial pulse | eGFR 72\n\nWhich of the following procedural strategies is most strongly supported by the 2025 ACC/AHA ACS guideline?",
+    "options": [
+      "A. Convert to femoral access for all ACS PCI procedures to reduce vascular bleeding",
+      "B. Perform angiography-guided stenting alone because intracoronary imaging carries only a Class 2b rating",
+      "C. Proceed via radial access using intravascular imaging (IVUS or OCT) to guide stent sizing and optimization",
+      "D. Perform routine upfront manual thrombus aspiration before predilation",
+      "E. Administer intravenous fibrinolysis through the guiding catheter before stent deployment"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: MATRIX / RENOVATE-COMPLEX-PCI / OCTOBER / TOTAL). Both Radial Access (RIVAL, MATRIX: 33% lower major bleeding, 28% lower all-cause mortality) and Intracoronary Imaging with IVUS or OCT for left main or complex ACS lesions (2025 Class 1, LOE A upgrade driven by RENOVATE-COMPLEX-PCI [36% lower TVF], OCTOBER [30% lower MACE in bifurcations], and 2024 Lancet meta-analysis) carry Class 1, LOE A recommendations in the 2025 ACC/AHA ACS guideline. Why not others: Femoral access increases major bleeding and mortality compared with radial access in ACS (MATRIX). Routine manual thrombus aspiration is Class 3: No Benefit and doubles stroke risk (TASTE, TOTAL)."
+  },
+  {
+    "id": 7,
+    "topic": "Multivessel Complete Revascularization in Stable STEMI",
+    "stem": "A 66-year-old woman presents with an inferior STEMI and undergoes successful primary PCI of a 100% occluded mid-right coronary artery via radial access. She is hemodynamically stable without signs of shock or heart failure. Angiography also demonstrates an 85% eccentric, severely stenotic non-culprit lesion in the proximal LAD and a normal left circumflex artery.\n\nVitals & Labs: BP 128/76 mmHg | HR 72/min | Lactate 1.1 mmol/L | Cr 0.9 mg/dL | LVEF 50% | Killip Class I\n\nWhich of the following is the most appropriate management of the 85% proximal LAD lesion?",
+    "options": [
+      "A. Treat medically only and perform PCI only if she develops refractory angina",
+      "B. Perform complete revascularization of the proximal LAD either during the index procedure/hospitalization or staged within 45 days",
+      "C. Avoid non-culprit PCI because CULPRIT-SHOCK showed multivessel PCI is Class 3: Harm in all STEMI patients",
+      "D. Defer PCI unless resting FFR is <=0.70 because FULL REVASC proved FFR-guided PCI cuts mortality by 40%",
+      "E. Wait 6 months before considering staged PCI to allow infarct healing"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: COMPLETE / BIOVASC / FIRE / FULL REVASC). In hemodynamically stable STEMI (and NSTE-ACS) with multivessel CAD, Complete Revascularization of significant non-culprit lesions (>=70% stenosis) is Class 1, LOE A. COMPLETE proved a 26% reduction in CV death or new MI (HR 0.74, NNT 37) whether performed during the index admission or staged within 45 days; BIOVASC confirmed immediate single-setting complete revascularization reduces inter-stage MI, and FIRE extended mortality/MI benefit to patients >=75 years. Why not others: CULPRIT-SHOCK applies strictly to cardiogenic shock (where immediate multivessel PCI is harmful), NOT hemodynamically stable STEMI. FULL REVASC (2024) was neutral (HR 0.93, p=0.53), highlighting that deferring angiographically severe ACS non-culprit plaques purely by FFR can leave vulnerable plaques untreated."
+  },
+  {
+    "id": 8,
+    "topic": "Cardiogenic Shock: Culprit-Only PCI",
+    "stem": "A 69-year-old man is brought to the cath lab with an extensive anterior STEMI complicated by cardiogenic shock (SCAI Stage C) requiring norepinephrine infusion. Emergent angiography shows an acute thrombotic occlusion of the proximal LAD (culprit), along with an 85% stenosis of the mid-left circumflex and an 80% stenosis of the mid-right coronary artery. Primary PCI of the proximal LAD restores TIMI 3 flow.\n\nVitals & Labs: BP 84/54 mmHg on norepinephrine | HR 116/min | Lactate 4.6 mmol/L | Cr 1.6 mg/dL | LVEF 25%\n\nRegarding the 85% LCx and 80% RCA non-culprit lesions during this index shock procedure, which of the following is most appropriate?",
+    "options": [
+      "A. Stop after culprit-only LAD PCI and defer non-culprit vessels for possible staged revascularization after shock resolution",
+      "B. Proceed immediately with ad hoc PCI of both the LCx and RCA during the index procedure to maximize myocardial perfusion",
+      "C. Administer IV metoprolol 5 mg to reduce myocardial oxygen demand before stenting the LCx",
+      "D. Perform manual thrombus aspiration of all three vessels simultaneously",
+      "E. Cancel stenting and convert to medical therapy alone"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: SHOCK / CULPRIT-SHOCK). In ACS complicated by cardiogenic shock with multivessel CAD, emergent Culprit-Lesion-Only PCI is Class 1 (SHOCK, CULPRIT-SHOCK), while routine immediate multivessel PCI during the index shock procedure is strictly Class 3: Harm (LOE B-R). In CULPRIT-SHOCK (N=706), culprit-only PCI reduced 30-day death or severe renal failure requiring RRT by 17% (45.9% vs 55.4%; RR 0.83, p=0.01) and reduced 30-day all-cause mortality by 16% (43.3% vs 51.6%, p=0.03). Why not others: Immediate multivessel PCI prolongs procedural time, increases contrast load/AKI, and raises mortality in shock. IV beta-blockers are Class 3: Harm in shock (COMMIT). Medical therapy alone without emergent culprit revascularization carries far higher mortality (SHOCK)."
+  },
+  {
+    "id": 9,
+    "topic": "Cardiogenic Shock & Temporary MCS (DanGer Shock)",
+    "stem": "A 62-year-old man with an anterior STEMI presents in refractory cardiogenic shock despite high-dose norepinephrine. He had no out-of-hospital cardiac arrest and is awake and following commands (GCS 15). Bedside echocardiography shows severe anterior akinesis with LVEF 28% and no ventricular septal defect or acute papillary muscle rupture. He is being prepared for emergent culprit LAD PCI.\n\nVitals & Labs: BP 78/50 mmHg on norepinephrine | HR 118/min | Arterial Lactate 4.8 mmol/L | Urine output 10 mL/hr | No severe PAD\n\nWhich of the following temporary mechanical circulatory support (MCS) strategies has a Class 2a recommendation to reduce mortality in the 2025 ACC/AHA ACS guideline?",
+    "options": [
+      "A. Routine intra-aortic balloon pump (IABP) counterpulsation",
+      "B. Routine upfront venoarterial extracorporeal membrane oxygenation (VA-ECMO)",
+      "C. Microaxial intravascular flow pump (Impella CP) alongside emergent culprit-only PCI",
+      "D. No MCS is ever reasonable in STEMI cardiogenic shock because all randomized MCS trials have been neutral",
+      "E. Simultaneous placement of both IABP and VA-ECMO prior to angiography"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: DanGer Shock / IABP-SHOCK II / ECLS-SHOCK). This patient fulfills the exact DanGer Shock criteria: STEMI with severe cardiogenic shock, LVEF <45%, arterial lactate >=2.5 mmol/L, and absence of comatose out-of-hospital cardiac arrest. DanGer Shock (NEJM 2024) was the first randomized MCS trial since 1999 to prove a survival benefit, reducing 180-day all-cause mortality by 26% (45.8% vs 58.5%; HR 0.74, p=0.04; NNT = 8), driving the new 2025 ACC/AHA Class 2a, LOE B-R recommendation (with vigilant monitoring for bleeding, limb ischemia, and RRT). Why not others: Both routine IABP (IABP-SHOCK II: neutral at 30d, 1y, and 6y; reserved for mechanical complications like acute MR/VSD) and routine upfront VA-ECMO (ECLS-SHOCK: neutral 30d mortality RR 0.98 with >2x major bleeding and vascular complications) are Class 3: No Benefit in the 2025 guideline."
+  },
+  {
+    "id": 10,
+    "topic": "Intraprocedural Anticoagulation: Fondaparinux Trap",
+    "stem": "A 70-year-old woman with NSTEMI was admitted overnight to a telemetry unit and started on aspirin and subcutaneous fondaparinux 2.5 mg once daily. The next morning, she develops recurrent chest pain with dynamic anterior ST depressions and is brought urgently to the cardiac catheterization laboratory for coronary angiography and PCI of a tight proximal LAD lesion.\n\nVitals & Labs: BP 122/74 mmHg | HR 84/min | Last fondaparinux dose: 6 hours ago | eGFR 58 | Platelets 240,000/uL\n\nWhich of the following intraprocedural anticoagulation actions is mandatory to prevent catastrophic procedural thrombosis?",
+    "options": [
+      "A. Proceed with PCI using fondaparinux alone because adding heparin increases bleeding",
+      "B. Administer an additional 2.5 mg subcutaneous dose of fondaparinux on the cath table",
+      "C. Switch to oral apixaban 5 mg prior to arterial puncture",
+      "D. Administer full-dose intravenous unfractionated heparin (UFH) during PCI in addition to fondaparinux",
+      "E. Reverse fondaparinux with protamine sulfate before wiring the LAD"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: OASIS-5 / 2025 ACC/AHA ACS Guideline). Although fondaparinux 2.5 mg SC daily halves major bleeding in conservatively managed NSTE-ACS (OASIS-5), using fondaparinux as the SOLE anticoagulant during PCI carries a strict Class 3: Harm rating because it caused a >3-fold increase in guiding-catheter thrombosis (0.9% vs 0.3%; RR 3.59, p=0.001) in OASIS-5 due to lack of Factor IIa inhibition on artificial surfaces. Full-dose IV UFH (70-100 U/kg) must be administered during PCI. Why not others: Additional fondaparinux does not prevent catheter thrombosis, oral apixaban is not an intraprocedural PCI anticoagulant, and protamine does not reverse fondaparinux (a pure Factor Xa pentasaccharide)."
+  },
+  {
+    "id": 11,
+    "topic": "P2Y12 Selection & Prior Stroke Contraindication",
+    "stem": "A 66-year-old man with hypertension and a history of a left middle cerebral artery ischemic stroke 3 years ago (with full recovery) undergoes successful primary PCI of the proximal LAD for an anterior STEMI. He has no atrial fibrillation and no prior gastrointestinal bleeding. He received chewed aspirin 325 mg in the ED and IV unfractionated heparin during PCI.\n\nVitals & Labs: BP 128/78 mmHg | HR 74/min | Weight 84 kg | Hb 13.8 g/dL | eGFR 74 | No oral anticoagulation indication\n\nWhich of the following oral antiplatelet regimens is most appropriate?",
+    "options": [
+      "A. Prasugrel 60 mg load -> 10 mg daily plus aspirin 81 mg daily",
+      "B. Prasugrel 60 mg load -> 5 mg daily plus aspirin 81 mg daily",
+      "C. Ticagrelor 180 mg load -> 90 mg twice daily plus aspirin 81 mg daily",
+      "D. Ticagrelor 180 mg load -> 90 mg twice daily plus aspirin 325 mg daily",
+      "E. Aspirin 81 mg daily monotherapy without a P2Y12 inhibitor because of his prior stroke"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: PLATO / TRITON-TIMI 38 / ISAR-REACT 5). In ACS undergoing PCI, a potent P2Y12 inhibitor (ticagrelor or prasugrel) is preferred over clopidogrel (Class 1, LOE B-R). However, prasugrel is strictly contraindicated (Class 3: Harm) in patients with ANY history of prior stroke or TIA due to net clinical harm and excess intracranial hemorrhage in TRITON-TIMI 38 (HR 1.54, p=0.04). Ticagrelor (PLATO: 16% lower vascular death/MI/stroke, 22% lower all-cause death) paired with low-dose aspirin (81 mg, strictly <=100 mg) is the preferred regimen. Why not others: Even reduced-dose prasugrel (5 mg) remains contraindicated in prior stroke/TIA. Maintenance aspirin >100 mg/day attenuates ticagrelor efficacy (PLATO boxed warning). Omitting P2Y12 therapy after ACS stenting causes catastrophic acute stent thrombosis."
+  },
+  {
+    "id": 12,
+    "topic": "DAPT De-Escalation to Ticagrelor Monotherapy",
+    "stem": "A 63-year-old woman with NSTEMI underwent uncomplicated IVUS-guided drug-eluting stent implantation of the mid-LAD 6 weeks ago. She has remained completely event-free on aspirin 81 mg daily plus ticagrelor 90 mg twice daily, but reports frequent bruising and minor epistaxis (elevated bleeding concern). She asks whether she can safely step down her antiplatelet therapy now.\n\nVitals & Labs: BP 122/74 mmHg | HR 66/min | Hb 11.4 g/dL (down from 12.6 g/dL) | No atrial fibrillation | No recurrent angina\n\nWhich of the following DAPT modification strategies is supported by a Class 1, LOE A recommendation in the 2025 ACC/AHA ACS guideline?",
+    "options": [
+      "A. Discontinue ticagrelor now and continue aspirin 81 mg monotherapy for the remaining 10.5 months",
+      "B. Continue dual antiplatelet therapy (aspirin + ticagrelor) unchanged for a mandatory 12 months because early aspirin withdrawal increases stent thrombosis",
+      "C. Discontinue aspirin after completing 1-3 months of event-free DAPT and continue ticagrelor 90 mg twice daily monotherapy",
+      "D. Discontinue both aspirin and ticagrelor at 6 weeks because contemporary DES require no further antiplatelet therapy",
+      "E. Switch to rivaroxaban 2.5 mg twice daily monotherapy"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: TWILIGHT / TICO / ULTIMATE-DAPT / STOPDAPT-3). A signature Class 1, LOE A upgrade in the 2025 ACC/AHA ACS guideline is discontinuing aspirin after 1-3 months of event-free DAPT and continuing ticagrelor monotherapy through 12 months to reduce major bleeding without increasing ischemic MACE. In TWILIGHT (HR 0.47 bleeding in ACS), TICO (HR 0.66 NACE), and ULTIMATE-DAPT (1-month DAPT -> ticagrelor mono halved BARC 2/3/5 bleeding [HR 0.45] with identical MACCE [HR 0.98]), this strategy outperformed 12-month DAPT. (Crucial boundary: STOPDAPT-3 proved aspirin CANNOT be dropped at Day 0—a minimum >=1 month DAPT is required.) Why not others: Dropping the P2Y12 inhibitor early to aspirin monotherapy increases ischemic/stent thrombosis risk in ACS. Stopping all antiplatelets at 6 weeks risks fatal stent thrombosis."
+  },
+  {
+    "id": 13,
+    "topic": "ACS + Atrial Fibrillation & GI Protection",
+    "stem": "A 74-year-old man with persistent atrial fibrillation (CHA2DS2-VASc score 5) on apixaban 5 mg twice daily presents with NSTEMI and undergoes radial PCI with a single drug-eluting stent to the proximal RCA. He has a history of peptic ulcer disease 4 years ago without current bleeding.\n\nVitals & Labs: BP 130/78 mmHg | HR 72/min (AF) | Cr 1.0 mg/dL | Weight 82 kg | Hb 12.9 g/dL\n\nWhich of the following post-PCI antithrombotic and gastroprotective regimens is most appropriate?",
+    "options": [
+      "A. Apixaban 5 mg twice daily + clopidogrel 75 mg daily + pantoprazole 40 mg daily, discontinuing aspirin at 1-4 weeks post-PCI",
+      "B. Warfarin (INR 2.0-3.0) + aspirin 81 mg daily + ticagrelor 90 mg twice daily for 12 months",
+      "C. Apixaban 5 mg twice daily + aspirin 81 mg daily + prasugrel 10 mg daily for 6 months",
+      "D. Discontinue apixaban for 12 months and treat with aspirin + ticagrelor alone",
+      "E. Apixaban 5 mg twice daily + clopidogrel 75 mg daily, avoiding proton pump inhibitors due to fatal clopidogrel interaction"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: AUGUSTUS / COGENT). In ACS patients requiring oral anticoagulation (e.g., AFib), the Class 1, LOE A strategy is DOAC (apixaban) + clopidogrel, discontinuing aspirin at 1-4 weeks post-PCI. AUGUSTUS proved that apixaban reduced bleeding by 31% vs warfarin (HR 0.69) and that continuing aspirin beyond the periprocedural window nearly doubled major bleeding (16.1% vs 9.0%; HR 1.89) without reducing ischemic events. Co-prescribing a PPI (Class 1, LOE A) is mandatory given GI bleeding risk; COGENT proved an 87% reduction in overt upper GI bleeding with zero increase in MACE (HR 0.99). Why not others: Triple therapy with warfarin or potent P2Y12 inhibitors (prasugrel/ticagrelor) causes prohibitive major bleeding. Stopping OAC in CHA2DS2-VASc 5 carries unacceptable thromboembolic stroke risk."
+  },
+  {
+    "id": 14,
+    "topic": "Post-ACS Intensive Lipid Lowering",
+    "stem": "A 59-year-old man returns to clinic 6 weeks after an NSTEMI treated with PCI of the LAD. He has been adherent to atorvastatin 80 mg daily without muscle symptoms, along with aspirin, ticagrelor, lisinopril, and metoprolol succinate. A fasting lipid panel is obtained today.\n\nLabs: Total Cholesterol 158 mg/dL | HDL-C 42 mg/dL | Triglycerides 135 mg/dL | LDL-C 82 mg/dL | ALT 28 U/L\n\nBased on the 2025 ACC/AHA ACS guideline, which of the following is the most appropriate lipid management step?",
+    "options": [
+      "A. Continue atorvastatin 80 mg daily alone because LDL-C is below 100 mg/dL",
+      "B. Add nonstatin LDL-lowering therapy (ezetimibe and/or PCSK9 inhibitor such as evolocumab or alirocumab) to achieve LDL-C <70 mg/dL (and ideally <55 mg/dL)",
+      "C. Add fenofibrate 145 mg daily to raise HDL-C and lower triglycerides",
+      "D. Switch atorvastatin 80 mg to pravastatin 40 mg daily to reduce hepatic enzyme risk",
+      "E. Recheck LDL-C in 12 months before considering any additional therapy"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: PROVE IT-TIMI 22 / IMPROVE-IT / FOURIER / ODYSSEY OUTCOMES). In post-ACS patients already on maximally tolerated high-intensity statin therapy (PROVE IT-TIMI 22), the 2025 ACC/AHA ACS guideline gives a Class 1, LOE A recommendation to add nonstatin therapy (ezetimibe [IMPROVE-IT], PCSK9 mAb [FOURIER, ODYSSEY OUTCOMES], inclisiran, or bempedoic acid [CLEAR Outcomes]) whenever LDL-C remains >=70 mg/dL—and a Class 2a recommendation to intensify further if LDL-C is 55-69 mg/dL (2023 ESC targets <55 mg/dL for all ACS). Why not others: Leaving LDL-C at 82 mg/dL in a recent ACS patient misses substantial MACE reduction (FOURIER: 20% lower CV death/MI/stroke; ODYSSEY OUTCOMES: 15% lower MACE and all-cause death). Fenofibrate does not reduce post-ACS MACE, and downgrading to moderate-intensity pravastatin increases recurrent ischemic events."
+  },
+  {
+    "id": 15,
+    "topic": "Post-MI LV Dysfunction Neurohormonal Therapy",
+    "stem": "A 61-year-old man without diabetes or prior chronic heart failure is on hospital day 4 after an anterior STEMI treated with primary PCI of the proximal LAD. Pre-discharge echocardiography shows anterior akinesis with LVEF 34%, and he required 48 hours of IV furosemide for mild pulmonary edema on hospital day 1 (now euvolemic). He is currently taking aspirin, ticagrelor, atorvastatin 80 mg, and carvedilol 6.25 mg twice daily.\n\nVitals & Labs: BP 118/72 mmHg | HR 68/min | eGFR 66 mL/min/1.73m² | K+ 4.1 mEq/L | HbA1c 5.5%\n\nWhich of the following neurohormonal regimens has the strongest (Class 1, LOE A) trial-backed support for immediate post-MI initiation prior to discharge?",
+    "options": [
+      "A. Start lisinopril (or ramipril/captopril) plus eplerenone 25 mg daily",
+      "B. Start sacubitril/valsartan instead of an ACE inhibitor because PARADISE-MI proved superiority in acute post-MI LV dysfunction",
+      "C. Start lisinopril plus valsartan dual RAAS blockade for maximal remodeling protection",
+      "D. Withhold ACEi and MRA until repeat echocardiography in 3 months",
+      "E. Start empagliflozin alone without ACEi or MRA because EMPACT-MI proved a 30% reduction in post-MI all-cause mortality"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: SAVE / EPHESUS / PARADISE-MI / EMPACT-MI). In post-ACS patients with LVEF <=40% and clinical heart failure (or diabetes), both an ACE inhibitor (SAVE: 19% lower mortality, 37% lower severe HF; ARB alternative per VALIANT) and the selective MRA eplerenone (EPHESUS: 15% lower all-cause death, 21% lower sudden death, when eGFR >30 and K+ <5.0) carry Class 1, LOE A recommendations. Why not others: PARADISE-MI showed sacubitril/valsartan was NOT superior to ramipril in acute post-MI LV dysfunction (HR 0.90, p=0.17) with more hypotension. Dual ACEi + ARB increased renal/hypotension harm without survival gain in VALIANT. EMPACT-MI (NEJM 2024) did NOT significantly reduce its primary composite of first HHF or all-cause death in post-MI patients without chronic HF/T2DM (HR 0.90, p=0.21)."
+  },
+  {
+    "id": 16,
+    "topic": "Post-MI Beta-Blockers in Preserved vs. Mildly Reduced LVEF",
+    "stem": "A 56-year-old man presents for follow-up 4 months after an uncomplicated inferior STEMI treated with timely primary PCI of the RCA (no residual multivessel disease). He has no angina, no hypertension, and no atrial or ventricular arrhythmias. Echocardiography prior to discharge and repeated today shows completely normal systolic function (LVEF 60%). He takes aspirin, ticagrelor, rosuvastatin 40 mg, and metoprolol succinate 50 mg daily, and asks whether lifelong beta-blocker therapy improves his survival.\n\nVitals & Clinical: BP 114/70 mmHg | HR 54/min | LVEF 60% | No residual CAD | Mild fatigue since starting metoprolol\n\nBased on landmark 2024-2025 randomized trials (REDUCE-AMI, REBOOT-CNIC, and the 2025 Lancet IPD meta-analysis), which of the following statements is most accurate?",
+    "options": [
+      "A. Lifelong beta-blockers reduce post-MI all-cause mortality by 25% even when LVEF is >=50% and revascularization is complete",
+      "B. Routine long-term beta-blocker therapy showed NO reduction in death or recurrent MI in completely revascularized post-MI patients with preserved LVEF >=50%, whereas significant benefit persists in mildly reduced LVEF 40-49% (HR 0.75)",
+      "C. Beta-blockers should be stopped abruptly today with zero need to monitor blood pressure or angina symptoms",
+      "D. Beta-blockers have no benefit in post-MI patients with LVEF 40-49% and are only useful when LVEF is <=30%",
+      "E. Switching from metoprolol succinate to diltiazem improves survival in post-MI patients"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: REDUCE-AMI / REBOOT-CNIC / 2025 Lancet IPD Meta-Analysis / ABYSS). In contemporary completely revascularized post-MI patients with preserved LVEF (>=50%), REDUCE-AMI (NEJM 2024; HR 0.96, p=0.64) and REBOOT-CNIC (NEJM 2025; HR 1.04, p=0.63) demonstrated zero overall mortality or MI reduction from routine long-term beta-blockers. In contrast, the 2025 Lancet individual patient-level meta-analysis proved a significant 25% reduction in death, MI, or HF (HR 0.75, p=0.031) when LVEF is mildly reduced (40-49%). Why not others: ABYSS (NEJM 2024) showed that unmonitored late beta-blocker cessation can trigger BP and angina rebounds requiring re-initiation, so deprescribing in LVEF >=50% should be individualized and tapered carefully. Diltiazem offers no mortality benefit post-MI and is Class 3: Harm in HFrEF (LVEF <=40%)."
+  },
+  {
+    "id": 17,
+    "topic": "Anemia Transfusion Threshold (MINT) & Influenza Vaccine (IAMI)",
+    "stem": "A 73-year-old woman with chronic kidney disease and anemia of chronic disease is admitted with a Type 1 NSTEMI (peak hs-cTnI 4,800 ng/L) and undergoes successful PCI of the circumflex artery. On hospital day 2, she has no active overt bleeding, is hemodynamically stable, and her hemoglobin drifts from 9.1 g/dL to 8.2 g/dL. It is November, and she has not yet received this season's influenza vaccine.\n\nVitals & Labs: BP 118/72 mmHg | HR 86/min | Hb 8.2 g/dL | eGFR 44 | No volume overload | Afebrile\n\nWhich of the following combinations accurately reflects the 2025 ACC/AHA ACS guideline for her anemia and preventive vaccination?",
+    "options": [
+      "A. Strictly withhold RBC transfusion unless Hb drops below 7.0 g/dL, and defer influenza vaccination for 3 months post-MI",
+      "B. RBC transfusion to maintain Hb >=10 g/dL is reasonable (Class 2b, MINT), AND administer in-hospital influenza vaccination prior to discharge (Class 1, IAMI)",
+      "C. Administer erythropoietin alfa weekly instead of RBC transfusion, and withhold influenza vaccination during index ACS hospitalization",
+      "D. Transfuse 2 units of RBCs only if Hb <6.5 g/dL, and give influenza vaccination only to patients with LVEF <40%",
+      "E. Withhold all antiplatelet therapy until Hb rises spontaneously above 10 g/dL"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: MINT / IAMI). Driven by the MINT trial (NEJM 2023, N=3,504—where liberal transfusion to Hb >=10 g/dL favored lower 30-day death/MI [14.5% vs 16.9%] and lower cardiac death [3.2% vs 5.5%], with restrictive transfusion carrying significantly higher risk in Type 1 MI [RR 1.32]), the 2025 ACC/AHA ACS guideline states RBC transfusion to maintain Hb >=10 g/dL may be reasonable in ACS with anemia (Class 2b, LOE B-R). In addition, in-hospital influenza vaccination carries a Class 1, LOE A recommendation after IAMI proved a 28% reduction in death/MI/stent thrombosis and a 41% reduction in 12-month all-cause mortality (HR 0.59, p=0.010). Why not others: Restricting transfusion to Hb <7 g/dL in acute Type 1 MI risks supply-demand ischemia. Erythropoietin increases thrombotic risk post-MI, and deferring flu vaccination misses proven in-hospital protection."
+  },
+  {
+    "id": 18,
+    "topic": "Post-MI Colchicine & Unselected MRA (CLEAR-SYNERGY)",
+    "stem": "A 61-year-old man is ready for discharge 3 days after primary PCI for an uncomplicated inferior STEMI (LVEF 55%, no clinical heart failure, no diabetes). He is already prescribed aspirin, ticagrelor, atorvastatin 80 mg, and cardiac rehabilitation. A resident asks whether routine low-dose colchicine (0.5 mg daily) and routine spironolactone (25 mg daily) should be added immediately before discharge for every post-STEMI patient.\n\nVitals & Labs: BP 124/76 mmHg | HR 68/min | LVEF 55% | eGFR 72 | K+ 4.4 mEq/L | No pericarditis or gout\n\nHow did the 7,062-patient CLEAR-SYNERGY (OASIS 9) trial inform the 2025 ACC/AHA guideline recommendations for these two agents?",
+    "options": [
+      "A. CLEAR-SYNERGY proved both colchicine and spironolactone reduce all-cause mortality by 30%, earning Class 1 ratings in preserved-EF STEMI",
+      "B. CLEAR-SYNERGY was neutral for both routine post-MI colchicine (HR 0.99, p=0.93) and routine spironolactone in unselected MI, supporting ACC/AHA's conservative Class 2b rating for colchicine and reserving MRAs for LVEF <=40% with HF/DM",
+      "C. CLEAR-SYNERGY proved colchicine is Class 3: Harm due to fatal agranulocytosis",
+      "D. CLEAR-SYNERGY proved spironolactone prevents heart failure in all STEMI patients regardless of LVEF",
+      "E. CLEAR-SYNERGY proved colchicine should replace high-intensity statin therapy post-STEMI"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: COLCOT / CLEAR-SYNERGY [OASIS 9]). Although COLCOT (2019) showed a 23% MACE reduction with low-dose colchicine (HR 0.77, leading 2023 ESC to assign Class IIa), the larger 2x2 factorial CLEAR-SYNERGY (OASIS 9, NEJM 2025, N=7,062) found ZERO MACE benefit from routine post-PCI colchicine over 3 years (9.1% vs 9.3%; HR 0.99, p=0.93) with higher diarrhea (10.2% vs 6.6%)—explaining the 2025 ACC/AHA guideline's conservative Class 2b rating. Likewise, CLEAR-SYNERGY's spironolactone arm was neutral across both co-primary composites (CV death/new or worsening HF and MACE) while raising hyperkalemia, keeping post-MI MRA therapy targeted to LVEF <=40% with HF or diabetes (EPHESUS). Why not others: Colchicine is not Class 3: Harm, nor does it replace statins. Routine spironolactone is not Class 1 when LVEF is preserved (55%)."
+  },
+  {
+    "id": 19,
+    "topic": "Older & Frail Adults with NSTEMI (SENIOR-RITA / FIRE)",
+    "stem": "An 84-year-old woman with moderate frailty, mild cognitive impairment, hypertension, and stage 3b CKD is admitted with an NSTEMI (peak hs-cTnI 620 ng/L, mild lateral T-wave inversions). Her chest pain resolved completely on arrival, she is hemodynamically stable without heart failure or arrhythmias, and she asks how an invasive coronary angiogram compares with conservative medical therapy for someone her age.\n\nVitals & Status: BP 134/76 mmHg | HR 72/min | Clinical Frailty Scale 6 | LVEF 54% | eGFR 42 | Pain-free on medical therapy\n\nBased on the 2024 SENIOR-RITA randomized trial (mean age 82.4 years), which of the following counseling points is most accurate?",
+    "options": [
+      "A. Routine invasive angiography cuts 4-year cardiovascular mortality in half in frail octogenarians with NSTEMI",
+      "B. Routine invasive angiography carries a >15% procedural stroke/death rate and is strictly Class 3: Harm in patients aged >=80 years",
+      "C. Over 4 years, an invasive strategy did NOT reduce CV death or overall CV death/MI composite vs conservative care (HR 0.94, p=0.53), though it safely lowered nonfatal MI (HR 0.75) and urgent repeat revascularization (HR 0.26)—supporting individualized shared decision-making",
+      "D. Conservative medical therapy alone is prohibited in all troponin-positive patients regardless of frailty or life expectancy",
+      "E. If she does undergo angiography and has multivessel CAD, FIRE proved culprit-only PCI is superior to complete revascularization in patients >=75 years"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: SENIOR-RITA / FIRE). In SENIOR-RITA (NEJM 2024, N=1,518, mean age 82.4 yrs, 32% frail), routine invasive management did NOT reduce the 4.1-year primary composite of CV death or nonfatal MI (25.6% vs 26.3%; HR 0.94, p=0.53), confirming conservative medical therapy is safe for survival in frail older adults with competing risks. However, invasive management had <1% procedural complications and significantly lowered nonfatal MI by 25% (HR 0.75) and subsequent urgent revascularization by 74% (HR 0.26), supporting shared decision-making aligned with patient goals. Why not others: Procedural complication rates were <1% (not >15%). And if an older patient (>=75y) DOES undergo invasive PCI and has multivessel CAD, FIRE (NEJM 2023) proved physiology-guided COMPLETE revascularization beats culprit-only PCI (HR 0.73, 30% lower death)."
+  },
+  {
+    "id": 20,
+    "topic": "Vulnerable Plaque Preventive PCI (PREVENT Horizon Trial)",
+    "stem": "A 61-year-old man undergoing coronary angiography for NSTE-ACS has a successful culprit stent placed in the RCA. Evaluation of an intermediate (60% visual stenosis) proximal LAD plaque reveals an FFR of 0.86 (non-flow-limiting). However, intravascular imaging (IVUS + OCT) demonstrates high-risk vulnerable plaque morphology: minimum lumen area 3.2 mm², plaque burden 76%, and an OCT thin-cap fibroatheroma (TCFA).\n\nImaging: FFR 0.86 | IVUS MLA 3.2 mm² (<4.0) | Plaque Burden 76% (>70%) | OCT TCFA present | Optimal medical therapy initiated\n\nWhich of the following best describes the breakthrough findings of the 2024 PREVENT trial regarding such non-flow-limiting high-risk vulnerable plaques?",
+    "options": [
+      "A. Preventive PCI of imaging-defined vulnerable plaques with FFR >0.80 increased 2-year target-vessel failure due to periprocedural MI",
+      "B. Preventive PCI + optimal medical therapy markedly reduced 2-year target-vessel failure (0.4% vs 3.4%; absolute risk reduction 3.0%, p=0.0003) with durable benefit through 7 years (HR 0.54)",
+      "C. FFR >0.80 guarantees a 0% risk of subsequent plaque rupture, making intracoronary imaging unnecessary",
+      "D. Preventive PCI only reduced repeat revascularization when combined with Day-0 aspirin-free prasugrel monotherapy",
+      "E. Preventive PCI is already a mandatory Class 1, LOE A recommendation for all FFR >0.80 intermediate plaques in the 2025 AHA/ACC guideline"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: PREVENT / FULL REVASC / STOPDAPT-3). In the landmark PREVENT trial (Lancet 2024, N=1,606), focal preventive PCI + OMT of non-flow-limiting (FFR >0.80) intermediate lesions carrying >=2 high-risk vulnerable plaque features (MLA <4.0 mm², plaque burden >70%, lipid-rich maxLCBI4mm >315, or TCFA) markedly reduced 2-year target-vessel failure (0.4% vs 3.4%; absolute risk reduction 3.0%, p=0.0003) and remained superior through 7 years (HR 0.54, p=0.0097). This mechanism also explains why deferring severe ACS non-culprit plaques purely by negative FFR failed in FULL REVASC. Why not others: FFR >0.80 excludes ischemia at rest/hyperemia but does NOT exclude rupture-prone thin-cap fibroatheromas. Day-0 aspirin omission increased stent thrombosis 3.4x in STOPDAPT-3. Preventive PCI of non-flow-limiting vulnerable plaques is an emerging horizon-scan paradigm rather than an established Class 1 guideline mandate."
+  },
+  {
+    "id": 21,
+    "topic": "Right Ventricular Infarction Complicating Inferior STEMI",
+    "stem": "A 64-year-old man presents to the emergency department with 2 hours of substernal chest pain and lightheadedness. ECG demonstrates 3-mm ST-segment elevations in leads II, III, and aVF (greater in lead III than lead II) with reciprocal ST depressions in leads I and aVL. Right-sided precordial leads reveal 2-mm ST elevation in lead V4R. Examination shows jugular venous distension to the jaw with Kussmaul sign, completely clear lung fields bilaterally, and cool extremities.\n\nVitals: BP 78/50 mmHg | HR 92/min | SpO2 97% on room air | Cath lab activated for emergent primary PCI\n\nWhile preparing for emergent primary PCI of the proximal RCA, which immediate hemodynamic intervention is MOST appropriate?",
+    "options": [
+      "A. Administer sublingual nitroglycerin 0.4 mg and IV furosemide 40 mg to reduce elevated jugular venous pressure",
+      "B. Administer rapid IV isotonic saline boluses to optimize right ventricular preload and strictly avoid nitrates, morphine, and diuretics",
+      "C. Administer IV metoprolol 5 mg to improve right ventricular diastolic filling time",
+      "D. Administer IV morphine 4 mg and start a nitroglycerin drip at 20 ug/min for chest pain relief",
+      "E. Place an intra-aortic balloon pump prior to giving any IV fluids"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2025 ACC/AHA ACS Guideline — RV Infarction). The classic triad of hypotension, elevated JVP (with Kussmaul sign), and clear lung fields in an inferior STEMI with >=1 mm ST elevation in lead V4R diagnoses acute Right Ventricular (RV) infarction (proximal RCA occlusion). The ischemic RV is critically preload-dependent to maintain left ventricular filling and cardiac output. Immediate stabilization requires cautious rapid IV isotonic crystalloid boluses (e.g., 250-500 mL aliquots while monitoring for pulmonary congestion) alongside emergent RCA reperfusion. Why not others: Venodilators (nitrates, morphine) and diuretics (A, D) acutely slash RV preload and precipitate profound refractory shock (Class 3: Harm). IV beta-blockers (C) worsen hypotension and risk high-grade AV block in proximal RCA occlusion."
+  },
+  {
+    "id": 22,
+    "topic": "Mechanical Complication: Acute Papillary Muscle Rupture",
+    "stem": "A 71-year-old man who presented late (16 hours after symptom onset) with an inferior STEMI develops sudden severe respiratory distress and hypotension on hospital day 4. Physical examination reveals diffuse bilateral rales, cool extremities, and a soft, new grade 2/6 apical holosystolic murmur radiating toward the axilla. Urgent bedside transthoracic echocardiography shows a hyperdynamic left ventricle (LVEF 60%), a flail posterior mitral leaflet with a mobile ruptured posteromedial papillary muscle head, and severe eccentric mitral regurgitation. Right heart catheterization shows giant V waves on the pulmonary capillary wedge tracing and NO oxygen saturation step-up between the right atrium and pulmonary artery.\n\nVitals: BP 76/48 mmHg | HR 126/min | SpO2 84% on non-rebreather mask | Lactate 4.1 mmol/L\n\nWhich of the following is the MOST appropriate definitive management plan?",
+    "options": [
+      "A. Administer IV phenylephrine monotherapy to raise systolic BP >120 mmHg and treat medically for 2 weeks before surgery",
+      "B. Perform emergent coronary angiography with PCI of the RCA alone, which resolves the regurgitation",
+      "C. Stabilize acutely with afterload reduction (as BP tolerates) and mechanical circulatory support (e.g., IABP bridge), and proceed to emergent surgical mitral valve replacement/repair",
+      "D. Perform emergent pericardiocentesis for free-wall rupture",
+      "E. Initiate IV metoprolol infusion to reduce hyperdynamic LV contractility"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: 2025 ACC/AHA ACS Guideline — Mechanical Complications of MI). Posteromedial papillary muscle rupture classically occurs 2-7 days after an inferior/posterior MI because the posteromedial papillary muscle has a SINGLE blood supply (posterior descending artery), unlike the dual-supplied anterolateral papillary muscle. Severe acute MR causes flash pulmonary edema, cardiogenic shock, a soft or even absent murmur (due to rapid LA-LV pressure equalization), and giant PCWP V waves without an O2 step-up (distinguishing it from ventricular septal rupture). Definitive therapy is EMERGENT surgical mitral valve replacement/repair (medical management alone carries >75% early mortality), bridged with IABP (a specific Class 2a indication for mechanical complications despite IABP-SHOCK II) and cautious vasodilator/inotropic support. Why not others: Pure alpha-agonists like phenylephrine (A) raise afterload and worsen regurgitant fraction. PCI alone (B) cannot reattach a ruptured papillary muscle, pericardiocentesis (D) treats tamponade, and IV beta-blockers (E) are fatal in cardiogenic shock."
+  },
+  {
+    "id": 23,
+    "topic": "Post-MI Left Ventricular Thrombus",
+    "stem": "A 58-year-old man undergoes primary PCI of a totally occluded proximal LAD for an anterior STEMI (symptom-to-balloon time 6 hours). Pre-discharge contrast-enhanced transthoracic echocardiography on hospital day 3 shows apical akinesis (LVEF 30%) and a 1.6-cm mobile, protuberant thrombus layered at the left ventricular apex. He has no history of atrial fibrillation or prior major bleeding. He is currently taking aspirin 81 mg daily and ticagrelor 90 mg twice daily.\n\nVitals & Labs: BP 116/72 mmHg | HR 74/min | eGFR 78 mL/min/1.73m² | Hb 14.1 g/dL | Platelets 230,000/uL\n\nWhich of the following antithrombotic strategies is MOST appropriate per contemporary AHA/ACC guidance?",
+    "options": [
+      "A. Continue aspirin plus ticagrelor alone because potent DAPT dissolves LV thrombi without anticoagulation",
+      "B. Initiate oral anticoagulation (warfarin target INR 2.0-3.0 or a DOAC such as apixaban/rivaroxaban) for at least 3 months with repeat imaging before stopping, switch ticagrelor to clopidogrel, and discontinue aspirin early (1-4 weeks) to minimize bleeding",
+      "C. Administer IV alteplase 100 mg immediately to lyse the apical thrombus",
+      "D. Prescribe lifelong triple therapy (warfarin + aspirin + ticagrelor) regardless of thrombus resolution",
+      "E. Perform immediate surgical ventriculotomy and thrombectomy"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2022 AHA LV Thrombus Scientific Statement / 2025 ACC/AHA ACS Guideline / AUGUSTUS). Acute post-MI LV thrombus (most common in anterior STEMI with apical akinesis) carries a high risk of cardioembolic stroke and requires therapeutic oral anticoagulation—either VKA (INR 2.0-3.0) or a DOAC (which meta-analyses and contemporary AHA statements support as a reasonable alternative)—for at least 3 months, followed by repeat contrast TTE or cardiac MRI to verify resolution before discontinuing OAC. To avoid prohibitive triple-therapy hemorrhage after recent DES implantation, transition the P2Y12 inhibitor to clopidogrel (avoiding ticagrelor/prasugrel with OAC) and discontinue aspirin early (1-4 weeks post-PCI) per AUGUSTUS principles. Why not others: DAPT alone (A) does not prevent thrombus embolization, systemic thrombolysis (C) risks catastrophic embolization/ICH, lifelong triple therapy (D) causes severe bleeding, and surgery (E) is rarely required."
+  },
+  {
+    "id": 24,
+    "topic": "Spontaneous Coronary Artery Dissection (SCAD)",
+    "stem": "A 42-year-old woman (6 weeks postpartum, no hypertension, diabetes, hyperlipidemia, or tobacco use) presents to the ED with acute substernal chest pain and mild lateral ST elevations. Peak hs-cTnI is 2,400 ng/L. Urgent radial coronary angiography reveals a long, smooth, diffusely narrowed mid-to-distal LAD segment (Type 2 spontaneous coronary artery dissection) with preserved TIMI 3 distal flow and normal appearance of all other vessels. Her chest pain has completely resolved and she is hemodynamically stable.\n\nVitals & Echo: BP 118/72 mmHg | HR 70/min | LVEF 55% | No ongoing ischemia or ventricular arrhythmias\n\nWhich of the following is the MOST appropriate management strategy?",
+    "options": [
+      "A. Treat conservatively with medical therapy (aspirin and a beta-blocker), avoid routine PCI, monitor inpatient for 3-5 days, and screen for fibromuscular dysplasia (head-to-pelvis CTA/MRA)",
+      "B. Perform immediate multistent PCI across the entire dissected LAD segment to seal the intimal flap",
+      "C. Administer IV tenecteplase to dissolve the intramural hematoma",
+      "D. Start high-dose atorvastatin 80 mg daily and prasugrel 10 mg daily for 24 months because SCAD is an atherosclerotic plaque rupture",
+      "E. Discharge home from the recovery area today with reassurance that SCAD never recurs"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: AHA SCAD Scientific Statement / 2025 ACC/AHA ACS Guideline). In hemodynamically stable patients with SCAD who have preserved distal TIMI 3 flow and no ongoing ischemia or left main involvement, CONSERVATIVE medical management is strongly preferred because >85-90% of dissected segments heal spontaneously within weeks to months, whereas PCI carries high technical failure rates and risks propagating the intramural hematoma/dissection (B). Beta-blocker therapy is favored (observational data associate beta-blockers with lower recurrent SCAD), aspirin is commonly used, inpatient observation (3-5 days) detects early dissection extension, and extracoronary vascular imaging (brain-to-pelvis CTA/MRA) is recommended to screen for fibromuscular dysplasia (FMD, present in ~50-60%). Why not others: Fibrinolysis (C) is contraindicated because it expands intramural hematoma and risks coronary rupture. Statins (D) are not routinely indicated unless comorbid dyslipidemia exists, and SCAD carries a ~10-20% recurrence risk (E)."
+  },
+  {
+    "id": 25,
+    "topic": "Cocaine-Associated Acute Coronary Syndrome",
+    "stem": "A 36-year-old man with no known medical history presents to the emergency department 45 minutes after smoking crack cocaine with severe crushing chest pain, diaphoresis, and agitation. Initial ECG demonstrates 1.5-mm ST-segment depressions in leads V3-V6 and sinus tachycardia. High-sensitivity troponin I is elevated at 140 ng/L.\n\nVitals: BP 186/106 mmHg | HR 122/min | Temp 37.8°C | SpO2 98% on room air | Pupils dilated\n\nWhich of the following initial pharmacologic regimens is MOST appropriate?",
+    "options": [
+      "A. IV propranolol 1 mg every 5 minutes plus aspirin 325 mg",
+      "B. IV metoprolol 5 mg every 5 minutes x 3 doses plus oral diltiazem",
+      "C. IV benzodiazepines (e.g., lorazepam), chewed aspirin 325 mg, and sublingual/IV nitroglycerin",
+      "D. Immediate IV tenecteplase without coronary angiography",
+      "E. IV labetalol 20 mg bolus as standalone first-line therapy without benzodiazepines"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: AHA Cocaine-Associated Chest Pain Statement / 2025 ACC/AHA ACS Guideline). Cocaine causes acute sympathetic excess, alpha-adrenergic coronary vasospasm, hypertension, tachycardia, and platelet aggregation. First-line management pairs IV benzodiazepines (to blunt central sympathetic outflow, lowering BP, HR, and myocardial oxygen demand), chewed aspirin, and nitroglycerin (vasodilates spastic coronary arteries); calcium channel blockers (e.g., diltiazem) or phentolamine are second-line vasodilators if vasospasm persists, and primary PCI (not fibrinolysis, D) is preferred if ST elevations persist despite nitroglycerin. Why not others: Nonselective beta-blockers (propranolol, A) and routine acute beta-blockade (B, E) are avoided during acute cocaine intoxication due to concerns for unopposed alpha-adrenergic coronary vasoconstriction and paradoxical worsening of hypertension/ischemia."
+  },
+  {
+    "id": 26,
+    "topic": "MINOCA Diagnostic Algorithm (Cardiac MRI)",
+    "stem": "A 57-year-old woman with well-controlled hypertension presents with 4 hours of substernal chest pain and mild anterior T-wave inversions. Serial hs-cTnI rises from 18 ng/L to 940 ng/L and falls to 610 ng/L. Urgent coronary angiography demonstrates completely normal epicardial coronary arteries without any stenosis >=50%, no visible dissection, and TIMI 3 flow throughout. Transthoracic echocardiography shows mild apical hypokinesis with LVEF 48%.\n\nVitals & Labs: BP 124/76 mmHg | HR 78/min | CRP 6 mg/L | D-dimer negative | Urine toxicology negative\n\nWhich of the following is the MOST appropriate next diagnostic step to establish the underlying etiology of her working diagnosis of MINOCA?",
+    "options": [
+      "A. Stop further cardiac workup and diagnose non-cardiac musculoskeletal chest pain",
+      "B. Perform cardiac magnetic resonance imaging (CMR) with late gadolinium enhancement (ideally within 1-2 weeks)",
+      "C. Administer empiric IV methylprednisolone 1 g daily for presumed giant cell myocarditis",
+      "D. Repeat coronary angiography in 48 hours to look for missed atherosclerotic plaques",
+      "E. Perform an exercise treadmill stress ECG tomorrow morning"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2025 ACC/AHA ACS Guideline — MINOCA / AHA MINOCA Statement). Myocardial Infarction with Non-Obstructive Coronary Arteries (MINOCA: universal MI criteria + <50% epicardial stenosis + no overt alternate systemic cause) is a working diagnosis requiring etiology-directed evaluation. Cardiac MRI (CMR) with T2 edema imaging and late gadolinium enhancement (LGE) carries a Class 1 recommendation because it establishes a definitive diagnosis in ~70-85% of patients: subendocardial/transmural LGE confirms true ischemic MI (plaque erosion/rupture, thromboembolism, vasospasm), mid-wall/epicardial LGE diagnoses acute myocarditis, and transmural myocardial edema without LGE diagnoses Takotsubo (stress) cardiomyopathy—directly dictating long-term therapy. Why not others: Dismissing a dynamic troponin rise (A), empiric pulse steroids without diagnosis (C), repeat angio without intracoronary imaging/provocation (D), or immediate stress testing (E) are inappropriate."
+  },
+  {
+    "id": 27,
+    "topic": "Early Post-MI Pericarditis & NSAID/Steroid Harm",
+    "stem": "A 62-year-old man is on hospital day 3 after a large transmural anterior STEMI treated with delayed primary PCI (LVEF 38%). He develops sharp, pleuritic left-sided chest pain that radiates to his left trapezius ridge, worsens when lying supine, and improves when sitting upright and leaning forward. Auscultation reveals a triphasic scratchy sound along the left sternal border. ECG shows diffuse mild PR-segment depressions without new focal ST-segment re-elevation, and hs-cTnI continues to trend steadily downward.\n\nVitals: BP 122/74 mmHg | HR 82/min | Temp 37.7°C | Small trivial pericardial effusion on bedside TTE without tamponade\n\nWhich of the following anti-inflammatory regimens is MOST appropriate?",
+    "options": [
+      "A. High-dose aspirin (e.g., 650 mg every 8 hours) plus colchicine (with PPI gastroprotection), avoiding non-aspirin NSAIDs and corticosteroids",
+      "B. High-dose oral ibuprofen 800 mg three times daily plus colchicine for 2 weeks",
+      "C. Oral prednisone 60 mg daily with a 4-week taper",
+      "D. IV ketorolac 30 mg every 6 hours for rapid analgesia",
+      "E. Immediate repeat coronary angiography for presumed acute stent thrombosis"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: 2025 ACC/AHA ACS Guideline / ESC Pericardial Guidelines). Early peri-infarct (epistenocardiac) pericarditis occurs 1-4 days after transmural MI and presents with pleuritic, positional pain and a pericardial friction rub. Treatment requires HIGH-DOSE ASPIRIN (typically 650 mg q8h, tapered as symptoms resolve) plus colchicine (with PPI gastroprotection; avoid high-dose aspirin if on ticagrelor when possible or discuss P2Y12 adjustment with cardiology). Crucially, non-aspirin NSAIDs (ibuprofen, indomethacin, ketorolac; B, D) and corticosteroids (C) carry a Class 3: Harm rating in acute MI because they impair myocardial scar formation, thin the infarcted wall, and increase risks of myocardial rupture and recurrent infarction. Stable/falling troponin and positional rub without new focal ST re-elevation distinguish pericarditis from acute stent thrombosis (E)."
+  },
+  {
+    "id": 28,
+    "topic": "Posterior Wall STEMI Equivalent",
+    "stem": "A 63-year-old man with hyperlipidemia and smoking history arrives at a PCI-capable emergency department with 50 minutes of severe substernal chest pressure and nausea. A standard 12-lead ECG obtained 5 minutes after arrival shows NO ST-segment elevations in any standard lead, but reveals 2.5-mm horizontal ST-segment depressions in leads V1 through V3 accompanied by tall, broad R waves and upright T waves in leads V1-V2.\n\nVitals: BP 136/84 mmHg | HR 88/min | SpO2 97% on room air | Initial hs-cTnI pending\n\nWhich of the following is the MOST appropriate immediate next step?",
+    "options": [
+      "A. Diagnose low-risk NSTE-ACS, start IV heparin, and schedule routine angiography in 24-48 hours once troponin results return",
+      "B. Immediately obtain posterior ECG leads (V7-V9) to confirm >=0.5 mm ST elevation and activate the cath lab for emergent primary PCI (STEMI equivalent)",
+      "C. Discharge the patient for outpatient exercise stress echocardiography if the first troponin is normal",
+      "D. Administer IV metoprolol 15 mg and wait 3 hours for a repeat troponin before considering angiography",
+      "E. Treat empirically with oral pantoprazole and repeat ECG in 6 hours"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2025 ACC/AHA ACS Guideline — STEMI Equivalents). Isolated horizontal ST-segment depressions (>=0.5-1 mm) in precordial leads V1-V3 with tall R waves and upright T waves are the classic mirror-image reciprocal signature of an acute posterior (inferobasal) wall STEMI—typically caused by acute occlusion of the left circumflex or dominant right coronary artery. Immediately placing posterior leads V7-V9 (where >=0.5 mm ST elevation is diagnostic) confirms a STEMI equivalent requiring emergent cath lab activation and primary PCI (<90 min FMC-to-device), NOT delayed NSTEMI management (A, D). Waiting for troponin elevation wastes viable myocardium."
+  },
+  {
+    "id": 29,
+    "topic": "Post-Cardiac Arrest Without STEMI (COACT / TOMAHAWK)",
+    "stem": "A 61-year-old man suffers a witnessed out-of-hospital ventricular fibrillation cardiac arrest and achieves return of spontaneous circulation (ROSC) after 14 minutes of CPR and two defibrillation shocks. On arrival to the ED, he is intubated and comatose (GCS 3T) without sedation. He is hemodynamically stable without vasopressors and has no signs of cardiogenic shock or ongoing electrical storm. Post-ROSC 12-lead ECG shows sinus tachycardia at 104/min with nonspecific mild T-wave flattening and NO ST-segment elevations.\n\nVitals & Labs: BP 118/74 mmHg | HR 104/min | SpO2 98% on FiO2 0.40 | Arterial lactate 2.9 mmol/L (clearing) | Bedside TTE: mild global hypokinesis (LVEF 45%)\n\nWhich of the following coronary angiography strategies is BEST supported by randomized controlled trials and the 2025 ACC/AHA ACS guideline?",
+    "options": [
+      "A. Immediate emergent coronary angiography (<60 minutes) is mandatory (Class 1) because it improves 90-day survival by 25% in all resuscitated OHCA patients",
+      "B. Administer empiric IV tenecteplase prior to ICU admission",
+      "C. Admit to the ICU for post-arrest stabilization and fever prevention (temperature <=37.5°C), and defer coronary angiography to a delayed/selective strategy rather than routine immediate emergent angiography",
+      "D. Perform immediate multivessel PCI regardless of lesion appearance before neurologic prognosis is assessed",
+      "E. Cool aggressively to 32°C for 72 hours and avoid coronary angiography permanently"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: COACT / TOMAHAWK / TTM2 / 2025 ACC/AHA ACS Guideline). While resuscitated cardiac arrest patients WITH ST-segment elevation (or refractory shock/electrical storm) require immediate emergent angiography (Class 1), two landmark RCTs proved that routine immediate angiography offers ZERO survival advantage in comatose OHCA patients WITHOUT ST-segment elevation and without shock: COACT (NEJM 2019: 90-day survival 64.5% immediate vs 67.2% delayed, p=0.51) and TOMAHAWK (NEJM 2021: 30-day mortality 54.0% immediate vs 46.0% delayed, p=0.06). Accordingly, the 2025 ACC/AHA guideline classifies routine immediate angiography in stable non-STEMI comatose OHCA as Class 3: No Benefit, favoring ICU stabilization, strict fever prevention (TTM2), and delayed/selective angiography. Why not others: Empiric lysis (B) and deep 32°C cooling (E) are not supported."
+  },
+  {
+    "id": 30,
+    "topic": "NSTEMI Requiring CABG: Perioperative Antiplatelet Management",
+    "stem": "A 65-year-old man with type 2 diabetes mellitus and hypertension is admitted with an NSTEMI. In the emergency department prior to angiography, he received chewed aspirin 325 mg and an upstream loading dose of ticagrelor 180 mg. Coronary angiography reveals severe 80% distal left main stenosis plus severe 3-vessel CAD (SYNTAX score 35) and LVEF 44%. He is now chest-pain-free and hemodynamically stable on IV unfractionated heparin and IV nitroglycerin. The Heart Team and patient elect to proceed with inpatient CABG.\n\nVitals & Labs: BP 122/74 mmHg | HR 70/min | Hb 13.6 g/dL | Platelets 225,000/uL | eGFR 68 | Pain-free\n\nWhich of the following preoperative antiplatelet plans is MOST aligned with the 2025 ACC/AHA ACS guideline to minimize surgical bleeding without excess ischemic risk?",
+    "options": [
+      "A. Discontinue BOTH aspirin and ticagrelor and wait 14 full days before CABG",
+      "B. Continue aspirin 81 mg daily uninterrupted through CABG, and discontinue ticagrelor for at least 3 days (3-5 days) prior to non-emergent CABG",
+      "C. Proceed with CABG in 6 hours without holding ticagrelor because ticagrelor is reversed by platelet transfusion",
+      "D. Switch ticagrelor to prasugrel 10 mg daily for 48 hours prior to surgery",
+      "E. Hold aspirin for 7 days preoperatively while continuing ticagrelor until the morning of surgery"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2025 ACC/AHA ACS Guideline / RAPID CABG). In ACS patients referred for non-emergent CABG, ASPIRIN (81 mg daily) MUST BE CONTINUED preoperatively through surgery (Class 1) because it lowers perioperative MI and vein-graft occlusion with minimal bleeding risk (A, E). Conversely, oral P2Y12 inhibitors must be held to prevent severe surgical hemorrhage, with agent-specific washout periods based on offset kinetics: hold ticagrelor for at least 3 days (3-5 days; supported by RAPID CABG showing 2-3 days non-inferior to 5-7 days for severe bleeding), clopidogrel for at least 5 days, and prasugrel for at least 7 days prior to non-emergent CABG. Why not others: Operating within 6 hours of a ticagrelor load causes severe refractory bleeding, and unlike clopidogrel/prasugrel, free circulating ticagrelor directly inhibits transfused platelets (C). Switching to prasugrel (D) requires an even longer 7-day washout."
+  }
+]
