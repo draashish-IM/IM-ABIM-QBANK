@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "topic": "Chest Pain Terminology, NTG/GI Cocktail Trap & Posterior Leads",
+    "stem": "A 56-year-old woman with type 2 diabetes and hypertension presents to the emergency department with 2 hours of epigastric burning, interscapular aching, nausea, and mild central chest tightness. Her initial 12-lead ECG obtained at minute 7 shows 1.5-mm horizontal ST-segment depressions in leads V1-V3 with tall R waves in V2. While awaiting her first high-sensitivity troponin, she receives a 'GI cocktail' (antacid plus viscous lidocaine) and sublingual nitroglycerin, after which her pain improves by 70%.\n\nVitals & ECG: BP 138/84 mmHg | HR 88/min | SpO2 97% RA | ECG: 1.5-mm ST depression V1-V3 | Pain improved 70% after GI cocktail & NTG\n\nWhich of the following is the most appropriate clinical interpretation and immediate next step?",
+    "options": [
+      "A. Discharge her with a proton pump inhibitor because relief after a GI cocktail confirms gastroesophageal reflux",
+      "B. Classify her symptoms as 'atypical chest pain' and wait 6 hours before checking troponin",
+      "C. Recognize that relief from nitroglycerin or a GI cocktail is NOT diagnostic (Class 3: No Benefit), classify her symptoms as cardiac/possibly cardiac, and immediately obtain posterior ECG leads (V7-V9; Class 2a) while continuing urgent ACS evaluation",
+      "D. Rule out cardiac ischemia because nitroglycerin relief confirms esophageal spasm",
+      "E. Order CK-MB and myoglobin instead of hs-cTn because symptom onset was 2 hours ago"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: 2021 AHA/ACC Chest Pain Guideline / Henrikson NTG / Graff GI Cocktail / VIRGO). The 2021 AHA/ACC Chest Pain Guideline retires 'atypical chest pain' (Class 1) in favor of Cardiac, Possibly Cardiac, or Noncardiac, and stresses that women frequently present with accompanying nausea, epigastric, and interscapular pain alongside chest discomfort (VIRGO). Pain relief with nitroglycerin (Henrikson: relieved 35% with CAD vs 41% without CAD) or a GI cocktail (Graff) is strictly Class 3: No Benefit as a diagnostic test. ST depression in V1-V3 with tall R waves is a classic sign of posterior/circumflex MI—immediately obtain posterior leads V7-V9 (Class 2a). Why not others: Discharging based on GI cocktail or NTG relief is a classic board trap causing missed posterior STEMI/ACS. CK-MB and myoglobin carry Class 3: No Benefit when troponin is available."
+  },
+  {
+    "id": 2,
+    "topic": "Acute Aortic Dissection & ADD-RS Triage",
+    "stem": "A 61-year-old man with poorly controlled hypertension and a known bicuspid aortic valve presents to the ED with abrupt-onset, maximally severe tearing pain in the anterior chest radiating between his scapulae that started 40 minutes ago. On examination, his right arm BP is 196/104 mmHg and his left arm BP is 158/86 mmHg, with a new soft early diastolic decrescendo murmur along the right sternal border. Chest radiograph shows a normal mediastinal silhouette, and ECG shows LVH without ST elevation.\n\nVitals & Exam: BP Right 196/104 vs Left 158/86 mmHg (delta 38 mmHg) | HR 102/min | New AR murmur | Bicuspid aortic valve | Normal CXR mediastinum | ADD-RS = 3/3\n\nWhich of the following is the most appropriate immediate diagnostic action?",
+    "options": [
+      "A. Exclude acute aortic dissection because the chest radiograph shows a normal mediastinum",
+      "B. Order a quantitative D-dimer first and proceed to CTA only if D-dimer is >=500 ng/mL",
+      "C. Proceed immediately to emergent CT Angiography (CTA) of the chest, abdomen, and pelvis (Class 1) without waiting for D-dimer (plus immediate IV beta-blocker impulse control)",
+      "D. Administer chewed aspirin 325 mg, IV unfractionated heparin, and ticagrelor 180 mg load immediately",
+      "E. Obtain a ventilation-perfusion (V/Q) scan"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: IRAD / ADvISED [ADD-RS]). This patient has an Aortic Dissection Detection Risk Score (ADD-RS) of 3/3 (high-risk condition [bicuspid valve], abrupt tearing pain, and pulse/BP differential >20 mmHg + new AR murmur). In high probability (ADD-RS >=2), do NOT wait for D-dimer—proceed directly to emergent CTA of the chest, abdomen, and pelvis (Class 1; or TEE/CMR if CTA contraindicated), as untreated Type A dissection mortality climbs 1-2% per hour (IRAD). Note that a normal mediastinum on CXR is present in up to ~38% of acute dissections and never rules it out. Why not others: ADvISED proved D-dimer (<500 ng/mL) safely rules out dissection ONLY when ADD-RS is 0 or 1 (99.7% sensitivity), never when ADD-RS >=2. Giving DAPT and heparin before excluding Type A aortic dissection can be fatal."
+  },
+  {
+    "id": 3,
+    "topic": "Acute Myopericarditis & Cardiac MRI (Lake Louise Criteria)",
+    "stem": "A 31-year-old previously healthy man presents to the ED with 1 day of sharp substernal chest pain that worsens when lying flat and improves when leaning forward, 10 days after a viral upper respiratory illness. ECG shows diffuse concave-up ST-segment elevations in leads I, II, aVF, and V2-V6 with PR-segment depression in lead II and PR elevation in aVR. His hs-cTnI is mildly elevated at 142 ng/L (URL <34 ng/L), and CRP is 68 mg/L. Transthoracic echocardiography shows normal LVEF (60%) with a trace pericardial effusion and no focal wall motion abnormalities.\n\nClinical & Labs: Age 31 | Post-viral pleuritic/positional pain | Diffuse ST elevation + PR depression | hs-cTnI 142 ng/L | CRP 68 mg/L | TTE: LVEF 60%, trace effusion\n\nWhich of the following imaging tests carries a Class 1 recommendation to confirm acute myopericarditis and distinguish it from ischemic myocardial infarction (MINOCA)?",
+    "options": [
+      "A. Cardiac MRI (CMR) with gadolinium contrast using updated Lake Louise criteria (Class 1, LOE B-NR)",
+      "B. Exercise treadmill ECG stress testing within 24 hours",
+      "C. Ventilation-perfusion (V/Q) scan",
+      "D. Immediate endomyocardial biopsy in all hemodynamically stable myopericarditis patients",
+      "E. Serial CK-MB measurements every 4 hours"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: Updated Lake Louise CMR Criteria / 2021 AHA/ACC Chest Pain Guideline). In acute chest pain with suspected myopericarditis (positional/pleuritic pain, diffuse ST elevation/PR depression, and elevated troponin), TTE (Class 1) assesses effusion and ventricular function, and Cardiac MRI (CMR) with gadolinium carries a Class 1, LOE B-NR recommendation to confirm myocardial/pericardial inflammation (T1/T2 edema + nonischemic subepicardial/mid-wall LGE per updated Lake Louise criteria: ~88% sensitivity, ~96% specificity) and distinguish myopericarditis from ischemic infarction. (CCTA is Class 2a if CAD exclusion is needed.) Why not others: Exercise stress testing is contraindicated in acute active myocarditis due to risk of malignant ventricular arrhythmias. Endomyocardial biopsy is reserved for fulminant myocarditis, giant-cell suspicion, or unexplained heart block/VT."
+  },
+  {
+    "id": 4,
+    "topic": "High-Sensitivity Troponin, Sex-Specific URLs & Single-Sample Rule-Out",
+    "stem": "A 52-year-old woman with hypertension presents to the ED 4 hours after a 20-minute episode of dull central chest tightness that resolved completely before arrival. Her initial 12-lead ECG is completely normal without ischemic changes. Her hospital recently transitioned to a high-sensitivity cardiac troponin I (hs-cTnI) assay with sex-specific 99th percentile upper reference limits (16 ng/L for women, 34 ng/L for men; limit of detection [LoD] <2 ng/L). A colleague asks whether CK-MB should also be ordered and whether a single undetectable hs-cTnI rules out acute MI.\n\nClinical & Labs: Symptom onset 4 hours ago (>=3 hrs) | Normal ECG | hs-cTnI Assay: Female URL 16 ng/L, Male URL 34 ng/L, LoD <2 ng/L | Initial hs-cTnI: <2 ng/L\n\nWhich of the following statements accurately reflects the 2021 AHA/ACC Chest Pain Guideline?",
+    "options": [
+      "A. Order CK-MB and myoglobin alongside hs-cTnI because early MI is frequently missed by hs-cTnI",
+      "B. Always apply the uniform male 99th percentile cutoff (34 ng/L) to women to avoid overdiagnosis",
+      "C. Because symptom onset was >=3 hours before arrival and initial hs-cTnI is below the limit of detection (<LoD), a single sample safely excludes acute myocardial injury (Class 1, HISTORIC), sex-specific URLs are Class 1 (High-STEACS), and CK-MB/myoglobin are Class 3: No Benefit",
+      "D. Regardless of symptom duration, every patient must undergo 0h, 3h, and 6h troponin draws before rule-out",
+      "E. Conventional troponin assays are preferred over high-sensitivity troponin assays in emergency departments"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: High-STEACS / HISTORIC / APACE Multi-Marker). The 2021 AHA/ACC Chest Pain Guideline designates hs-cTn as the preferred biomarker (Class 1, LOE B-NR), mandates sex-specific 99th percentile URLs (Class 1; High-STEACS showed sex-specific cutoffs increased MI/injury detection in women by 42%), endorses single-sample rule-out when symptom onset is >=3 hours prior and initial hs-cTn is <LoD with a nonischemic ECG (Class 1; HISTORIC cut ED LOS 3.3h with 0.4% 30-day MI/death), and assigns Class 3: No Benefit to CK-MB and myoglobin (APACE Multi-Marker: 0% incremental sensitivity). Why not others: Using uniform male thresholds underdiagnoses MI in women. Waiting 6 hours when onset is >=3 hours and hs-cTn is undetectable unnecessarily prolongs ED stays."
+  },
+  {
+    "id": 5,
+    "topic": "Low-Risk Acute Chest Pain & Direct ED Discharge",
+    "stem": "A 43-year-old man with no prior cardiac history and well-controlled hypertension presents to the ED after 30 minutes of mildly suspicious left chest discomfort while sitting at his desk. Physical examination and chest X-ray are normal. His 12-lead ECG is completely normal. His HEART score is 2 (Low Risk), his EDACS score is 10 (<16), and his 0-hour and 1-hour hs-cTnT levels are both undetectable (<6 ng/L). He is pain-free and asks whether he needs to be admitted overnight for a stress test.\n\nClinical & Labs: Age 43 | HEART Score = 2 (0-3 Low) | EDACS = 10 (<16 Low) | Normal ECG | 0h & 1h hs-cTnT: <6 ng/L | 30-Day MACE <1%\n\nWhich of the following disposition plans is most aligned with the 2021 AHA/ACC Chest Pain Guideline?",
+    "options": [
+      "A. Admit to the chest pain observation unit for an inpatient nuclear SPECT stress test tomorrow morning",
+      "B. Order an immediate ED coronary CTA before considering discharge",
+      "C. Discharge home directly from the ED without urgent noninvasive cardiac testing (Class 1, LOE B-NR), utilizing shared decision-making (Class 2a) and routine outpatient primary care follow-up",
+      "D. Perform an inpatient exercise stress echocardiogram within 24 hours",
+      "E. Start empiric dual antiplatelet therapy (aspirin + clopidogrel) and discharge for urgent outpatient invasive angiography"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: HEART Pathway RCT / EDACS-ADP / Chest Pain Choice). Patients classified as Low Risk by a validated Clinical Decision Pathway (HEART <=3, EDACS <16, or 0h/1h hs-cTn rule-out; 30-day MACE <1%) carry a Class 1, LOE B-NR recommendation for direct ED discharge WITHOUT admission or urgent cardiac testing. In the HEART Pathway RCT (Mahler), early discharge jumped +21.3% and testing fell 12% with 0% 30-day MACE; EDACS-ADP achieved 0% 30-day MACE; and Chest Pain Choice supports shared decision-making (Class 2a). Why not others: Routine inpatient stress testing or ED CCTA in low-risk (<1% MACE) patients generates false positives, unnecessary radiation, longer stays, and excess downstream catheterizations."
+  },
+  {
+    "id": 6,
+    "topic": "Diagnostic Warranty Periods (2-Year CCTA vs. 1-Year Stress)",
+    "stem": "A 58-year-old man with hyperlipidemia and hypertension (no known CAD) presents to the ED with 1 hour of moderately suspicious exertional chest tightness that resolved with rest. His ECG is normal, and his 0-hour and 2-hour hs-cTnI values are both normal (4 ng/L and 5 ng/L). His HEART score is 4 (Intermediate Risk). Chart review reveals that 14 months ago he underwent a high-quality diagnostic Coronary CTA at your hospital for similar symptoms, which demonstrated completely normal coronary arteries with zero calcified or non-calcified plaque and 0% stenosis. His clinical status and symptom frequency have not worsened.\n\nClinical & Prior Imaging: HEART = 4 (Intermediate) | Serial hs-cTnI: 4 -> 5 ng/L (Negative) | Prior High-Quality CCTA 14 Months Ago: Normal (0% stenosis, 0 plaque) | Unchanged status\n\nUnder the 2021 AHA/ACC Chest Pain Guideline 'Diagnostic Warranty Period' rule, what is the most appropriate next step?",
+    "options": [
+      "A. Repeat Coronary CTA today because a normal CCTA warranty lasts only 6 months",
+      "B. Perform an inpatient stress nuclear PET scan to verify the normal CCTA",
+      "C. Defer repeat noninvasive cardiac testing (Class 2a, LOE B-NR) because he is within the 2-year warranty period of a completely normal CCTA with unchanged clinical status, and arrange outpatient follow-up",
+      "D. Proceed directly to invasive coronary angiography because his HEART score is 4",
+      "E. Order an exercise treadmill ECG before discharge because warranty periods apply only to low-risk (HEART <=3) patients"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: CONFIRM Warranty Registry / PROMISE Warranty Substudy). A signature innovation of the 2021 AHA/ACC Chest Pain Guideline is codifying Diagnostic Warranty Periods (Class 2a, LOE B-NR) specifically for intermediate-risk patients with negative serial troponins and unchanged clinical status: a completely Normal CCTA (0% stenosis and zero plaque) carries a 2-YEAR warranty (CONFIRM: <0.25%/yr MACE; PROMISE Warranty: 0.3% vs 1.2% CV death/MI vs normal stress test, HR 0.38), while a normal adequate Stress Imaging test carries a 1-YEAR warranty. Because his normal CCTA was 14 months ago (<2 years), defer repeat testing. Why not others: Remember the exact board numbers: 2 years for a completely normal CCTA (zero plaque/stenosis) vs 1 year for a normal adequate stress imaging study."
+  },
+  {
+    "id": 7,
+    "topic": "Intermediate-Risk Acute Chest Pain: CCTA & FFR-CT",
+    "stem": "A 55-year-old man with hypertension, hyperlipidemia, and no known history of CAD presents to the ED with 45 minutes of substernal chest pressure during brisk walking. His ECG is nonischemic, and his 0-hour and 2-hour hs-cTnI levels are normal. His HEART score is 5 (Intermediate Risk), and he has never had prior cardiac imaging. You obtain a resting TTE (normal LVEF 60%, no wall motion abnormality) and order a Coronary CTA (Class 1, LOE A), which demonstrates an isolated 60% luminal stenosis in the mid-LAD.\n\nClinical & Imaging: Intermediate-Risk Acute CP (HEART 5) | No Known CAD | Neg 0h/2h hs-cTnI | CCTA: Isolated 60% mid-LAD stenosis | Stable, pain-free\n\nWhich of the following is a Class 2a, LOE B-NR next step to evaluate the hemodynamic significance of this 60% mid-LAD stenosis before deciding on invasive coronary angiography?",
+    "options": [
+      "A. Obtain CT-derived Fractional Flow Reserve (FFR-CT) on the acquired CCTA dataset (Class 2a; <=0.80 confirms lesion-specific ischemia)",
+      "B. Proceed immediately to emergent primary PCI without physiological assessment",
+      "C. Repeat hs-cTnI every 2 hours for 24 hours",
+      "D. Order a noncontrast Coronary Artery Calcium (CAC) score to determine stenosis severity",
+      "E. Discharge without medical therapy because 60% stenosis never causes ischemia"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: ROMICAT-II / ACRIN-PA / CATCH / PLATFORM [FFR-CT]). In intermediate-risk acute chest pain without known CAD, CCTA is Class 1, LOE A (ROMICAT-II: -7.6h LOS, 4x ED discharge; ACRIN-PA: 0% 30d MACE after negative CCTA; CATCH: 36% lower long-term MACE). When CCTA reveals an intermediate 40%-90% stenosis in a proximal or middle coronary segment, adding FFR-CT carries a Class 2a, LOE B-NR recommendation: PLATFORM showed FFR-CT safely cancelled 61% of planned ICAs and slashed negative catheterizations by 83% (12.4% vs 73.3%), and ADVANCE (N=5,083) proved 0.6% 1-year MACE when FFR-CT >0.80. Why not others: Sending every 40%-70% CCTA stenosis straight to ICA causes high rates of unnecessary negative catheterizations. A CAC score quantifies calcium burden, not hemodynamic flow limitation."
+  },
+  {
+    "id": 8,
+    "topic": "Known Obstructive CAD & Small Stents: Stress Imaging Over CCTA",
+    "stem": "A 68-year-old man with known obstructive CAD (history of 2-vessel PCI with small 2.5-mm drug-eluting stents to the distal LAD and obtuse marginal 4 years ago) presents to the ED with 2 episodes of new-onset exertional chest pressure over the past week that occurred at lower workloads than his baseline. In the ED he is pain-free, his ECG shows old Q waves unchanged from prior, and his 0-hour and 2-hour hs-cTnT levels are normal and flat. He is already on maximally tolerated aspirin, atorvastatin 80 mg, metoprolol succinate, and isosorbide mononitrate.\n\nClinical Data: Known Obstructive CAD (Prior 2.5-mm Stents) | Worsening Exertional Symptoms on GDMT | Unchanged ECG | Flat Neg hs-cTnT | HEART = 5\n\nWhich of the following diagnostic modalities is preferred (Class 1, LOE B-NR) for evaluating ischemia in this intermediate-risk patient with known obstructive CAD and small stents?",
+    "options": [
+      "A. Coronary CTA (CCTA) is preferred over stress imaging to assess in-stent restenosis inside 2.5-mm stents",
+      "B. Functional Stress Imaging (Stress PET, Stress CMR, Stress Echo, or Stress SPECT; Class 1, LOE B-NR)",
+      "C. Noncontrast Coronary Artery Calcium (CAC) scoring",
+      "D. Discharge without testing because he is within a 5-year post-PCI warranty period",
+      "E. Exercise treadmill ECG without imaging despite baseline Q waves"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2021 AHA/ACC Chest Pain Guideline — Known Obstructive CAD Pathway). In intermediate-risk acute chest pain WITH known obstructive CAD (>=50% stenosis or prior PCI/CABG) who has new or worsening symptoms despite GDMT, Functional Stress Imaging (Stress PET, CMR, Echo, or SPECT) is preferred (Class 1, LOE B-NR) over CCTA to quantify ischemic burden and localize culprit territories (or direct ICA if frequent/refractory angina or known left main/proximal LAD). CCTA suffers from blooming artifact inside small stents (<3.0 mm) and heavily calcified vessels (CCTA is Class 2a only for CABG graft patency or large proximal stents >=3.0 mm). Why not others: There is NO 5-year warranty after PCI. CAC scoring is not useful in patients with known obstructive CAD/stents."
+  },
+  {
+    "id": 9,
+    "topic": "MINOCA Diagnostic Workup (HARP-MINOCA)",
+    "stem": "A 53-year-old woman presents with 3 hours of severe substernal chest pressure, anterolateral T-wave inversions, and a rising hs-cTnI peaking at 1,850 ng/L (URL <16 ng/L). She undergoes early invasive coronary angiography (Class 1), which demonstrates smooth coronary arteries with <30% luminal narrowing and normal TIMI 3 flow in all major epicardial vessels (Myocardial Infarction with Nonobstructive Coronary Arteries—MINOCA). Left ventriculography shows mild apical hypokinesis (LVEF 52%).\n\nClinical & Imaging: Rising hs-cTnI (Peak 1,850 ng/L) | Anterolateral TWI | Invasive Angiogram: <30% stenosis (MINOCA) | LVEF 52%\n\nAccording to the 2021 AHA/ACC Chest Pain Guideline and the HARP-MINOCA study, what is the Class 1 next diagnostic test?",
+    "options": [
+      "A. Reassure her that her normal angiogram excludes a cardiac cause and discontinue all cardiac medications",
+      "B. Perform Cardiac MRI (CMR) with gadolinium (Class 1, LOE B-NR, ideally within 7-14 days)—complemented by intracoronary imaging (OCT/IVUS) when performed in the cath lab—to differentiate ischemic plaque disruption/spasm from myocarditis or Takotsubo",
+      "C. Order an outpatient exercise treadmill ECG in 4 weeks",
+      "D. Order a repeat CT coronary angiogram tomorrow",
+      "E. Start lifelong therapeutic warfarin empirically"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: HARP-MINOCA [Circulation 2021] / 2021 AHA/ACC Chest Pain Guideline). MINOCA (acute MI with <50% epicardial stenosis on ICA) is a working diagnosis, NOT a benign endpoint. The 2021 AHA/ACC Guideline issues a Class 1, LOE B-NR recommendation for Cardiac MRI (CMR) with gadolinium (ideally within 7-14 days) to distinguish true ischemic subendocardial/transmural infarction from myocarditis, Takotsubo syndrome, or nonischemic cardiomyopathy. In HARP-MINOCA (N=301 women), CMR alone yielded a diagnosis in 74% and combined CMR + OCT identified a definitive mechanism in 84.5% (75.5% ischemic, 24.5% nonischemic). Why not others: Dismissing MINOCA as benign deprives patients of targeted secondary prevention."
+  },
+  {
+    "id": 10,
+    "topic": "Low Pretest Probability Stable Chest Pain (Defer Testing)",
+    "stem": "A 46-year-old woman with no known CAD, diabetes, or smoking presents to your outpatient clinic with 2 months of intermittent, non-progressive chest tightness occurring occasionally at rest and with walking. Her resting ECG and physical exam are completely normal. Using the contemporary Juarez-Orozco Pretest Probability table adopted by the 2021 AHA/ACC Chest Pain Guideline, her estimated pretest probability of obstructive CAD is <=10% (Low Risk <=15%).\n\nClinical Data: Age 46, Female | Stable Possibly Cardiac Chest Pain | Normal Resting ECG | Contemporary PTP: <=10% (Low Risk <=15%)\n\nWhich of the following is the Class 1, LOE B-R primary recommendation for this low-risk stable chest pain patient?",
+    "options": [
+      "A. Order an upfront stress nuclear SPECT scan to establish a baseline",
+      "B. Proceed directly to invasive coronary angiography because Diamond-Forrester tables predict >40% CAD prevalence",
+      "C. Defer routine anatomic or functional cardiac testing (Class 1, LOE B-R) and focus on ASCVD risk-factor optimization—optionally using a noncontrast CAC score (CAC = 0 gatekeeper) or Exercise ECG (Class 2a) only if further reassurance is needed",
+      "D. Order both a Coronary CTA and a Stress CMR simultaneously",
+      "E. Start ranolazine 1,000 mg twice daily empirically"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: Juarez-Orozco PTP / PRECISE [JAMA Cardiol 2023] / PROMISE CAC). Contemporary pooled cohorts (N=15,815) showed obstructive CAD prevalence is roughly one-third of legacy 1979 Diamond-Forrester estimates. In stable chest pain with Low Pretest Probability (<=15%), deferring routine cardiac testing is Class 1, LOE B-R (annual MACE <1%): the PRECISE RCT proved a Precision Strategy deferring minimal-risk patients reduced 1-year death, MI, or negative catheterization by 71% (HR 0.29) with zero events in deferred patients. If further reassurance is desired, a noncontrast CAC scan (CAC = 0 confers >98% NPV) or Exercise ECG is Class 2a. Why not others: Routine nuclear SPECT, dual imaging, or direct ICA in <=15% PTP patients yields high false-positive rates and unnecessary catheterizations."
+  },
+  {
+    "id": 11,
+    "topic": "Stable Chest Pain: Initial CCTA Advantage (SCOT-HEART & DISCHARGE)",
+    "stem": "A 56-year-old man with hypertension, hyperlipidemia, and no known history of CAD presents to clinic with 3 months of reproducible substernal chest pressure walking uphill that resolves within 3 minutes of rest. Resting ECG and physical examination are normal, and his contemporary pretest probability is ~32% (Intermediate-High Risk >15%). Because he is <65 years old with no severe renal disease or heavy calcification expected, you discuss Coronary CTA (CCTA) versus functional stress testing or direct invasive angiography.\n\nClinical Data: Age 56, Male | Stable Cardiac Chest Pain | No Known CAD | Contemporary PTP ~32% (>15%) | Normal Baseline ECG & eGFR 86\n\nBased on SCOT-HEART (5-year and 10-year follow-up) and the DISCHARGE trial, which statement best explains the clinical advantage of an initial Coronary CTA strategy?",
+    "options": [
+      "A. CCTA reduced 5-year CHD death or nonfatal MI by 41% in SCOT-HEART (sustained at 10 years) primarily by visualizing both obstructive and nonobstructive plaque to trigger targeted statin/aspirin therapy, and cut major procedural complications by 74% vs direct ICA in DISCHARGE",
+      "B. CCTA improved survival in SCOT-HEART primarily by doubling the rate of coronary artery bypass grafting",
+      "C. DISCHARGE proved direct invasive coronary angiography is safer than initial CCTA in intermediate-risk stable chest pain",
+      "D. CCTA has a lower sensitivity than exercise SPECT for detecting coronary atherosclerosis",
+      "E. CCTA is Class 2b in stable chest pain and should only be ordered after a positive nuclear stress test"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: SCOT-HEART [NEJM 2018 & Lancet 2025] / DISCHARGE [NEJM 2022]). In intermediate-high risk (>15%) stable chest pain without known CAD, both CCTA (Class 1, LOE A) and Stress Imaging (Class 1, LOE B-R) are first-line, with CCTA favored in patients <65 years. In SCOT-HEART, initial CCTA reduced 5-year CHD death or nonfatal MI by 41% (HR 0.59, NNT = 63; sustained at 10 years, HR 0.79) WITHOUT increasing overall 5-year invasive angiography or revascularization—driven by targeted statin/aspirin initiation upon visualizing plaque. In DISCHARGE, initial CCTA cut major procedural complications by 74% (0.5% vs 1.9%; HR 0.26) vs direct ICA. Why not others: In PACIFIC, CCTA had the highest sensitivity (90%) and NPV (92%) among noninvasive tests."
+  },
+  {
+    "id": 12,
+    "topic": "Functional Stress Modality Selection: Stress PET vs. SPECT & CMR",
+    "stem": "A 73-year-old man with hypertension, diabetes, and stage 3b CKD (eGFR 38 mL/min/1.73m²) presents with 4 months of stable exertional chest tightness and dyspnea (Intermediate-High Risk >15%, no known CAD). He has severe knee osteoarthritis preventing treadmill exercise, and a prior chest CT showed extensive diffuse coronary calcification (limiting CCTA luminal accuracy). You plan pharmacologic functional stress imaging.\n\nClinical Data: Age 73 | eGFR 38 | Extensive Coronary Calcification | Unable to Exercise | Planning Pharmacologic Stress Imaging\n\nUnder the 2021 AHA/ACC Chest Pain Guideline (PACIFIC, MR-INFORM, CE-MARC 2), which of the following accurately guides functional stress modality selection?",
+    "options": [
+      "A. Stress SPECT is preferred over Stress PET (Class 1) because SPECT has higher diagnostic accuracy and lower radiation",
+      "B. Stress PET is preferred over Stress SPECT when nuclear imaging is selected (Class 2a, LOE B-R—PACIFIC: 85% vs 77% accuracy, lower radiation, plus routine MBFR quantification), and Stress CMR is also a Class 1 radiation-free option non-inferior to invasive FFR (MR-INFORM)",
+      "C. Pharmacologic stress imaging is Class 3: Harm in patients aged >=65 years",
+      "D. Exercise treadmill ECG without imaging is preferred despite his inability to walk on a treadmill",
+      "E. Order a noncontrast CAC score to evaluate ischemia severity"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: PACIFIC Trial / MR-INFORM / CE-MARC 2). In intermediate-high risk stable chest pain in older adults (>=65 years) or those with heavy coronary calcification, Functional Stress Imaging (Class 1, LOE B-R) is favored over CCTA. When nuclear perfusion is chosen, Stress PET is explicitly preferred over Stress SPECT (Class 2a, LOE B-R) after PACIFIC proved superior per-patient accuracy against 3-vessel FFR (85% vs 77%, p<0.01) with lower radiation, fewer attenuation artifacts, and routine Myocardial Blood Flow Reserve (MBFR). Stress CMR (Class 1; safe with Group II macrocyclic gadolinium at eGFR 38) is non-inferior to invasive FFR while halving ICA rates (MR-INFORM). Why not others: SPECT has lower accuracy, higher radiation, and more diaphragmatic/breast attenuation artifacts than PET."
+  },
+  {
+    "id": 13,
+    "topic": "Stable Moderate-to-Severe Ischemia: GDMT First (ISCHEMIA)",
+    "stem": "A 64-year-old woman with hypertension and hyperlipidemia undergoes a stress PET scan for mild, infrequent exertional chest tightness (occurring once every 2 weeks when climbing 3 flights of stairs), which reveals moderate anterior wall ischemia (12% of LV myocardium) and normal LVEF (60%). A blinded Coronary CTA confirms an 80% mid-LAD stenosis and EXCLUDES unprotected left main stenosis (>=50%). She is currently taking only aspirin 81 mg and low-dose atorvastatin 20 mg, with NO antianginal therapy yet.\n\nClinical & Imaging: Infrequent Angina (1x/2 wks) | Stress PET: 12% Anterior Ischemia | LVEF 60% | CCTA: 80% Mid-LAD, NO Left Main Disease | Submaximal GDMT\n\nBased on the ISCHEMIA and ISCHEMIA-EXTEND trials and the 2021 AHA/ACC Chest Pain / 2023 CCD Guidelines, what is the most appropriate initial management strategy?",
+    "options": [
+      "A. Proceed immediately to invasive angiography and PCI of the mid-LAD because moderate ischemia mandates revascularization to prevent death",
+      "B. Initiate and optimize Guideline-Directed Medical Therapy (high-intensity statin + ezetimibe, antianginal therapy, BP/lifestyle optimization; Class 1, LOE A) first, reserving invasive angiography + FFR-guided PCI for persistent limiting angina despite GDMT",
+      "C. Refer immediately for single-vessel CABG because ISCHEMIA-EXTEND showed a 30% all-cause mortality reduction with early surgery",
+      "D. Repeat stress PET every 6 months while withholding statin intensification",
+      "E. Discontinue aspirin and start empiric apixaban 5 mg twice daily"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: ISCHEMIA [NEJM 2020] & ISCHEMIA-EXTEND [Circulation 2023] / COURAGE / FAME 2). Once unprotected Left Main stenosis (>=50%) and severe LV dysfunction (LVEF <35%) are excluded, ISCHEMIA (N=5,179) and ISCHEMIA-EXTEND (5.7-yr median follow-up) proved that an initial conservative GDMT strategy yields identical 7-year all-cause mortality compared with routine early invasive revascularization (12.7% vs 13.4%; HR 1.00, 95% CI 0.85-1.18), aligning with COURAGE and BARI 2D. Optimize GDMT first (Class 1, LOE A) and reserve ICA + FFR/iFR-guided PCI (FAME 2) for persistent limiting angina. Why not others: Moderate-to-severe ischemia on stress imaging WITHOUT left main disease, refractory angina, or ACS does not mandate upfront invasive catheterization for survival."
+  },
+  {
+    "id": 14,
+    "topic": "Placebo-Controlled Antianginal Benefit of PCI (ORBITA-2)",
+    "stem": "A 65-year-old man with known single-vessel proximal RCA stenosis (85% luminal narrowing, invasive FFR 0.71, positive stress echo) has daily limiting exertional angina. He developed symptomatic bradycardia on beta-blockers, severe peripheral edema on amlodipine, and intolerable headaches on long-acting nitrates, leaving him intolerant of standard antianginal drugs. He asks whether PCI actually improves angina symptoms beyond a placebo effect.\n\nClinical Data: Daily Angina | 85% Proximal RCA (FFR 0.71) | Intolerant of Beta-Blockers, CCBs & Nitrates | Asking About Placebo-Free PCI Benefit\n\nBased on the double-blind, sham-controlled ORBITA-2 trial (NEJM 2023), how should you counsel him?",
+    "options": [
+      "A. Sham-controlled trials proved PCI has zero true antianginal effect beyond placebo",
+      "B. In ORBITA-2 (testing placebo-controlled PCI without background antianginals), PCI significantly improved the 12-week angina symptom score (OR 2.21, P<0.001), tripled complete freedom from angina (40% vs 15%), and increased treadmill time by +60 seconds—confirming true placebo-free symptom relief, strongest in typical angina with severe FFR/stress ischemia",
+      "C. ORBITA-2 proved PCI cures angina in 100% of patients regardless of FFR or symptom typicality",
+      "D. PCI is contraindicated for symptom relief unless the patient first completes 3 years of ranolazine",
+      "E. Coronary sinus reducer implantation (ORBITA-COSMIC) is first-line over PCI for an isolated proximal RCA stenosis"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: ORBITA-2 [NEJM 2023] / ORBITA / ORBITA-COSMIC). While ORBITA-1 tested PCI on top of 3 intensively titrated antianginal drugs (+16.6s treadmill, p=0.20), the double-blind, sham-controlled ORBITA-2 trial (N=301) evaluated PCI as monotherapy off background antianginals. PCI significantly improved the primary 12-week angina symptom score (OR 2.21, 95% CI 1.41-3.47, p<0.001), tripled complete angina freedom (40% vs 15%), and added +60s treadmill time (equivalent to 1 full antianginal drug). Subsequent analyses proved typical angina + severe FFR/stress-echo ischemia strongly predict symptom relief. Why not others: Coronary sinus reducer (ORBITA-COSMIC) is reserved for refractory angina with NO PCI/CABG options."
+  },
+  {
+    "id": 15,
+    "topic": "Routine Surveillance Stress Testing After PCI (POST-PCI)",
+    "stem": "A 69-year-old man with diabetes and hypertension underwent complex multivessel drug-eluting stenting (left main bifurcation + proximal LAD) 13 months ago for NSTEMI. He walks 3 miles daily without any chest pain, dyspnea, or palpitations, and has been fully adherent to aspirin, clopidogrel, rosuvastatin 40 mg, ezetimibe 10 mg, and empagliflozin. He asks whether he should schedule a routine '1-year checkup nuclear stress test' because his stents were high-risk.\n\nClinical Data: 13 Months Post High-Risk Left Main + LAD PCI | Completely Asymptomatic (Walks 3 Miles Daily) | Optimal GDMT\n\nBased on the POST-PCI randomized trial (NEJM 2022) and AHA/ACC guidelines, what is the most appropriate recommendation?",
+    "options": [
+      "A. Order a routine 1-year nuclear stress SPECT scan because left main PCI requires annual surveillance imaging",
+      "B. Order a routine surveillance Coronary CTA at 1 year to check left main stent patency",
+      "C. Do NOT perform routine periodic surveillance stress testing or CCTA in an asymptomatic stable post-PCI patient (Class 3: No Benefit—POST-PCI showed zero reduction in death/MI/UA [HR 0.90] while increasing unnecessary angiography and repeat revascularization)",
+      "D. Perform a routine surveillance invasive coronary angiogram at 12 months",
+      "E. Stop rosuvastatin if a surveillance stress test is negative"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: POST-PCI Trial [NEJM 2022]). In the landmark POST-PCI trial (N=1,706) specifically enrolling HIGH-RISK PCI patients (left main, bifurcation, multivessel, CTO, diabetes, or CKD), routine functional surveillance stress testing at 1 year failed to reduce 2-year death, MI, or unstable angina hospitalization (5.5% vs 6.0%; HR 0.90, p=0.62) while increasing invasive angiography (12.3% vs 9.3%) and repeat revascularization (8.1% vs 5.9%). Routine periodic testing in asymptomatic stable CAD is Class 3: No Benefit. Why not others: Testing after PCI or CABG should be symptom-driven (new/worsening angina or HF), not calendar-driven."
+  },
+  {
+    "id": 16,
+    "topic": "Myocardial Viability & PCI in Ischemic HFrEF (REVIVED-BCIS2)",
+    "stem": "A 66-year-old man with chronic ischemic cardiomyopathy (LVEF 28%), extensive multivessel coronary artery disease on prior angiography, and NYHA Class II dyspnea—but NO angina—is optimized on maximally tolerated quadruple HFrEF GDMT (sacubitril/valsartan, carvedilol, spironolactone, dapagliflozin, and high-intensity statin) plus an ICD. A cardiac MRI ordered by an outside clinic shows demonstrable myocardial viability in 6 dysfunctional myocardial segments.\n\nClinical & Imaging: Ischemic HFrEF (LVEF 28%) | Extensive Multivessel CAD | NO Angina | Optimal HFrEF GDMT + ICD | CMR: Viability in 6 Segments\n\nBased on the REVIVED-BCIS2 randomized trial (NEJM 2022), how should the finding of myocardial viability on CMR guide PCI?",
+    "options": [
+      "A. Proceed immediately with multivessel PCI because myocardial viability guarantees LVEF recovery and a 40% mortality reduction",
+      "B. Do NOT perform routine PCI based on myocardial viability alone in stable ischemic HFrEF without limiting angina: REVIVED-BCIS2 proved PCI + OMT did NOT reduce all-cause death or HF hospitalization (37.2% vs 38.0%; HR 0.99, p=0.96) or improve LVEF over OMT alone",
+      "C. Stop sacubitril/valsartan and beta-blocker before performing PCI",
+      "D. Repeat stress SPECT viability imaging in 3 months before deciding",
+      "E. Perform coronary sinus reducer implantation for asymptomatic HFrEF"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: REVIVED-BCIS2 [NEJM 2022]). In REVIVED-BCIS2 (N=700), patients with severe ischemic LV systolic dysfunction (LVEF <=35%, mean 27%), extensive CAD, and demonstrable myocardial viability in >=4 segments derived ZERO reduction in all-cause death or HF hospitalization from PCI added to optimal medical therapy over 41 months (37.2% vs 38.0%; HR 0.99, p=0.96) and had no LVEF improvement (+0.9%). Myocardial viability testing alone does not justify routine PCI in stable ischemic cardiomyopathy without limiting angina. Why not others: Contemporary quadruple HFrEF GDMT is the foundation of survival; CABG (STICHES) or PCI for refractory angina are distinct individualized decisions."
+  },
+  {
+    "id": 17,
+    "topic": "Nonobstructive CAD Redefinition & Preventive GDMT",
+    "stem": "A 59-year-old woman with borderline hypertension and no prior cardiac history undergoes Coronary CTA for intermediate-risk stable exertional chest discomfort. Her CCTA shows NO obstructive stenosis (all vessels <50% narrowed), but reveals a 35% nonobstructive calcified and low-attenuation plaque in the proximal LAD with positive remodeling. Her fasting LDL-C is 136 mg/dL, and she is not currently taking a statin.\n\nClinical & Imaging: Age 59, Female | CCTA: 35% Nonobstructive Proximal LAD Plaque (Positive Remodeling + Low-Attenuation) | LDL-C 136 mg/dL | Not on Statin\n\nUnder the 2021 AHA/ACC Chest Pain Guideline's paradigm shift regarding nonobstructive plaque, what is the correct classification and Class 1 management?",
+    "options": [
+      "A. Classify as 'no significant CAD' and reassure her that statin therapy is unnecessary because stenosis is <50%",
+      "B. Refer immediately for prophylactic PCI of the 35% LAD plaque",
+      "C. Formally classify her as having Known Nonobstructive CAD (1%-49% plaque accounts for 54% of MACE in PROMISE) and initiate intensive preventive GDMT including statin therapy, BP control, and lifestyle optimization (Class 1, LOE A)",
+      "D. Order an immediate invasive FFR wire study of the 35% plaque",
+      "E. Repeat CCTA in 6 months without initiating medical therapy"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: PROMISE Nonobstructive Plaque Substudy / 2021 AHA/ACC Redefinition of Known CAD). A defining paradigm shift of the 2021 AHA/ACC Chest Pain Guideline is redefining 'Known CAD' to include ANY atherosclerotic plaque (1%-49% stenosis or CAC >0), retiring the dismissal of <50% lesions as 'insignificant.' In the PROMISE Nonobstructive Plaque substudy (Circulation 2017), 1%-49% nonobstructive CAD accounted for 54% of all subsequent adverse CV events (HR 3.12 vs normal coronaries), and high-risk plaque features (positive remodeling, low-attenuation plaque) doubled MACE (HR 2.73). Initiate intensive preventive statin/BP therapy (Class 1, LOE A). Why not others: Most acute MIs arise from rupture of nonobstructive lipid-rich plaques stabilized by statins (SCOT-HEART), not by stenting non-flow-limiting 35% lesions."
+  },
+  {
+    "id": 18,
+    "topic": "INOCA: Coronary Microvascular Dysfunction (CorMicA)",
+    "stem": "A 57-year-old woman with hypertension and hyperlipidemia has persistent, limiting exertional chest tightness despite normal epicardial coronary arteries (<20% stenosis) on CCTA 6 months ago. A Stress Rubidium-82 PET scan shows no focal regional perfusion defect, but quantitative Myocardial Blood Flow Reserve (MBFR) is globally reduced at 1.55 (normal >=2.0). Subsequent invasive coronary function testing confirms normal FFR (0.94), impaired Coronary Flow Reserve (CFR 1.6), elevated Index of Microcirculatory Resistance (IMR 34), and negative intracoronary acetylcholine provocation.\n\nClinical & Physiology: Persistent Angina + Normal Epicardial Arteries | PET MBFR = 1.55 (<2.0) | Invasive CFR = 1.6 (<2.0), IMR = 34 (>=25) | ACh Provocation: Negative\n\nWhat is her specific INOCA endotype and the evidence-based stratified medical therapy validated in the CorMicA trial?",
+    "options": [
+      "A. Noncardiac chest pain—stop all cardiac medications and refer to gastroenterology",
+      "B. Epicardial vasospastic angina—avoid beta-blockers and treat exclusively with high-dose nitrates",
+      "C. Microvascular Angina (Coronary Microvascular Dysfunction—CMD)—treat with Beta-Blockers (e.g., nebivolol/carvedilol), ACEi/ARB, High-Intensity Statin, Ranolazine, and structured exercise/weight management",
+      "D. Obstructive left main coronary disease—refer for emergent CABG",
+      "E. Acute pericarditis—treat with 3 months of colchicine and ibuprofen"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: WISE & Taqueti PET MBFR / CorMicA Trial [JACC 2018 & 2020]). Reduced PET/CMR MBFR (<2.0; predicts 3-4x MACE per WISE/Taqueti), impaired invasive CFR (<2.0), and elevated IMR (>=25) with negative acetylcholine provocation establish the diagnosis of Microvascular Angina / Coronary Microvascular Dysfunction (CMD). In CorMicA, endotype-guided medical therapy improved Seattle Angina Questionnaire scores by +11.7 units at 6 months and +13.6 units at 1 year (p<0.001): Microvascular Angina responds to Beta-Blockers (nebivolol/carvedilol), ACEi/ARB, high-intensity statin, ranolazine, and cardiac rehab. Why not others: Avoiding beta-blockers applies to epicardial vasospastic angina, not pure CMD."
+  },
+  {
+    "id": 19,
+    "topic": "INOCA: Epicardial Vasospastic Angina & Endotyping (WARRIOR)",
+    "stem": "A 52-year-old man who smokes 1 pack/day presents with recurrent episodes of severe substernal chest pain waking him from sleep between 3:00 AM and 5:00 AM, accompanied by transient inferior ST-segment elevations that resolve within 5 minutes of sublingual nitroglycerin. Invasive coronary angiography shows only mild 20% luminal irregularities; during intracoronary acetylcholine provocation, he develops >=90% focal right coronary artery spasm reproducing his exact chest pain and inferior ST elevations (promptly reversed by intracoronary nitroglycerin).\n\nClinical & Cath: Nocturnal Resting Chest Pain + Transient ST Elevation | Active Smoker | ICA: 20% Irregularities | ACh Test: >=90% Focal RCA Spasm + Ischemic ECG + Pain\n\nWhich of the following therapeutic plans is most appropriate for this Vasospastic Angina endotype, and how did the 2025 WARRIOR trial reinforce the value of endotyping?",
+    "options": [
+      "A. Start propranolol 80 mg daily and high-dose aspirin 325 mg daily",
+      "B. Start a Calcium Channel Blocker (e.g., diltiazem or amlodipine), long-acting nitrates, statin therapy, and strict smoking cessation—explicitly AVOIDING nonselective beta-blockers; note that WARRIOR (ACC 2025) showed empiric un-endotyped therapy was neutral, underscoring physiology-guided endotyping (CorMicA / AID-ANGIO)",
+      "C. Perform stent implantation across the spastic 20% RCA segment",
+      "D. Prescribe empiric apixaban 5 mg twice daily",
+      "E. Reassure him that vasospastic angina never causes myocardial infarction or arrhythmias"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: CorMicA / AID-ANGIO / WARRIOR [ACC 2025]). Epicardial Vasospastic Angina (>=90% constriction + ischemic ECG + angina on ACh provocation) requires Calcium Channel Blockers (diltiazem, verapamil, amlodipine, or nifedipine—often high-dose or dual DHP + non-DHP), long-acting nitrates, and strict smoking cessation. Nonselective beta-blockers (e.g., propranolol) are AVOIDED because unopposed alpha-adrenergic vasoconstriction exacerbates coronary spasm (and high-dose aspirin inhibits prostacyclin). AID-ANGIO (EHJ 2024) showed hierarchical physiology boosted diagnosis 2.6x (32.2% -> 84.2%), while WARRIOR (ACC 2025, N=2,476) showed empiric un-endotyped therapy had neutral 5-yr MACE (HR 1.13), cementing mechanism-specific endotyping. Why not others: Stenting a focal spastic segment fails because spasm migrates adjacent to stent edges."
+  },
+  {
+    "id": 20,
+    "topic": "2024 ESC CCS Updates & Next-Gen Acute Rule-Out (ARTICA / CoDE-ACS)",
+    "stem": "A cardiology fellow is preparing a grand rounds talk comparing the 2021 AHA/ACC Chest Pain Guideline with the newer 2024 European Society of Cardiology (ESC) Chronic Coronary Syndromes (CCS) Guideline and emerging 2023-2025 chest pain diagnostic trials (ARTICA and CoDE-ACS).\n\nTopic: Comparing 2021 AHA/ACC Chest Pain vs 2024 ESC CCS | Next-Gen Acute Rule-Out (ARTICA & CoDE-ACS)\n\nWhich of the following statements accurately summarizes these key transatlantic updates and emerging trial breakthroughs?",
+    "options": [
+      "A. The 2024 ESC CCS guideline abandoned risk factors in pretest probability and downgraded invasive coronary function testing in ANOCA/INOCA to Class III",
+      "B. The 2024 ESC CCS guideline introduced the Risk Factor-Weighted Clinical Likelihood (RF-CL) model (reclassifying 38% more patients into Very Low <=5% deferral) and upgraded invasive coronary function testing in ANOCA/INOCA to Class I, LOE B; meanwhile, ARTICA validated safe ambulance point-of-care troponin rule-out and CoDE-ACS machine-learning hs-cTn achieved 99.6% NPV in 61% of ED patients",
+      "C. Both 2021 AHA/ACC and 2024 ESC CCS guidelines prohibit FFR-CT for intermediate 40%-90% CCTA stenoses",
+      "D. CoDE-ACS showed machine-learning troponin pathways missed 10% of acute myocardial infarctions",
+      "E. The 2024 ESC CCS guideline codified a 5-year warranty period after normal exercise treadmill ECG"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2024 ESC CCS Guideline / ARTICA [EHJ 2023] / CoDE-ACS [Nat Med 2023]). Major post-2021 transatlantic developments include: (1) 2024 ESC CCS introduced the Risk Factor-Weighted Clinical Likelihood (RF-CL, Class I, B) combining age, sex, symptoms, and 0-5 CV risk factors (reclassifying 38% more patients to Very Low <=5% where testing is deferred); (2) 2024 ESC upgraded invasive coronary function testing in persistently symptomatic ANOCA/INOCA from Class IIa to Class I, LOE B; and (3) ARTICA proved safe prehospital ambulance rule-out (0.5% vs 1.0% 30d MACE) while CoDE-ACS achieved 99.6% NPV across 61% of ED chest pain patients. Why not others: FFR-CT is Class 2a in AHA/ACC, and formal 2-year CCTA / 1-year stress imaging warranty periods are uniquely codified in the 2021 AHA/ACC guideline."
+  },
+  {
+    "id": 21,
+    "topic": "Stress Test Selection in Baseline Left Bundle Branch Block (LBBB)",
+    "stem": "A 69-year-old man with hypertension, hyperlipidemia, and no known history of CAD presents to clinic with 2 months of stable exertional substernal chest tightness when walking uphill (Intermediate-High Risk >15%). He is able to walk briskly on a treadmill without orthopedic limitation. His resting 12-lead ECG demonstrates a complete Left Bundle Branch Block (LBBB, QRS duration 154 ms). You elect to perform functional stress perfusion imaging.\n\nClinical & ECG: Stable Exertional Chest Pain | Able to Exercise | Resting ECG: Complete LBBB (QRS 154 ms)\n\nWhich stress testing modality is MOST appropriate to avoid false-positive septal perfusion artifacts?",
+    "options": [
+      "A. Standard exercise treadmill ECG without imaging",
+      "B. Exercise nuclear SPECT perfusion imaging",
+      "C. Dobutamine nuclear SPECT perfusion imaging",
+      "D. Pharmacologic vasodilator (regadenoson, adenosine, or dipyridamole) Stress PET or Stress SPECT perfusion imaging",
+      "E. Repeat resting 12-lead ECG in 6 months"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: 2021 AHA/ACC Chest Pain Guideline — LBBB Stress Selection). Complete LBBB (or ventricular-paced rhythm) renders the baseline ECG uninterpretable for ST-segment ischemia, eliminating plain exercise treadmill ECG (A). Crucially, during tachycardia induced by exercise (B) or dobutamine (C), asynchronous septal activation in LBBB shortens septal diastole and causes false-positive reversible septal perfusion defects on nuclear imaging even when the LAD is completely normal. Therefore, PHARMACOLOGIC VASODILATOR stress (regadenoson, adenosine, or dipyridamole) paired with PET or SPECT (which induces hyperemia without marked tachycardia) is the preferred stress modality in LBBB (or CCTA if low calcification)."
+  },
+  {
+    "id": 22,
+    "topic": "Type 2 Myocardial Infarction vs. Nonischemic Myocardial Injury",
+    "stem": "A 74-year-old woman with known stable coronary artery disease and osteoarthritis (taking daily naproxen) presents to the emergency department with 2 days of melena, lightheadedness, and 1 hour of mild exertional chest tightness. On arrival, she is pale and tachycardic with hemoglobin 6.4 g/dL (baseline 12.2 g/dL). ECG shows 1.5-mm diffuse horizontal ST-segment depressions in leads V3-V6 and II, aVF. High-sensitivity troponin I rises from 48 ng/L to 310 ng/L over 2 hours.\n\nVitals & Labs: BP 98/58 mmHg | HR 118/min | Hb 6.4 g/dL | Melena | Diffuse ST depressions | hs-cTnI: 48 -> 310 ng/L\n\nWhat is the correct classification under the Fourth Universal Definition of MI and the MOST appropriate immediate management?",
+    "options": [
+      "A. Type 1 NSTEMI—initiate immediate IV unfractionated heparin, ticagrelor 180 mg load, and emergent coronary angiography",
+      "B. Acute nonischemic myocardial injury—no ischemic mechanism is present",
+      "C. Type 2 Myocardial Infarction (supply-demand mismatch from acute severe anemia and tachycardia)—prioritize urgent packed red blood cell transfusion, IV proton pump inhibitor, and upper endoscopy while AVOIDING empiric anticoagulation/DAPT loading until bleeding is controlled",
+      "D. Type 4a Myocardial Infarction—administer IV tenecteplase",
+      "E. Chronic stable myocardial injury—discharge home on oral iron"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: Fourth Universal Definition of MI [2018] / 2021 AHA/ACC Chest Pain Guideline). A dynamic rise/fall in hs-cTn above the 99th percentile PLUS clinical evidence of myocardial ischemia (chest tightness + diffuse ST depressions) driven by an acute imbalance between myocardial oxygen supply and demand (severe acute GI hemorrhage with Hb 6.4 g/dL and HR 118/min)—rather than acute atherosclerotic plaque rupture—defines a TYPE 2 MYOCARDIAL INFARCTION. (By contrast, elevated troponin WITHOUT ischemic symptoms, ECG changes, or imaging evidence of ischemia is Acute Nonischemic Myocardial Injury [B].) Management of Type 2 MI targets the underlying precipitant immediately (RBC transfusion, PPI, endoscopy) while avoiding reflex antithrombotic/DAPT loading (A) that would cause catastrophic GI hemorrhage."
+  },
+  {
+    "id": 23,
+    "topic": "Non-Cardiac Chest Pain Emergency: Boerhaave Syndrome",
+    "stem": "A 54-year-old man with alcohol use disorder presents to the emergency department 3 hours after an episode of forceful, repetitive retching and vomiting followed immediately by excruciating retrosternal and upper epigastric pain radiating to his back. Examination reveals fever, tachycardia, palpable crepitus over his supraclavicular fossae (subcutaneous emphysema), and decreased breath sounds at the left lung base. Portable chest radiograph shows pneumomediastinum and a moderate left-sided pleural effusion. ECG is normal.\n\nVitals & Imaging: Temp 38.4°C | BP 102/64 mmHg | HR 124/min | Supraclavicular crepitus | CXR: Pneumomediastinum + left pleural effusion\n\nWhich of the following is the MOST appropriate diagnostic test and immediate management bundle?",
+    "options": [
+      "A. Perform an immediate barium esophagram to localize the tear",
+      "B. Obtain a CT chest with water-soluble oral contrast (or water-soluble Gastrografin esophagram), keep strictly NPO, initiate IV fluids and broad-spectrum IV antibiotics (covering oral anaerobes and gram-negatives) plus IV PPI, and obtain emergent thoracic surgery consultation",
+      "C. Perform immediate upper endoscopy (EGD) with high-pressure air insufflation as the first-line diagnostic test",
+      "D. Administer IV heparin and order a CT pulmonary angiogram",
+      "E. Treat conservatively with oral antacids and discharge if troponin is negative"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: Boerhaave Syndrome — Effort Esophageal Perforation). Forceful vomiting followed by severe retrosternal pain, subcutaneous emphysema (Mackler triad), pneumomediastinum, and a left pleural effusion (classic because the distal left posterolateral esophagus is weakest) is textbook for Boerhaave syndrome (transmural esophageal rupture). Immediate diagnosis uses CT chest with WATER-SOLUBLE oral contrast (or water-soluble contrast esophagram)—NEVER barium (A), which leaks into the mediastinum and causes severe fibrosing chemical mediastinitis! Immediate resuscitation includes strict NPO, IV fluids, broad-spectrum IV antibiotics, IV PPI, and emergent thoracic surgery consultation (mortality climbs sharply if repair is delayed >24h). Routine EGD insufflation can worsen the perforation (C)."
+  },
+  {
+    "id": 24,
+    "topic": "Non-Cardiac Chest Pain Emergency: Tension Pneumothorax",
+    "stem": "A 24-year-old tall, thin man who smokes cigarettes daily is brought to the emergency department with abrupt-onset severe right-sided pleuritic chest pain and rapidly worsening respiratory distress. He is diaphoretic, agitated, and hypotensive. Physical examination shows marked jugular venous distension, leftward tracheal deviation, hyperresonance to percussion over the right hemithorax, and completely absent right-sided breath sounds.\n\nVitals: BP 74/46 mmHg | HR 138/min | RR 34/min | SpO2 83% on non-rebreather mask | Absent right breath sounds + JVD + hypotension\n\nWhat is the MOST appropriate immediate next step in management?",
+    "options": [
+      "A. Obtain a portable upright chest radiograph to confirm pneumothorax before any intervention",
+      "B. Perform immediate needle decompression (or finger thoracostomy) of the right hemithorax, followed promptly by definitive tube thoracostomy (chest tube)",
+      "C. Order an emergent CT pulmonary angiogram to rule out massive pulmonary embolism",
+      "D. Perform emergent bedside pericardiocentesis",
+      "E. Administer IV furosemide 40 mg and sublingual nitroglycerin"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: ATLS / Acute Chest Pain Non-ACS Emergencies). Tension pneumothorax is a CLINICAL DIAGNOSIS (acute pleuritic chest pain, severe hypoxemia, obstructive shock with hypotension + JVD, absent unilateral breath sounds, hyperresonance, and late contralateral tracheal shift) caused by a one-way pleural air leak compressing the vena cavae and heart. Treatment requires IMMEDIATE decompression via needle thoracostomy (4th/5th intercostal space anterior/midaxillary line or 2nd ICS midclavicular line) or finger thoracostomy, followed by definitive chest tube placement. NEVER delay decompression to obtain a chest X-ray (A) or CT scan (C)—waiting for imaging in tension pneumothorax causes cardiac arrest."
+  },
+  {
+    "id": 25,
+    "topic": "Takotsubo (Stress) Cardiomyopathy & LVOT Obstruction",
+    "stem": "A 68-year-old woman presents to the emergency department with severe substernal chest pain and dyspnea 2 hours after learning of the unexpected death of her spouse. ECG shows 2-mm ST-segment elevations in leads V2-V5, and hs-cTnI is modestly elevated at 420 ng/L. Emergent coronary angiography reveals completely normal, nonobstructive epicardial coronary arteries. Left ventriculography and bedside echocardiography show hyperdynamic basal contraction with akinesis and ballooning of the mid-to-apical left ventricle (LVEF 34%), systolic anterior motion of the mitral valve, and a resting LVOT gradient of 48 mmHg. Shortly after returning to the CCU, her BP drops to 82/52 mmHg with HR 114/min.\n\nVitals & Echo: BP 82/52 mmHg | HR 114/min | Apical ballooning (LVEF 34%) + Hyperdynamic base + SAM + LVOT Gradient 48 mmHg | Nonobstructive coronaries\n\nWhich of the following hemodynamic interventions is MOST appropriate to treat her hypotension?",
+    "options": [
+      "A. Start an IV dobutamine infusion immediately to boost apical contractility",
+      "B. Start an IV epinephrine infusion and IV furosemide 40 mg",
+      "C. Administer cautious IV crystalloid fluids, IV phenylephrine (pure alpha-1 vasoconstrictor), and a short-acting beta-blocker (e.g., IV esmolol) to reduce basal hypercontractility and dynamic LVOT obstruction—strictly AVOIDING beta-agonist inotropes",
+      "D. Start an IV nitroglycerin infusion to reduce LV afterload",
+      "E. Administer IV alteplase 100 mg for presumed missed LAD thrombus"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: International Expert Consensus on Takotsubo Syndrome). Takotsubo (stress) cardiomyopathy classically affects postmenopausal women after acute emotional or physical stress, mimicking anterior STEMI with modest troponin elevation relative to extensive apical ballooning and nonobstructive coronaries. Approximately 15%-25% develop dynamic LVOT obstruction from compensatory basal hypercontractility and systolic anterior motion (SAM) of the mitral valve. In hypotensive Takotsubo WITH LVOT obstruction, beta-agonist inotropes (dobutamine, epinephrine, dopamine; A, B) and vasodilators/diuretics (D) WORSEN basal hypercontractility and dynamic obstruction, precipitating refractory shock. Treat with gentle IV fluids, pure alpha-1 vasoconstriction (phenylephrine), and beta-blockade (esmolol) to relieve the LVOT gradient (or mechanical support if refractory)."
+  },
+  {
+    "id": 26,
+    "topic": "Exercise Treadmill ECG (ExECG) Uninterpretable Baseline Criteria",
+    "stem": "A 62-year-old man with hypertension, persistent atrial fibrillation (well rate-controlled on oral digoxin 0.125 mg daily and metoprolol), and no known CAD presents with 3 months of stable exertional chest discomfort (Intermediate-High Risk >15%). He is able to walk briskly on a treadmill. His resting 12-lead ECG shows atrial fibrillation at 74/min with diffuse 1.5-mm scooped ST-segment depressions in leads V4-V6 consistent with digoxin effect.\n\nClinical & ECG: Stable Exertional CP | Able to Exercise | Baseline ECG: 1.5-mm ST depressions (digoxin effect)\n\nWhy should a standard Exercise Treadmill ECG WITHOUT imaging be avoided here, and what is the preferred diagnostic approach?",
+    "options": [
+      "A. Exercise treadmill ECG is preferred because digoxin increases the specificity of exercise ST-segment changes",
+      "B. Baseline ST-segment depression >=1 mm (as well as digoxin use, LBBB, ventricular-paced rhythm, or WPW pre-excitation) renders exercise ECG ST-segment analysis uninterpretable (high false-positive rate); instead, order Coronary CTA (Class 1) or Exercise/Pharmacologic Stress IMAGING (Stress Echo, PET, CMR, or SPECT; Class 1)",
+      "C. Digoxin is an absolute contraindication to all forms of cardiac imaging including Coronary CTA and Stress Echo",
+      "D. Order an exercise treadmill ECG anyway and rely solely on heart rate recovery",
+      "E. Proceed directly to invasive coronary angiography without noninvasive testing"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2021 AHA/ACC Chest Pain Guideline — Exercise ECG Eligibility). Standard Exercise Treadmill ECG without imaging (ExECG) is ONLY appropriate when TWO criteria are met: (1) the patient can exercise adequately (>=5 METs / >=85% max predicted HR), AND (2) the resting 12-lead ECG is INTERPRETABLE for ST-segment changes. Five classic board conditions make the resting ECG uninterpretable and preclude plain ExECG: (1) resting ST-segment depression >=1.0 mm, (2) complete LBBB, (3) ventricularly paced rhythm, (4) Wolff-Parkinson-White (WPW) pre-excitation, and (5) digoxin use (causes false-positive exercise ST depressions). Choose CCTA or Stress Imaging (Stress Echo, PET, CMR, or SPECT) instead."
+  },
+  {
+    "id": 27,
+    "topic": "Chest Wall Tenderness Pitfall in Acute Chest Pain",
+    "stem": "A 63-year-old man with type 2 diabetes mellitus, hypertension, and a 35-pack-year smoking history presents to the emergency department with 2 hours of dull central chest discomfort and mild diaphoresis that began while carrying groceries. On physical examination, firm palpation along his left third and fourth costochondral junctions reproduces a portion of his chest soreness. His initial 12-lead ECG is pending.\n\nVitals & Exam: BP 148/86 mmHg | HR 92/min | SpO2 97% RA | Partial reproducibility of pain on chest wall palpation | Multiple CV risk factors\n\nWhich of the following is the MOST appropriate clinical approach?",
+    "options": [
+      "A. Diagnose costochondritis clinically, prescribe oral ibuprofen, and discharge without an ECG or troponin",
+      "B. Recognize that reproducible chest wall tenderness occurs in ~7%-15% of patients with true Acute Coronary Syndrome and does NOT exclude ACS; complete a standard 12-lead ECG (<10 min) and hs-cTn Clinical Decision Pathway before diagnosing musculoskeletal chest pain",
+      "C. Administer a lidocaine trigger-point injection; if pain resolves, ACS is 100% excluded",
+      "D. Order an urgent chest wall MRI to confirm costochondritis before obtaining an ECG",
+      "E. Classify the pain as definitively noncardiac because it is partially reproducible"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2021 AHA/ACC Chest Pain Guideline — Physical Exam Pitfalls). While localized, sharp, reproducible chest wall tenderness lowers the likelihood of ACS, prospective ED studies demonstrate that 7% to 15% of patients with confirmed acute myocardial infarction or unstable angina exhibit partial or complete tenderness on chest wall palpation. Therefore, in any patient with cardiovascular risk factors or suspicious accompanying features (exertional onset, diaphoresis, age >50, diabetes/smoking), reproducible chest wall tenderness MUST NEVER be used to bypass an immediate 12-lead ECG (<10 min) and validated hs-cTn Clinical Decision Pathway (A, C, E)."
+  },
+  {
+    "id": 28,
+    "topic": "Acute Idiopathic Pericarditis First-Line Therapy (ICAP / COPE)",
+    "stem": "A 38-year-old previously healthy woman presents with 2 days of sharp substernal pleuritic chest pain that improves when sitting upright and leaning forward. Auscultation reveals a triphasic pericardial friction rub. ECG shows diffuse concave ST-segment elevations with PR depressions. High-sensitivity troponin I is completely normal (<2 ng/L), CRP is elevated at 52 mg/L, and bedside TTE shows normal LVEF (62%) with a small 5-mm pericardial effusion and no tamponade physiology.\n\nVitals & Labs: Temp 37.6°C | BP 118/74 mmHg | HR 88/min | hs-cTnI <2 ng/L (normal) | CRP 52 mg/L | Small effusion, no tamponade\n\nWhich of the following outpatient regimens is the Class 1 first-line treatment to relieve symptoms and halve the risk of recurrent pericarditis?",
+    "options": [
+      "A. High-dose oral ibuprofen (600-800 mg TID) or aspirin (750-1,000 mg TID) tapered over 1-2 weeks PLUS oral colchicine (0.5-0.6 mg once or twice daily, weight-adjusted) for 3 months (with PPI gastroprotection) and exercise restriction until symptom/CRP resolution",
+      "B. Oral prednisone 40 mg daily for 4 weeks as first-line monotherapy",
+      "C. High-dose ibuprofen monotherapy for 5 days without colchicine",
+      "D. Oral rilonacept (IL-1 trap) as first-line therapy for a first episode of uncomplicated acute pericarditis",
+      "E. Oral azithromycin for 5 days plus acetaminophen"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: ICAP [NEJM 2013] / COPE / ESC Pericardial Guidelines). For a first episode of uncomplicated acute idiopathic/viral pericarditis (no high-risk features such as fever >38°C, large effusion >20 mm, tamponade, anticoagulation, or elevated troponin/myopericarditis), first-line Class 1 therapy is high-dose NSAID (ibuprofen or aspirin, with PPI) tapered over 1-2 weeks guided by symptom/CRP resolution PLUS weight-adjusted COLCHICINE for 3 months (0.5-0.6 mg QD if <70 kg; BID if >=70 kg). In ICAP (NEJM 2013), adding colchicine cut incessant or recurrent pericarditis by more than half (16.7% vs 37.5%; NNT = 4). Why not others: Systemic corticosteroids (B) are avoided first-line because they promote viral replication and significantly INCREASE recurrence rates; IL-1 inhibitors like rilonacept/anakinra (D, RHAPSODY) are reserved for corticosteroid-dependent, colchicine-resistant RECURRENT pericarditis."
+  },
+  {
+    "id": 29,
+    "topic": "High-Risk Exercise Stress Test Findings (Duke Treadmill Score)",
+    "stem": "A 61-year-old man with hypertension and hyperlipidemia undergoes an exercise treadmill ECG for stable exertional chest discomfort. At minute 2.5 (Bruce Stage 1, 4.6 METs), he develops severe substernal chest pain accompanied by 2.5-mm downsloping ST-segment depressions in leads V3-V6 and II, aVF. Simultaneously, his systolic blood pressure drops from 138 mmHg at baseline to 118 mmHg (a 20-mmHg exertional drop), requiring immediate test termination. ST depressions persist for 7 minutes into recovery.\n\nStress Test Findings: Bruce Stage 1 (4.6 METs) | Limiting Angina | 2.5-mm Downsloping ST Depressions | Exertional SBP Drop of 20 mmHg | Prolonged Recovery ST Changes\n\nWhat is the significance of these findings and the MOST appropriate next step?",
+    "options": [
+      "A. Reassure him that exertional hypotension is a normal vasodilatory response and repeat stress testing in 1 year",
+      "B. Recognize high-risk stress test features strongly predicting left main or severe 3-vessel CAD (low-workload >=2 mm ST depression, exertional SBP drop >=10 mmHg, prolonged recovery ST changes, very low Duke Treadmill Score <=-11) and refer directly for Invasive Coronary Angiography (Class 1)",
+      "C. Order a noncontrast Coronary Artery Calcium (CAC) score next",
+      "D. Start oral nitroglycerin alone and defer coronary anatomy evaluation",
+      "E. Repeat the treadmill test next week after holding beta-blockers"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2021 AHA/ACC Chest Pain Guideline / Duke Treadmill Score). High-risk exercise stress test markers—specifically exertional hypotension (SBP drop >=10 mmHg below baseline with ischemia), >=2 mm ST-segment depression at low workload (<5 METs / Bruce Stage 1), ST depressions persisting >5 minutes into recovery, ST-segment elevation in non-Q-wave leads, sustained VT, or a high-risk Duke Treadmill Score (<= -11)—strongly predict unprotected LEFT MAIN or severe multivessel CAD with high annual mortality (>3%-5%/yr). These findings warrant direct referral for INVASIVE CORONARY ANGIOGRAPHY (Class 1) to define anatomy and evaluate for revascularization (CABG/PCI) on top of intensive GDMT. Repeating the test (E) or ordering a CAC score (C) is unsafe and unhelpful."
+  },
+  {
+    "id": 30,
+    "topic": "Symptomatic Severe Aortic Stenosis Presenting as Exertional Angina",
+    "stem": "A 76-year-old man with hypertension presents to clinic with 3 months of progressive exertional substernal chest pressure and lightheadedness when climbing one flight of stairs. Cardiac auscultation reveals a harsh, late-peaking grade 3/6 crescendo-decrescendo systolic murmur at the right upper sternal border radiating to both carotid arteries, a single soft S2, and delayed, diminished carotid upstrokes (pulsus parvus et tardus). Resting ECG shows left ventricular hypertrophy with strain.\n\nVitals & Exam: BP 132/80 mmHg | HR 72/min | Harsh late-peaking RUSB systolic murmur radiating to carotids | Soft S2 | Pulsus parvus et tardus\n\nWhich of the following is the MOST appropriate next diagnostic step?",
+    "options": [
+      "A. Perform an immediate exercise treadmill ECG stress test to evaluate his exertional chest pain",
+      "B. Perform a dobutamine stress echocardiogram as the initial test",
+      "C. Obtain a resting Transthoracic Echocardiogram (TTE; Class 1) to confirm and quantify severe aortic stenosis—explicitly AVOIDING exercise stress testing (Class 3: Harm in symptomatic severe AS)",
+      "D. Start high-dose sublingual nitroglycerin and oral hydralazine immediately",
+      "E. Order a noncontrast Coronary Artery Calcium (CAC) score"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: 2021 AHA/ACC Chest Pain Guideline & 2020 ACC/AHA Valvular Heart Disease Guideline). Exertional angina, presyncope/syncope, and dyspnea are the classic symptom triad of severe aortic stenosis—caused by severe LV hypertrophy and high wall stress creating subendocardial supply-demand ischemia even with normal coronaries. Physical exam hallmarks (late-peaking RUSB systolic murmur radiating to carotids, diminished/absent A2, pulsus parvus et tardus) mandate a resting Transthoracic Echocardiogram (TTE, Class 1) first. Crucially, exercise stress testing is strictly CONTRAINDICATED (Class 3: Harm) in SYMPTOMATIC severe aortic stenosis (A) due to high risk of severe hypotension, syncope, and sudden cardiac arrest (exercise testing is reserved only for truly asymptomatic severe AS to unmask occult symptoms). Aggressive vasodilators like nitroglycerin/hydralazine (D) can precipitate profound hypotension in fixed-outflow-obstruction severe AS."
+  }
+]
