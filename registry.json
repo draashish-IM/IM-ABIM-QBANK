@@ -4,7 +4,7 @@
     "name": "Cardiovascular Disease",
     "weight": 14,
     "files": [
-      "banks/cardiovascular/afib.json", "banks/cardiovascular/chf.json", "banks/cardiovascular/acs.json", 
+      "banks/cardiovascular/afib.json", "banks/cardiovascular/chf.json", "banks/cardiovascular/acs.json", "banks/cardiovascular/dyslipidemia.json"
     ]
   },
   {
