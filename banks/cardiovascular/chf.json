@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "topic": "Stage A & B Prevention",
+    "stem": "A 61-year-old woman with type 2 diabetes mellitus, hypertension, and stage 3a chronic kidney disease presents for routine follow-up. She has no dyspnea, orthopnea, or peripheral edema. Current medications are metformin 1000 mg twice daily, lisinopril 20 mg daily, and atorvastatin 40 mg daily. A transthoracic echocardiogram shows an LVEF of 62%, normal chamber dimensions, and no valvular disease.\n\nVitals & Labs: BP 138/84 mmHg | HR 74/min | BMI 31 kg/m² | HbA1c 7.8% | eGFR 52 mL/min/1.73m² | Urine ACR 165 mg/g | K+ 4.3 mEq/L\n\nWhich of the following is the most appropriate next step to reduce her risk of developing symptomatic heart failure?",
+    "options": [
+      "A. Add pioglitazone 30 mg daily",
+      "B. Add empagliflozin 10 mg daily and uptitrate antihypertensive therapy to BP <130/80 mmHg",
+      "C. Add doxazosin 4 mg daily at bedtime",
+      "D. Add verapamil extended-release 180 mg daily",
+      "E. Initiate spironolactone 25 mg daily for primary HF prevention"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: EMPA-REG OUTCOME / DECLARE-TIMI 58 / SPRINT). This patient has Stage A HF (at risk due to T2DM, HTN, and CKD without structural heart disease). AHA/ACC guidelines give Class 1, LOE A recommendations to (1) initiate an SGLT2 inhibitor (empagliflozin, dapagliflozin, or canagliflozin) in T2DM with CV risk or CKD to prevent HF hospitalization (EMPA-REG OUTCOME 35% lower HHF; DECLARE-TIMI 58 27% lower HHF) and (2) target BP <130/80 mmHg (SPRINT 38% lower ADHF). Why not others: Pioglitazone (a TZD) carries a Class 3: Harm risk for fluid retention and doubles incident HF (RECORD). Doxazosin doubled HF risk vs chlorthalidone in ALLHAT. Verapamil and spironolactone are not first-line primary HF prevention agents in Stage A."
+  },
+  {
+    "id": 2,
+    "topic": "Stage A & B Prevention",
+    "stem": "A 64-year-old man is evaluated in clinic 18 days after an anterior ST-elevation myocardial infarction treated with primary PCI to the proximal LAD. He feels completely well, walks 1 mile daily without dyspnea (NYHA Class I), and has no syncope or palpitations. He takes aspirin, ticagrelor, high-intensity atorvastatin, lisinopril 20 mg daily, and carvedilol 12.5 mg twice daily. Repeat echocardiogram today shows anterior akinesis with LVEF 28%.\n\nVitals & Labs: BP 116/72 mmHg | HR 64/min | ECG: Sinus rhythm, anterior Q waves, QRS 96 ms | eGFR 74 | K+ 4.2 mEq/L\n\nWhich of the following is the most appropriate management regarding sudden cardiac death prevention and neurohormonal therapy?",
+    "options": [
+      "A. Refer immediately for primary prevention ICD implantation",
+      "B. Switch lisinopril to sacubitril/valsartan immediately because ARNI is superior to ACEi post-MI",
+      "C. Continue current GDMT and reassess LVEF at least 40 days post-MI (and >=90 days post-revascularization) before ICD decision",
+      "D. Initiate prophylactic amiodarone 200 mg daily to prevent ventricular arrhythmias",
+      "E. Add diltiazem to reduce myocardial oxygen demand"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: DINAMIT / IRIS / MADIT-II). Primary prevention ICD implantation in asymptomatic ischemic Stage B cardiomyopathy (NYHA I, LVEF <=30%, MADIT-II) is Class 1 ONLY after waiting >=40 days post-MI and >=90 days post-revascularization. Both DINAMIT and IRIS proved that early ICD placement (<40 days post-MI) yields zero overall mortality reduction because lower arrhythmic deaths are offset by increased non-arrhythmic mortality. Why not others: PARADISE-MI showed sacubitril/valsartan was NOT superior to ramipril in acute post-MI LV dysfunction (HR 0.90, p=0.17). Amiodarone does not improve survival in HFrEF (SCD-HeFT). Diltiazem is Class 3: Harm in HFrEF (LVEF <=40%, MDPIT)."
+  },
+  {
+    "id": 3,
+    "topic": "HFrEF Foundational GDMT",
+    "stem": "A 68-year-old woman with chronic ischemic HFrEF (LVEF 30%, NYHA Class II) is evaluated for GDMT optimization. She has been stable on lisinopril 20 mg daily, metoprolol succinate 100 mg daily, spironolactone 25 mg daily, and dapagliflozin 10 mg daily. She took her usual morning dose of lisinopril 4 hours ago. You plan to transition her from lisinopril to sacubitril/valsartan 49/51 mg twice daily.\n\nVitals & Labs: BP 124/76 mmHg | HR 66/min | eGFR 61 mL/min/1.73m² | K+ 4.4 mEq/L | No prior history of angioedema\n\nWhich of the following transition instructions is mandatory?",
+    "options": [
+      "A. Start sacubitril/valsartan tonight and discontinue lisinopril tomorrow morning",
+      "B. Discontinue lisinopril and wait at least 36 hours before administering the first dose of sacubitril/valsartan",
+      "C. Discontinue lisinopril and wait 7 full days before starting sacubitril/valsartan",
+      "D. Continue lisinopril 10 mg daily alongside low-dose sacubitril/valsartan for 2 weeks to avoid rebound hypertension",
+      "E. No washout is needed because she has never had angioedema"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: PARADIGM-HF / OCTAVE). Replacing an ACEi with an ARNI (PARADIGM-HF: 20% lower CV death/HHF, 16% lower all-cause death) requires a strict >=36-hour washout after the last ACE inhibitor dose. Concomitant ACE and neprilysin inhibition severely impairs bradykinin degradation and tripled angioedema rates with omapatrilat in OCTAVE (Class 3: Harm). Why not others: Overlapping ACEi and ARNI or starting tonight risks life-threatening angioedema regardless of prior history. A 7-day washout is unnecessarily long and risks decompensation. Note: No 36-hour washout is required when switching from an ARB (e.g., losartan/valsartan) to ARNI."
+  },
+  {
+    "id": 4,
+    "topic": "HFrEF Foundational GDMT",
+    "stem": "A 59-year-old man with recently diagnosed non-ischemic HFrEF (LVEF 32%, NYHA Class II) presents 3 weeks after hospital discharge. He is clinically euvolemic with clear lungs and JVP 6 cm H2O. His current regimen includes sacubitril/valsartan 49/51 mg twice daily, empagliflozin 10 mg daily, eplerenone 25 mg daily, furosemide 20 mg daily, and metoprolol tartrate 50 mg twice daily (originally prescribed for hypertension 4 years ago).\n\nVitals & Labs: BP 118/74 mmHg | HR 74/min | Weight stable | eGFR 68 | K+ 4.5 mEq/L\n\nWhich of the following is the most appropriate modification to his beta-blocker therapy?",
+    "options": [
+      "A. Increase metoprolol tartrate to 100 mg twice daily",
+      "B. Continue metoprolol tartrate 50 mg twice daily because all beta-blockers have an equal class effect in HFrEF",
+      "C. Switch metoprolol tartrate to sustained-release metoprolol succinate (or carvedilol / bisoprolol) and titrate toward target dose",
+      "D. Switch metoprolol tartrate to atenolol 50 mg daily for once-daily adherence",
+      "E. Discontinue beta-blocker therapy until LVEF improves above 40%"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: COMET / MERIT-HF / BEST). Beta-blockers do NOT share a uniform class effect in HFrEF (proven by the neutral BEST trial with bucindolol). AHA/ACC Class 1, LOE A recommendations apply strictly to 3 evidence-based agents: carvedilol (COPERNICUS), sustained-release metoprolol succinate (MERIT-HF), and bisoprolol (CIBIS-II). In COMET, carvedilol reduced all-cause mortality by 17% compared with immediate-release metoprolol tartrate. Why not others: Immediate-release metoprolol tartrate and atenolol lack proven mortality benefit in HFrEF. Withholding an evidence-based beta-blocker in a euvolemic HFrEF patient denies a ~34% relative mortality reduction."
+  },
+  {
+    "id": 5,
+    "topic": "HFrEF Foundational GDMT",
+    "stem": "A 71-year-old man with non-diabetic ischemic HFrEF (LVEF 34%, NYHA Class III) presents for routine follow-up. He is taking sacubitril/valsartan 97/103 mg twice daily, carvedilol 25 mg twice daily, spironolactone 25 mg daily, and furosemide 40 mg daily. He has no history of diabetes mellitus or ketoacidosis.\n\nVitals & Labs: BP 110/68 mmHg | HR 64/min | HbA1c 5.5% | Fasting glucose 94 mg/dL | eGFR 32 mL/min/1.73m² | K+ 4.6 mEq/L\n\nWhich of the following is the most appropriate next step to reduce cardiovascular mortality and heart failure hospitalizations?",
+    "options": [
+      "A. Do not start an SGLT2 inhibitor because his HbA1c is normal (5.5%)",
+      "B. Do not start an SGLT2 inhibitor because his eGFR is below 45 mL/min/1.73m²",
+      "C. Initiate dapagliflozin 10 mg daily or empagliflozin 10 mg daily",
+      "D. Add digoxin 0.25 mg daily as the preferred fourth foundational pillar",
+      "E. Add isosorbide mononitrate 60 mg daily"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: DAPA-HF / EMPEROR-Reduced). SGLT2 inhibitors (dapagliflozin or empagliflozin 10 mg daily) are Pillar 4 of HFrEF GDMT (Class 1, LOE A) regardless of diabetes status. In DAPA-HF (HR 0.73 in non-diabetics vs 0.75 in diabetics; enrolled down to eGFR 30, label >=25) and EMPEROR-Reduced (enrolled down to eGFR 20), SGLT2i cut CV death/HHF by ~25% and slowed renal decline without causing hypoglycemia in non-diabetic patients. Why not others: Neither normoglycemia nor eGFR 32 precludes SGLT2i. Digoxin is a Class 2b adjunct (neutral on mortality in DIG), and organic nitrates alone are not foundational HFrEF therapy."
+  },
+  {
+    "id": 6,
+    "topic": "HFrEF Adjuncts & Iron",
+    "stem": "A 62-year-old woman with non-ischemic HFrEF (LVEF 30%, NYHA Class III) and a HF hospitalization 4 months ago returns to clinic. She is taking sacubitril/valsartan 97/103 mg twice daily, carvedilol 25 mg twice daily, spironolactone 25 mg daily, and empagliflozin 10 mg daily. Prior attempts to increase carvedilol caused symptomatic hypotension (SBP 88 mmHg). She is clinically euvolemic.\n\nVitals & Labs: BP 112/70 mmHg | HR 78/min | ECG: Normal sinus rhythm, QRS 98 ms | Ferritin 240 ng/mL | TSAT 29% | eGFR 64\n\nWhich of the following additions is most strongly supported to reduce heart failure hospitalization?",
+    "options": [
+      "A. Add ivabradine 5 mg twice daily",
+      "B. Add diltiazem extended-release 120 mg daily for heart rate control",
+      "C. Implant a CRT-D device",
+      "D. Administer IV ferric carboxymaltose 750 mg",
+      "E. Add oral amiodarone 200 mg daily"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: SHIFT / BEAUTIFUL). Ivabradine (If channel blocker) carries a Class 2a, LOE B-R recommendation for stable symptomatic HFrEF (LVEF <=35%) in sinus rhythm with resting HR >=70 bpm despite maximally tolerated beta-blocker therapy. In SHIFT, ivabradine reduced the composite of CV death or HHF by 18% (HR 0.82) and HHF by 26% (HR 0.74); BEAUTIFUL established the strict >=70 bpm threshold. Why not others: Diltiazem is Class 3: Harm in HFrEF (MDPIT). CRT is Class 3: Harm when QRS <120 ms (EchoCRT). She is iron replete (Ferritin 240, TSAT 29%). Amiodarone has no mortality benefit in HFrEF (SCD-HeFT)."
+  },
+  {
+    "id": 7,
+    "topic": "HFrEF Adjuncts & Iron",
+    "stem": "A 58-year-old self-identified Black man with chronic non-ischemic HFrEF (LVEF 25%) has persistent NYHA Class IIIB dyspnea on minimal exertion despite 6 months of maximally tolerated sacubitril/valsartan 97/103 mg twice daily, carvedilol 25 mg twice daily, spironolactone 25 mg daily, and dapagliflozin 10 mg daily. He is euvolemic on torsemide 40 mg daily.\n\nVitals & Labs: BP 128/78 mmHg | HR 62/min | ECG: Sinus rhythm, QRS 106 ms | eGFR 58 | K+ 4.4 mEq/L\n\nAdding which of the following therapies has a Class 1, LOE A recommendation to reduce his all-cause mortality?",
+    "options": [
+      "A. Digoxin 0.125 mg daily",
+      "B. Ivabradine 5 mg twice daily",
+      "C. Fixed-dose hydralazine plus isosorbide dinitrate",
+      "D. Omega-3 polyunsaturated fatty acids 1 g daily",
+      "E. Amlodipine 5 mg daily"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: A-HeFT / V-HeFT I). In self-identified Black patients with persistent NYHA Class III-IV HFrEF despite optimal background GDMT, adding fixed-dose hydralazine + isosorbide dinitrate (H-ISDN) is a Class 1, LOE A recommendation. A-HeFT was stopped early after demonstrating a 43% reduction in all-cause mortality (HR 0.57, p=0.01) and a 33% reduction in first HF hospitalization. Why not others: Ivabradine requires resting HR >=70 bpm (his HR is 62). Digoxin (DIG) and omega-3 PUFAs (GISSI-HF) are Class 2b adjuncts without A-HeFT-level mortality benefit. Amlodipine is neutral in HFrEF (PRAISE) and does not reduce mortality."
+  },
+  {
+    "id": 8,
+    "topic": "HFrEF Adjuncts & Iron",
+    "stem": "A 66-year-old woman with chronic HFrEF (LVEF 35%, NYHA Class III) on optimal quadruple GDMT reports persistent exertional fatigue and reduced exercise tolerance despite being clinically euvolemic. Routine laboratory testing is obtained.\n\nLabs: Hemoglobin 12.8 g/dL | MCV 87 fL | Serum Ferritin 142 ng/mL | Transferrin Saturation (TSAT) 15% | eGFR 54 | CRP 4 mg/L\n\nWhich of the following is the most appropriate management regarding her iron studies?",
+    "options": [
+      "A. No iron therapy is indicated because she is not anemic (Hb 12.8 g/dL)",
+      "B. Start oral ferrous sulfate 325 mg every other day for 16 weeks",
+      "C. Administer intravenous ferric carboxymaltose or intravenous ferric derisomaltose",
+      "D. Initiate darbepoetin alfa weekly to target hemoglobin >13.5 g/dL",
+      "E. Repeat iron studies in 6 months because ferritin is above 100 ng/mL"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: AFFIRM-AHF / IRONMAN / IRONOUT HF). Iron deficiency in HF is defined as Ferritin <100 ng/mL OR Ferritin 100-299 ng/mL with TSAT <20% regardless of whether anemia is present. IV iron repletion (ferric carboxymaltose or ferric derisomaltose) carries a Class 2a, LOE B-R recommendation to improve exercise capacity/QoL and reduce HF hospitalizations (CONFIRM-HF, AFFIRM-AHF, IRONMAN; despite HEART-FID narrowly missing its strict p<0.01 threshold, pooled analyses confirm HHF and QoL gains). Why not others: Oral iron fails in HFrEF because elevated hepcidin blocks enteral iron absorption (IRONOUT HF showed zero gain in peak VO2 or 6MWD). Erythropoiesis-stimulating agents (darbepoetin) are Class 3: Harm in HF due to thromboembolic risk (RED-HF)."
+  },
+  {
+    "id": 9,
+    "topic": "Devices & Structural HF",
+    "stem": "A 65-year-old man with non-ischemic HFrEF has persistent NYHA Class III symptoms after 6 months of maximally tolerated sacubitril/valsartan, carvedilol, spironolactone, and empagliflozin. His functional prognosis and expected survival exceed 5 years. Repeat echocardiogram shows LVEF 28% with severe LV dilation.\n\nVitals & ECG: BP 114/70 mmHg | HR 66/min | ECG: Normal sinus rhythm, left bundle branch block (LBBB), QRS duration 162 ms\n\nWhich of the following device strategies has the strongest (Class 1, LOE A) guideline recommendation?",
+    "options": [
+      "A. Single-lead ICD alone without biventricular pacing",
+      "B. Cardiac resynchronization therapy with defibrillator (CRT-D)",
+      "C. Permanent dual-chamber right ventricular pacemaker",
+      "D. Defer device therapy because DANISH showed zero sudden death benefit in non-ischemic cardiomyopathy",
+      "E. Subcutaneous ICD (S-ICD) alone"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: COMPANION / CARE-HF / MADIT-CRT / DANISH). CRT (typically CRT-D in eligible patients aged <70) is a Class 1, LOE A recommendation for patients with LVEF <=35%, sinus rhythm, NYHA II-IV (ambulatory), and LBBB with QRS >=150 ms after >=3 months of GDMT (COMPANION, CARE-HF, MADIT-CRT, RAFT). Biventricular pacing restores synchronous contraction, drives LV reverse remodeling, and cuts mortality by ~36%. Why not others: Single-lead ICD or S-ICD fails to provide cardiac resynchronization (and S-ICD cannot deliver biventricular pacing). Standard RV pacing worsens LV dyssynchrony. In DANISH, ICD actually halved sudden cardiac death overall (HR 0.50, p=0.005) and reduced all-cause mortality in younger patients (<70 yr, HR 0.70, p=0.03), while CRT independently improves survival."
+  },
+  {
+    "id": 10,
+    "topic": "Devices & Structural HF",
+    "stem": "A 70-year-old man with ischemic HFrEF (prior inferior MI 4 years ago, no residual ischemia) has persistent NYHA Class III dyspnea and two HF hospitalizations in the past 8 months despite maximally tolerated 4-pillar GDMT supervised by a heart failure specialist. ECG shows narrow QRS (102 ms) in sinus rhythm. A transthoracic and transesophageal echocardiogram are performed.\n\nImaging: LVEF 32% | Severe secondary (functional) MR: EROA 0.42 cm², Regurgitant Volume 64 mL | LVESD 58 mm | PASP 52 mmHg | Structurally normal mitral leaflets (tethered, no flail)\n\nWhich of the following is the most appropriate next intervention?",
+    "options": [
+      "A. Transcatheter mitral edge-to-edge repair (M-TEER / MitraClip)",
+      "B. Defer mitral intervention because MITRA-FR proved M-TEER has no benefit in secondary MR",
+      "C. Cardiac resynchronization therapy (CRT-D) to reduce functional MR",
+      "D. Urgent surgical mechanical mitral valve replacement",
+      "E. Add sildenafil 20 mg three times daily to lower PASP"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: COAPT / MITRA-FR / RESHAPE-HF2 / MATTERHORN). This patient satisfies every COAPT anatomic and clinical criterion for disproportionate severe secondary MR: persistent NYHA II-IV on maximal specialist-supervised GDMT, LVEF 20-50%, LVESD <=70 mm (58 mm), and PASP <=70 mmHg (52 mmHg). M-TEER (Class 2a, LOE B-R) cut 24-month HF hospitalizations by 47% (NNT 3.1) and all-cause mortality by 38% (NNT 5.9) in COAPT, reinforced by RESHAPE-HF2 and MATTERHORN (non-inferior to surgery with far fewer 30-day complications). Why not others: MITRA-FR enrolled patients with more severely dilated ventricles (proportionate MR) and less optimized GDMT. CRT is Class 3: Harm when QRS is 102 ms (<120 ms, EchoCRT). Surgical MVR carries high perioperative risk in HFrEF compared with M-TEER."
+  },
+  {
+    "id": 11,
+    "topic": "HFimpEF & Special Phenotypes",
+    "stem": "A 52-year-old woman diagnosed 18 months ago with non-ischemic dilated cardiomyopathy (initial LVEF 24%, NYHA Class III) returns for follow-up. She feels completely back to baseline (NYHA Class I) and exercises 45 minutes daily without limitation. She takes sacubitril/valsartan 97/103 mg twice daily, carvedilol 25 mg twice daily, spironolactone 25 mg daily, and dapagliflozin 10 mg daily. Today's echocardiogram demonstrates full recovery of LV size and LVEF 56%.\n\nVitals & Labs: BP 112/70 mmHg | HR 62/min | NT-proBNP 84 pg/mL | LVEDV normal | eGFR 78 | K+ 4.3 mEq/L\n\nShe asks whether she can gradually taper off her heart failure medications. Which of the following is the most appropriate recommendation?",
+    "options": [
+      "A. Gradually taper off all four medications over 6 months with serial echocardiograms",
+      "B. Discontinue spironolactone and dapagliflozin, but continue carvedilol and sacubitril/valsartan",
+      "C. Continue all foundational HFrEF GDMT indefinitely despite LVEF normalization",
+      "D. Switch to low-dose lisinopril monotherapy and stop the remaining three agents",
+      "E. Stop all medications now because normal NT-proBNP and LVEDV indicate permanent myocardial cure"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: TRED-HF / DELIVER). This patient has HF with Improved Ejection Fraction (HFimpEF: prior LVEF <=40% now >40%). AHA/ACC guidelines assign a Class 1, LOE B-R mandate to continue HFrEF GDMT indefinitely. In TRED-HF, phased GDMT withdrawal in fully recovered, asymptomatic DCM patients caused cardiomyopathy relapse in 44% within 6 months vs 0% in patients continuing GDMT (p=0.0001)—proving LVEF normalization represents remission, not cure. Why not others: Stopping all or part of foundational GDMT triggers high rates of recurrent LV dilation, rising NT-proBNP, and falling LVEF. Note also that DELIVER confirmed ongoing SGLT2i benefit specifically in the HFimpEF subgroup (HR 0.74)."
+  },
+  {
+    "id": 12,
+    "topic": "HFpEF Management",
+    "stem": "A 74-year-old woman with hypertension, paroxysmal atrial fibrillation, and HFpEF (LVEF 60%, NYHA Class II-III) presents with persistent exertional dyspnea and reduced walking distance. She is euvolemic on furosemide 40 mg daily, losartan 50 mg daily, metoprolol succinate 50 mg daily, and apixaban 5 mg twice daily. She has no diabetes mellitus and no angina.\n\nVitals & Labs: BP 126/74 mmHg | HR 68/min | BMI 26.8 kg/m² | HbA1c 5.6% | NT-proBNP 860 pg/mL | eGFR 46 | K+ 4.5 mEq/L\n\nWhich of the following is the most appropriate evidence-based medication to add next?",
+    "options": [
+      "A. Isosorbide mononitrate 60 mg daily to improve daily activity tolerance",
+      "B. Sildenafil 20 mg three times daily to improve peak exercise capacity",
+      "C. Empagliflozin 10 mg daily or dapagliflozin 10 mg daily",
+      "D. Ivabradine 5 mg twice daily",
+      "E. Digoxin 0.125 mg daily"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: EMPEROR-Preserved / DELIVER / NEAT-HFpEF / RELAX). SGLT2 inhibitors (empagliflozin or dapagliflozin) are the first-line disease-modifying pillar across the entire HFmrEF and HFpEF spectrum regardless of diabetes status (2022 AHA/ACC Class 2a; upgraded to Class 1 in the 2023 ACC HFpEF ECDP and 2023 ESC Focused Update). EMPEROR-Preserved (HR 0.79) and DELIVER (HR 0.82, including HR 0.78 in LVEF >=60%) confirmed robust reductions in worsening HF and CV death. Why not others: Both routine organic nitrates (NEAT-HFpEF actually decreased daily physical activity, p=0.02) and PDE5 inhibitors (RELAX showed zero gain in peak VO2) carry Class 3: No Benefit recommendations in HFpEF. Ivabradine and digoxin are not indicated in HFpEF with LVEF 60%."
+  },
+  {
+    "id": 13,
+    "topic": "HFpEF & 2024–2025 Updates",
+    "stem": "A 72-year-old man with symptomatic HFpEF (LVEF 54%, NYHA Class III) had an urgent clinic visit requiring IV furosemide 2 months ago. He is currently taking dapagliflozin 10 mg daily, amlodipine 5 mg daily, and bumetanide 1 mg daily. He remains symptomatic with mild exertional dyspnea and elevated filling pressures on echocardiography.\n\nVitals & Labs: BP 134/78 mmHg | HR 70/min | BMI 27.4 kg/m² | eGFR 44 mL/min/1.73m² | K+ 4.1 mEq/L | NT-proBNP 1,120 pg/mL\n\nBased on landmark contemporary trial evidence, adding which of the following therapies is best supported to further reduce worsening heart failure events on top of his SGLT2 inhibitor?",
+    "options": [
+      "A. Finerenone (non-steroidal MRA) with close potassium and renal monitoring",
+      "B. Nebulized inorganic nitrite three times daily",
+      "C. Rivaroxaban 2.5 mg twice daily",
+      "D. Vericiguat 10 mg daily",
+      "E. Ventura transcatheter interatrial shunt implantation"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: FINEARTS-HF / TOPCAT / RELIEVE-HF). In FINEARTS-HF (NEJM 2024, n=6,001), the non-steroidal MRA finerenone (20-40 mg daily) became the first MRA to definitively meet its primary endpoint in HFmrEF/HFpEF (LVEF >=40%), reducing total worsening HF events and CV death by 16% (RR 0.84, p=0.007) with consistent benefit additive to SGLT2 inhibitors (leading to FDA approval for LVEF >=40%; monitor K+ as hyperkalemia >5.5 occurred in 14.3% vs 6.9%). Why not others: Inhaled nitrites were neutral in INDIE-HFpEF. Low-dose rivaroxaban was neutral for HF outcomes in COMMANDER HF. Vericiguat was neutral in HFpEF (VITALITY-HFpEF) and is limited to LVEF <45% (VICTORIA). Interatrial shunting in RELIEVE-HF was HARMFUL in the HFpEF subgroup (higher events and mortality)."
+  },
+  {
+    "id": 14,
+    "topic": "HFpEF & Obesity Phenotype",
+    "stem": "A 63-year-old woman with obesity-related HFpEF (LVEF 58%, NYHA Class III) and knee osteoarthritis reports severe exertional dyspnea (KCCQ-CSS 48) and two urgent outpatient IV diuretic visits in the past year. She does not have diabetes mellitus. Current medications are empagliflozin 10 mg daily, torsemide 20 mg daily, and valsartan 160 mg daily.\n\nVitals & Labs: BP 128/76 mmHg | HR 74/min | BMI 38.2 kg/m² | HbA1c 5.8% | hsCRP 7.4 mg/L | eGFR 68 | K+ 4.2 mEq/L\n\nWhich of the following additions has randomized trial evidence for reducing hard worsening heart failure / cardiovascular death events AND improving symptoms in this phenotype?",
+    "options": [
+      "A. Tirzepatide (dual GIP/GLP-1 receptor agonist) titrated weekly",
+      "B. Vericiguat 10 mg daily",
+      "C. Interatrial septal shunt device",
+      "D. Phentermine-topiramate extended release",
+      "E. Omecamtiv mecarbil 50 mg twice daily"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: SUMMIT / STEP-HFpEF / FIGHT & LIVE). In the SUMMIT trial (NEJM 2024/2025), tirzepatide (up to 15 mg weekly) in obesity-related HFpEF (LVEF >=50%, BMI >=30) reduced the hard primary composite of CV death or worsening HF events by 38% (HR 0.62, p=0.026), improved KCCQ-CSS by +6.9 points, and lowered hsCRP by 38.8%. Semaglutide 2.4 mg similarly improved KCCQ and 6MWD in STEP-HFpEF / STEP-HFpEF DM. (Caveat: avoid routine extrapolation to severe HFrEF given adverse numerical trends in FIGHT/LIVE.) Why not others: Sympathomimetic weight-loss agents (phentermine) increase heart rate/BP and are avoided in HF. Interatrial shunts increased adverse events in HFpEF in RELIEVE-HF. Omecamtiv mecarbil was studied in HFrEF (GALACTIC-HF), not HFpEF."
+  },
+  {
+    "id": 15,
+    "topic": "Cardiac Amyloidosis (ATTR-CM)",
+    "stem": "A 78-year-old man presents with progressive right- and left-sided heart failure symptoms (NYHA Class II-III), bilateral carpal tunnel release 6 years ago, and lumbar spinal stenosis. Echocardiography shows LVEF 55%, severe concentric LV wall thickening (septum 16 mm), biatrial enlargement, and apical-sparing longitudinal strain. ECG shows low QRS voltage in the limb leads. Serum/urine protein electrophoresis with immunofixation and serum free light chain ratio are completely normal. A Tc-99m pyrophosphate (PYP) scintigraphy scan shows Grade 3 myocardial uptake (H/CL ratio 1.82).\n\nVitals & Labs: BP 108/68 mmHg | HR 78/min | Troponin T persistently mildly elevated | NT-proBNP 2,940 pg/mL | eGFR 58\n\nWhich of the following is the most appropriate next step in diagnosis and disease-modifying therapy?",
+    "options": [
+      "A. Perform endomyocardial biopsy before initiating therapy because Tc-99m PYP is non-diagnostic",
+      "B. Initiate bortezomib-based plasma cell chemotherapy for AL amyloidosis",
+      "C. Perform TTR genetic sequencing and initiate a TTR stabilizer (tafamidis or acoramidis) or TTR gene silencer (vutrisiran)",
+      "D. Start high-dose metoprolol succinate and diltiazem to prolong diastolic filling time",
+      "E. Start digoxin 0.25 mg daily for inotropic support"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: ATTR-ACT / ATTRibute-CM / HELIOS-B). Once monoclonal gammopathy (AL amyloidosis) is definitively excluded by normal SPEP/UPEP with immunofixation and normal serum free light chains, Grade 2-3 myocardial uptake on Tc-99m PYP scan establishes ATTR cardiac amyloidosis non-invasively without requiring biopsy. TTR gene sequencing is mandatory to distinguish wild-type from hereditary (variant) ATTR-CM for family counseling. Disease-modifying therapy includes tafamidis (Class 1, ATTR-ACT: 30% lower mortality), acoramidis (ATTRibute-CM), or subcutaneous RNAi silencer vutrisiran (HELIOS-B: 28% lower death/CV events). Why not others: AL amyloidosis is ruled out by negative light chain/immunofixation studies. Non-DHP CCBs and digoxin bind amyloid fibrils and cause severe toxicity/bradycardia in cardiac amyloidosis; high-dose beta-blockers are poorly tolerated due to fixed stroke volume."
+  },
+  {
+    "id": 16,
+    "topic": "Acute HF & Decongestion",
+    "stem": "A 69-year-old man with HFrEF (LVEF 30%) is admitted 'Warm and Wet' with 9 kg weight gain, orthopnea, JVP to the jaw, and bilateral pitting edema. His home oral diuretic is furosemide 80 mg twice daily (160 mg/day). In the emergency department, he receives IV furosemide 80 mg bolus. Two hours later, his spot urinary sodium is 38 mmol/L and urine output has averaged only 55 mL/hr.\n\nVitals & Labs: BP 132/78 mmHg | HR 82/min | Warm extremities | Na+ 135 | K+ 4.1 | HCO3- 29 mEq/L | Cr 1.4 mg/dL (baseline 1.2)\n\nWhich of the following is the most appropriate immediate adjustment to his decongestion strategy?",
+    "options": [
+      "A. Add low-dose dopamine infusion at 2 µg/kg/min to enhance renal perfusion and urine output",
+      "B. Switch IV furosemide to oral torsemide 80 mg daily because torsemide reduces 12-month mortality",
+      "C. Escalate IV loop diuretic dosing (double bolus / DOSE high-dose strategy up to 2.5x home oral dose) and consider adding IV acetazolamide 500 mg daily",
+      "D. Add IV nesiritide infusion for 48 hours",
+      "E. Place a Swan-Ganz pulmonary artery catheter immediately to guide diuresis"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: DOSE / ADVOR / PUSH-AHF / ROSE-AHF / TRANSFORM-HF). A 2-hour spot urinary sodium <50-70 mmol/L (38 mmol/L) and UOP <100 mL/hr indicate inadequate diuretic response (ESC HFA protocol / PUSH-AHF). His initial 80 mg IV bolus was below optimal DOSE high-dose targets (2.5x home 160 mg oral furosemide = 400 mg/day IV, e.g., 160-200 mg IV q12h). Doubling the IV loop bolus and adding proximal tubular blockade with IV acetazolamide 500 mg daily x 3 days (ADVOR: +46% complete decongestion at 72h, especially helpful with contraction alkalosis HCO3- 29) accelerates safe decongestion. Why not others: Low-dose dopamine failed to improve urine volume or renal function in ROSE-AHF. TRANSFORM-HF proved torsemide is NOT superior to furosemide for mortality or hospitalization. Nesiritide failed in ASCEND-HF. Routine PAC has Class 3: No Benefit in normotensive ADHF (ESCAPE)."
+  },
+  {
+    "id": 17,
+    "topic": "Acute HF & Rapid GDMT Titration",
+    "stem": "A 60-year-old man hospitalized for de novo acute decompensated HFrEF (LVEF 28%, non-ischemic) has achieved clinical euvolemia by hospital day 4 after IV loop diuresis. He is off IV diuretics, normotensive, and ready for discharge tomorrow. He is currently taking only oral furosemide 40 mg daily and has not yet started chronic GDMT.\n\nVitals & Labs: BP 120/74 mmHg | HR 74/min | eGFR 64 mL/min/1.73m² | K+ 4.1 mEq/L | HbA1c 5.7% | NT-proBNP fell from 6,200 to 2,100 pg/mL\n\nWhich of the following discharge and transition strategies produces the greatest reduction in 180-day mortality and heart failure readmissions?",
+    "options": [
+      "A. Discharge on oral furosemide alone and defer starting GDMT until outpatient cardiology follow-up in 6 weeks",
+      "B. Start low-dose lisinopril alone at discharge and add one new drug class every 3 months",
+      "C. Initiate foundational GDMT prior to discharge (including ARNI, beta-blocker, MRA, and SGLT2i) and rapidly up-titrate to target doses within 2 weeks with weekly clinical/lab safety visits",
+      "D. Start oral hydrochlorothiazide 50 mg daily at discharge to prevent recurrent edema",
+      "E. Withhold SGLT2i until 30 days after discharge to avoid acute kidney injury"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: STRONG-HF / PIONEER-HF / EMPULSE). In-hospital initiation followed by rapid high-intensity titration is supported by PIONEER-HF (safe in-hospital de novo ARNI cutting 8-week HHF by 44%), EMPULSE (in-hospital empagliflozin Win Ratio 1.36), and STRONG-HF (up-titrating oral HF therapy to >=50% target pre-discharge and 100% within 2 weeks with weekly safety/NT-proBNP checks cut 180-day death or HF readmission by 34%, p=0.0021). Why not others: Deferring GDMT initiation to outpatient visits leads to high early post-discharge readmission rates and clinical inertia. Routine upfront thiazides worsen azotemia without outcome benefit (CLOROTIC). In-hospital SGLT2i initiation is safe and effective once hemodynamically stabilized (EMPULSE, SOLOIST-WHF)."
+  },
+  {
+    "id": 18,
+    "topic": "Stage D & Advanced HF",
+    "stem": "A 57-year-old man with chronic ischemic HFrEF (LVEF 18%, NYHA Class IV) has been hospitalized 3 times for decompensated HF in the past 9 months. Over the past 3 months, his SBP has declined to 86/58 mmHg, forcing discontinuation of sacubitril/valsartan and reduction of carvedilol to 3.125 mg twice daily. He experienced two appropriate ICD shocks for ventricular tachycardia last month. Today he is admitted with cool extremities, narrow pulse pressure, oliguria, and elevated lactate.\n\nVitals & Labs: BP 84/56 mmHg | HR 104/min | Creatinine 2.2 mg/dL (up from 1.2) | Total Bilirubin 2.4 mg/dL | Lactate 2.8 mmol/L | Na+ 129 mEq/L\n\nWhich of the following is the most appropriate comprehensive management plan?",
+    "options": [
+      "A. Re-initiate sacubitril/valsartan 49/51 mg twice daily and escalate carvedilol because GDMT improves survival in all stages",
+      "B. Stabilize perfusion with short-term IV inotrope (bridge) and urgently refer to an Advanced HF center for durable LVAD (HeartMate 3) and cardiac transplant evaluation",
+      "C. Discharge home on scheduled intermittent weekly outpatient IV dobutamine infusions without transplant/LVAD evaluation",
+      "D. Implant a wireless pulmonary artery pressure sensor (CardioMEMS) as definitive therapy",
+      "E. Administer aggressive high-dose IV loop diuretics alone without addressing low cardiac output"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: MOMENTUM 3 / I-NEED-HELP / LIFE). This patient displays nearly every 'I-NEED-HELP' Stage D trigger (NYHA IV, end-organ hypoperfusion, EF <=35%, ICD shocks, >1 HHF/yr, SBP <=90, prognostic GDMT down-titration) and is in a Cold & Wet profile. Urgent Advanced HF referral (Class 1) for cardiac transplantation and/or fully magnetically levitated centrifugal-flow LVAD (HeartMate 3; MOMENTUM 3 showed 58.4% 5-year survival and near-elimination of pump thrombosis) with IV inotropes strictly as a bridge to MCS/transplant (Class 2a) is indicated. Why not others: In advanced Stage D NYHA IV HF with shock, forcing neurohormonal agents worsens hypoperfusion (and LIFE showed no ARNI advantage over valsartan in advanced HF). Routine intermittent IV/oral inotropes without bridge or palliative intent are Class 3: Harm (OPTIME-CHF, PROMISE)."
+  },
+  {
+    "id": 19,
+    "topic": "Devices & Pacing-Induced Cardiomyopathy",
+    "stem": "A 67-year-old woman with HFrEF (LVEF 30%, NYHA Class III) on maximally tolerated sacubitril/valsartan, bisoprolol, spironolactone, and empagliflozin for 8 months presents for routine device clinic review. Four years ago, she received a dual-chamber permanent pacemaker for symptomatic complete heart block (prior LVEF was 55%). She has no atrial fibrillation and expected survival exceeds 10 years.\n\nVitals & Device: BP 118/72 mmHg | HR 68/min | Device interrogation: 97% Right Ventricular (RV) pacing burden | Paced QRS duration 172 ms | eGFR 60\n\nWhich of the following device interventions is most strongly supported by contemporary randomized trial evidence?",
+    "options": [
+      "A. Continue current dual-chamber RV pacemaker without change because her QRS is paced rather than native LBBB",
+      "B. Upgrade her existing pacemaker to a Cardiac Resynchronization Therapy-Defibrillator (CRT-D)",
+      "C. Downgrade to a single-lead ICD without biventricular pacing",
+      "D. Turn off ventricular pacing completely",
+      "E. Implant a CardioMEMS sensor instead of modifying her pacemaker"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: BUDAPEST-CRT Upgrade / BLOCK-HF). High right ventricular pacing burden (>=20-40%) causes pacing-induced mechanical dyssynchrony and cardiomyopathy. In the landmark BUDAPEST-CRT Upgrade trial (Eur Heart J 2023), upgrading existing pacemakers/ICDs to CRT-D in HFrEF (LVEF <=35%) with >=20% RV pacing and wide paced QRS (>=150 ms) markedly lowered the primary composite of all-cause mortality, HF hospitalization, or <15% LVESV reduction (32.4% vs 78.9%; adjusted OR 0.11, p<0.001) and reduced all-cause death or HF hospitalization by 73% (adjusted HR 0.27, p<0.001). Why not others: Leaving a high-burden RV pacemaker in place perpetuates dyssynchrony and progressive LV remodeling. A single-lead ICD fails to resynchronize the ventricles, and turning off pacing in complete heart block is fatal."
+  },
+  {
+    "id": 20,
+    "topic": "Class 3 Harm & Inpatient ADHF Caveats",
+    "stem": "A 66-year-old man with chronic ischemic HFrEF (LVEF 25%) is admitted to the telemetry floor with acute decompensated HF (3+ leg edema, JVP 14 cm H2O, bibasilar crackles). He is alert, comfortable at rest, and has warm extremities with strong pedal pulses. Urine output is brisk (180 mL/hr) after IV furosemide 80 mg. A trainee asks whether adding a 48-hour IV milrinone 'tune-up' infusion and placing a Swan-Ganz pulmonary artery catheter will speed discharge and improve 60-day survival.\n\nVitals & Labs: BP 126/78 mmHg | HR 78/min | Warm extremities | Lactate 1.0 mmol/L | Cr 1.1 mg/dL | Na+ 137 mEq/L\n\nWhich of the following statements accurately reflects AHA/ACC guidelines and pivotal clinical trials?",
+    "options": [
+      "A. Routine 48-hour IV milrinone speeds recovery and reduces 60-day readmissions in Warm & Wet ADHF",
+      "B. Routine invasive pulmonary artery catheterization increases days alive out of hospital in normotensive ADHF",
+      "C. Both routine IV milrinone (Class 3: Harm) and routine invasive PA catheterization (Class 3: No Benefit) should be avoided in normotensive, well-perfused ADHF",
+      "D. Oral milrinone should be substituted at discharge to preserve cardiac output",
+      "E. Dobutamine is preferred over milrinone for routine normotensive ADHF tune-ups"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: OPTIME-CHF / ESCAPE / PROMISE / DOREMI). In normotensive, well-perfused ('Warm & Wet') ADHF responding to IV loop diuretics, BOTH routine IV inotropes and routine invasive PA catheters are explicitly discouraged. OPTIME-CHF proved that routine 48-hour IV milrinone failed to reduce hospital days or mortality while significantly increasing sustained hypotension (10.7% vs 3.2%) and atrial arrhythmias (Class 3: Harm). ESCAPE proved routine Swan-Ganz PAC added zero survival or hospitalization benefit while doubling catheter adverse events (Class 3: No Benefit). Why not others: Chronic oral milrinone increased all-cause mortality by 28% (53% in NYHA IV) in PROMISE (Class 3: Harm). IV inotropes (milrinone = dobutamine in DOREMI) and PAC monitoring are reserved for cardiogenic shock/hypoperfusion ('Cold & Wet'), bridge to MCS/transplant, or palliative Stage D symptom relief."
+  },
+  {
+    "id": 21,
+    "topic": "Hyperkalemia & GDMT Preservation",
+    "stem": "A 68-year-old man with chronic ischemic HFrEF (LVEF 28%, NYHA Class III) and stage 3b CKD returns 2 weeks after starting spironolactone 25 mg daily on top of sacubitril/valsartan 97/103 mg twice daily, carvedilol 25 mg twice daily, and dapagliflozin 10 mg daily. He feels much improved and denies weakness or palpitations. Routine labs reveal mild hyperkalemia without ECG changes.\n\nVitals & Labs: BP 114/70 mmHg | HR 64/min | K+ 5.6 mEq/L (repeat non-hemolyzed 5.6 mEq/L) | Cr 1.6 mg/dL (stable) | eGFR 42 mL/min/1.73m² | ECG: Normal sinus rhythm, normal T waves and QRS\n\nWhich of the following is the most appropriate management strategy to preserve mortality-reducing GDMT?",
+    "options": [
+      "A. Permanently discontinue both spironolactone and sacubitril/valsartan immediately",
+      "B. Review dietary potassium/NSAIDs, initiate a gastrointestinal potassium binder (patiromer or sodium zirconium cyclosilicate), and maintain (or transiently halve then re-titrate) target RAASi/MRA therapy with close K+ recheck",
+      "C. Administer sodium polystyrene sulfonate (Kayexalate) daily as chronic maintenance therapy",
+      "D. Discontinue dapagliflozin because SGLT2 inhibitors worsen hyperkalemia",
+      "E. Administer IV calcium gluconate, insulin/dextrose, and emergent hemodialysis"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: DIAMOND / HARMONIZE / 2022 AHA/ACC Guidelines). Hyperkalemia is the leading cause of premature MRA and RAASi discontinuation in HFrEF, which significantly increases mortality. Per 2022 AHA/ACC guidelines (Class 2b for K+ binders; reinforced by the DIAMOND RCT where patiromer enabled 85% of HFrEF patients to stay on target-dose MRA/RAASi with 37% fewer hyperkalemic events), initiating a newer potassium binder (patiromer or sodium zirconium cyclosilicate) alongside dietary/NSAID review allows safe continuation/optimization of life-saving RAASi/MRA therapy. Why not others: Permanently stopping ARNI and MRA removes two Class 1 mortality-reducing pillars (A). Chronic Kayexalate carries colonic necrosis risk (C). SGLT2 inhibitors actually REDUCE the risk of serious hyperkalemia on MRAs (D). Emergent IV shift/dialysis is reserved for K+ >=6.0-6.5 or ECG changes (E)."
+  },
+  {
+    "id": 22,
+    "topic": "Benign Hemodynamic eGFR Dip on GDMT",
+    "stem": "A 65-year-old woman with non-ischemic HFrEF (LVEF 33%, NYHA Class II) returns for a 2-week safety lab check after initiating empagliflozin 10 mg daily and uptitrating sacubitril/valsartan from 24/26 mg to 49/51 mg twice daily. She feels clinically well with improved exertional tolerance, normal urine output, and no orthostatic lightheadedness.\n\nVitals & Labs: BP 112/68 mmHg | HR 66/min | Cr 1.38 mg/dL (up from 1.18 mg/dL 2 weeks ago) | eGFR 45 mL/min/1.73m² (down 16% from baseline 54) | K+ 4.5 mEq/L | BUN 24 mg/dL\n\nWhich of the following is the most appropriate next step?",
+    "options": [
+      "A. Permanently discontinue empagliflozin due to SGLT2i-induced acute tubular necrosis",
+      "B. Stop sacubitril/valsartan and switch back to hydralazine monotherapy",
+      "C. Reassure the patient, continue both empagliflozin and sacubitril/valsartan without dose reduction, and recheck a basic metabolic panel in 2-4 weeks",
+      "D. Admit for IV normal saline bolus to reverse prerenal azotemia",
+      "E. Hold both drugs until eGFR returns completely to 54 mL/min/1.73m²"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: EMPEROR-Reduced / DAPA-HF / PARADIGM-HF). Both SGLT2 inhibitors (via tubuloglomerular feedback and afferent arteriolar vasoconstriction) and RAASi/ARNIs (via efferent arteriolar vasodilation) predictably reduce intraglomerular hyperfiltration, causing an acute, reversible 10-20% dip in eGFR within the first 2-4 weeks. Across pivotal trials, an asymptomatic eGFR decline <30% (or Cr rise <30%) without hyperkalemia or oliguria is NOT true kidney injury and actually predicts long-term nephroprotection; continuing GDMT is mandatory. Why not others: Stopping SGLT2i or ARNI for a benign 16% eGFR dip (A, B, E) deprives the patient of CV mortality and chronic renal protection. IV saline boluses in HFrEF risk acute pulmonary edema (D)."
+  },
+  {
+    "id": 23,
+    "topic": "Worsening HFrEF & Vericiguat",
+    "stem": "A 70-year-old White man with chronic ischemic HFrEF (LVEF 29%, NYHA Class III) was hospitalized 6 weeks ago for acute decompensated heart failure requiring IV furosemide. He is now euvolemic and adherent to maximally tolerated sacubitril/valsartan 97/103 mg twice daily, metoprolol succinate 200 mg daily, spironolactone 25 mg daily, and empagliflozin 10 mg daily. He does not take any long-acting nitrates or PDE5 inhibitors.\n\nVitals & Labs: BP 114/68 mmHg | HR 63/min | ECG: Sinus rhythm, QRS 100 ms | Ferritin 210 ng/mL | TSAT 28% | NT-proBNP 2,850 pg/mL | eGFR 48 mL/min/1.73m² | K+ 4.4 mEq/L\n\nWhich of the following adjuncts has randomized trial evidence and a 2022 AHA/ACC guideline recommendation specifically for reducing CV death or HF hospitalization after a recent worsening HF event?",
+    "options": [
+      "A. Add ivabradine 5 mg twice daily",
+      "B. Add vericiguat 2.5 mg daily and titrate toward 10 mg daily",
+      "C. Implant a CRT-D device",
+      "D. Add sildenafil 20 mg three times daily",
+      "E. Add oral isosorbide mononitrate 60 mg daily"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: VICTORIA). Vericiguat is an oral soluble guanylate cyclase (sGC) stimulator carrying a Class 2b, LOE B-R recommendation in the 2022 AHA/ACC guidelines for selected high-risk HFrEF patients (LVEF <45%) with recent worsening HF (hospitalization within 6 months or outpatient IV diuretics within 3 months) already on optimal GDMT. In VICTORIA (NEJM 2020, n=5,050), vericiguat reduced CV death or HF hospitalization by 10% (HR 0.90, p=0.02; absolute risk reduction 4.2 events/100 patient-years due to high baseline risk). Note: Avoid concomitant PDE5 inhibitors or long-acting nitrates due to symptomatic hypotension risk. Why not others: Ivabradine requires resting HR >=70 bpm (his HR is 63) (A). CRT is Class 3: Harm with QRS 100 ms (C). Sildenafil (D) and standalone nitrates (E) lack mortality/HHF benefit in HFrEF."
+  },
+  {
+    "id": 24,
+    "topic": "Peripartum Cardiomyopathy (Pregnancy-Safe Regimen)",
+    "stem": "A 31-year-old woman (G2P1) at 32 weeks' gestation presents with 2 weeks of progressive orthopnea, paroxysmal nocturnal dyspnea, and bilateral lower-extremity edema. She has no prior history of cardiac disease or hypertension. Transthoracic echocardiogram reveals global LV hypokinesis with LVEF 32%, mild mitral regurgitation, and no LV thrombus. Fetal heart tracing is reassuring.\n\nVitals & Labs: BP 128/80 mmHg | HR 96/min | SpO2 95% on room air | Cr 0.7 mg/dL | K+ 4.1 mEq/L | NT-proBNP 1,840 pg/mL\n\nWhich of the following oral/IV pharmacologic regimens is SAFE and most appropriate during pregnancy?",
+    "options": [
+      "A. Hydralazine plus isosorbide dinitrate, a beta-1 selective beta-blocker (metoprolol succinate), and cautious loop diuretic (furosemide)",
+      "B. Sacubitril/valsartan, carvedilol, spironolactone, and dapagliflozin",
+      "C. Lisinopril, metoprolol succinate, and furosemide",
+      "D. Spironolactone, atenolol, and ivabradine",
+      "E. Empagliflozin monotherapy until delivery"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: 2022 AHA/ACC HF Guidelines / ESC Pregnancy CVD Guidelines). In peripartum cardiomyopathy (PPCM) diagnosed during pregnancy, ACE inhibitors, ARBs, ARNIs, MRAs (spironolactone/eplerenone), SGLT2 inhibitors, and ivabradine are CONTRAINDICATED due to fetal renal dysplasia, oligohydramnios, teratogenicity, or lack of safety data (B, C, D, E). Afterload reduction during pregnancy relies on hydralazine plus isosorbide dinitrate, paired with a beta-1 selective beta-blocker (metoprolol—preferred over atenolol, which is linked to fetal growth restriction) and loop diuretics for congestion. Note: Postpartum, enalapril/captopril and metoprolol are compatible with breastfeeding, and anticoagulation may be considered when LVEF <30-35% due to hypercoagulability."
+  },
+  {
+    "id": 25,
+    "topic": "Cardio-Oncology: HER2-Targeted Cardiotoxicity",
+    "stem": "A 54-year-old woman undergoing adjuvant trastuzumab therapy (cycle 5 of 17) for HER2-positive early-stage breast cancer develops new exertional dyspnea (NYHA Class II) and mild ankle edema. Baseline echocardiogram prior to therapy showed LVEF 62%. Repeat echocardiogram today demonstrates LVEF 38% with mild global hypokinesis and normal valves. ECG shows sinus tachycardia at 98/min without ischemic changes.\n\nVitals & Labs: BP 122/76 mmHg | HR 98/min | High-sensitivity troponin mildly elevated | eGFR 82 | K+ 4.2 mEq/L\n\nWhich of the following is the most appropriate management strategy?",
+    "options": [
+      "A. Continue trastuzumab on schedule without interruption and add furosemide alone",
+      "B. Permanently contraindicate all future HER2-targeted therapy because trastuzumab causes irreversible cumulative myocyte necrosis identical to doxorubicin",
+      "C. Administer IV dexrazoxane immediately to reverse trastuzumab toxicity",
+      "D. Temporarily hold trastuzumab, initiate guideline-directed HFrEF therapy (ACEi/ARB/ARNI, beta-blocker, MRA, SGLT2i), and collaborate with oncology for serial LVEF reassessment and potential safe rechallenge once LVEF recovers",
+      "E. Perform emergent coronary artery bypass grafting"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: 2022 ESC Cardio-Oncology / 2022 AHA/ACC HF Guidelines). Symptomatic cancer therapy-related cardiac dysfunction (CTRCD) with LVEF <40% during trastuzumab therapy requires temporarily interrupting trastuzumab and initiating foundational HFrEF GDMT (ACEi/ARB/ARNI + evidence-based beta-blocker + MRA + SGLT2i). Unlike anthracycline cardiotoxicity (dose-dependent, largely irreversible myocyte apoptosis), HER2-targeted (trastuzumab) dysfunction is usually non-dose-dependent and reversible—so multidisciplinary oncology/cardiology follow-up often permits safe rechallenge once LVEF recovers on cardioprotective GDMT (B). Continuing uninterrupted in symptomatic LVEF 38% risks severe HF (A), and dexrazoxane is an iron chelator specifically for anthracycline (not trastuzumab) cardioprotection (C)."
+  },
+  {
+    "id": 26,
+    "topic": "Obstructive Hypertrophic Cardiomyopathy (oHCM)",
+    "stem": "A 51-year-old man with obstructive hypertrophic cardiomyopathy (asymmetric septal thickness 21 mm, systolic anterior motion of the mitral valve, LVEF 68%) has persistent NYHA Class III exertional dyspnea and lightheadedness despite maximally tolerated metoprolol succinate 200 mg daily. He has no atrial fibrillation and wishes to explore medical options before considering surgical septal myectomy.\n\nVitals & Echo: BP 126/74 mmHg | HR 58/min | Resting LVOT gradient 52 mmHg; Valsalva LVOT gradient 84 mmHg | LVEF 68%\n\nWhich of the following additions is a Class 1 recommendation in the 2024 AHA/ACC HCM Guideline for symptomatic obstructive HCM refractory to beta-blockers?",
+    "options": [
+      "A. Add oral hydralazine 50 mg three times daily plus nifedipine to lower systemic vascular resistance",
+      "B. Add mavacamten (cardiac myosin inhibitor) with mandatory REMS serial echocardiographic LVEF monitoring",
+      "C. Add digoxin 0.25 mg daily to improve systolic emptying",
+      "D. Add sacubitril/valsartan 49/51 mg twice daily",
+      "E. Initiate aggressive high-dose furosemide 80 mg twice daily to eliminate LVOT obstruction"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: EXPLORER-HCM / VALOR-HCM / 2024 AHA/ACC HCM Guideline). In symptomatic obstructive HCM refractory to first-line non-vasodilating beta-blockers (or non-DHP CCBs like verapamil/diltiazem), the 2024 AHA/ACC HCM Guideline assigns a Class 1 recommendation to adding a cardiac myosin inhibitor (mavacamten, which slashed LVOT gradients, improved NYHA class/pVO2 in EXPLORER-HCM, and reduced septal reduction eligibility in VALOR-HCM), disopyramide, or septal reduction therapy. Because mavacamten reduces hypercontractility, FDA REMS requires serial TTEs (interrupt if LVEF <50%). Why not others: Arterial vasodilators (hydralazine, dihydropyridine CCBs, ACEi/ARB/ARNI; A, D), positive inotropes (digoxin; C), and aggressive preload depletion with high-dose diuretics (E) all WORSEN dynamic LVOT obstruction and are Class 3: Harm in oHCM."
+  },
+  {
+    "id": 27,
+    "topic": "Class 3 Harm Diabetes Medications in HFrEF",
+    "stem": "A 68-year-old man with chronic ischemic HFrEF (LVEF 32%, NYHA Class II) and type 2 diabetes mellitus presents to primary care for glycemic management. His current medications include sacubitril/valsartan 49/51 mg twice daily, carvedilol 12.5 mg twice daily, spironolactone 25 mg daily, empagliflozin 10 mg daily, and metformin 1000 mg twice daily.\n\nVitals & Labs: BP 118/72 mmHg | HR 66/min | BMI 29 kg/m² | HbA1c 8.1% | eGFR 58 mL/min/1.73m² | K+ 4.3 mEq/L\n\nWhich of the following antihyperglycemic agents carries an explicit AHA/ACC Class 3: Harm recommendation in HFrEF because randomized outcome trials demonstrated increased heart failure hospitalizations?",
+    "options": [
+      "A. Semaglutide (subcutaneous GLP-1 receptor agonist)",
+      "B. Metformin continuation",
+      "C. Insulin glargine",
+      "D. Saxagliptin (DPP-4 inhibitor)",
+      "E. Empagliflozin continuation"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: SAVOR-TIMI 53 / EXAMINE / 2022 AHA/ACC HF Guidelines). Among DPP-4 inhibitors, saxagliptin significantly increased heart failure hospitalizations by 27% vs placebo in SAVOR-TIMI 53 (3.5% vs 2.8%; HR 1.27, p=0.007), and alogliptin showed an unfavorable HF trend in EXAMINE—leading the 2022 AHA/ACC HF Guidelines to issue a Class 3: Harm recommendation against saxagliptin and alogliptin (as well as all thiazolidinediones like pioglitazone/rosiglitazone) in patients with established HF. Why not others: SGLT2 inhibitors (E) are Class 1 foundational HF therapy, metformin (B) is safe in stable HF with eGFR >=30, and basal insulin (C) or sitagliptin/GLP-1 RAs (A) do not carry the Class 3: Harm HHF signal seen with saxagliptin."
+  },
+  {
+    "id": 28,
+    "topic": "HFpEF Diagnostic Workup & Obesity Natriuretic Suppression",
+    "stem": "A 66-year-old woman with obesity (BMI 35.4 kg/m²), hypertension, and paroxysmal atrial fibrillation presents with 8 months of progressive exertional dyspnea. Pulmonary function tests, chest CT, hemoglobin, and nuclear stress perfusion imaging are completely normal. Resting transthoracic echocardiogram shows LVEF 62%, mild left atrial enlargement (LAVI 36 mL/m²), E/e' ratio 10, and estimated PASP 30 mmHg. Resting NT-proBNP is 92 pg/mL (normal <125 pg/mL). Her H2FPEF score is 7 (high probability).\n\nVitals & Labs: BP 136/80 mmHg | HR 72/min | SpO2 98% on room air | Cr 0.9 mg/dL\n\nWhich statement and next diagnostic step are MOST accurate?",
+    "options": [
+      "A. Normal resting NT-proBNP (92 pg/mL) definitively excludes HFpEF; reassure the patient with deconditioning alone",
+      "B. Order an endomyocardial biopsy to establish HFpEF",
+      "C. Recognize that obesity lowers natriuretic peptide levels in ~20-30% of HFpEF patients, and perform exercise right heart catheterization (or diastolic stress echocardiography) to unmask elevated exercise LV filling pressures (PCWP >=25 mmHg)",
+      "D. Start IV dobutamine infusion to test contractile reserve",
+      "E. Repeat resting NT-proBNP after a 1-liter normal saline bolus as the sole confirmatory test"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: 2022 AHA/ACC HF Guidelines / 2023 ACC HFpEF ECDP / H2FPEF). Roughly 20-30% of patients with invasively proven HFpEF—particularly those with obesity (which increases natriuretic peptide clearance and lowers wall stress via epicardial constraint)—have normal resting BNP/NT-proBNP and normal resting filling pressures (A). When clinical probability is intermediate-to-high (here H2FPEF = 7: obesity +2, AF +3, age >60 +1, >=2 HTN meds/HTN +1) but resting echo/BNP are equivocal, the diagnostic gold standard is invasive exercise right heart catheterization demonstrating elevated exercise pulmonary capillary wedge pressure (PCWP >=25 mmHg; resting >=15 mmHg), or noninvasive exercise diastolic stress echocardiography. Endomyocardial biopsy (B) and dobutamine (D) are not used to diagnose standard HFpEF."
+  },
+  {
+    "id": 29,
+    "topic": "Ischemic HFrEF Revascularization (STICHES vs. REVIVED-BCIS2)",
+    "stem": "A 63-year-old man with ischemic HFrEF (LVEF 28%, NYHA Class II, no angina) is clinically stable on 6 months of optimal quadruple GDMT (sacubitril/valsartan, carvedilol, spironolactone, empagliflozin) plus high-intensity statin and aspirin. Coronary angiography demonstrates severe 3-vessel coronary artery disease (proximal LAD, obtuse marginal, and RCA; no left main stenosis) amenable to either CABG or multivessel PCI. Cardiac MRI shows extensive viable myocardium across all three territories. His surgical risk (STS score) is low.\n\nVitals & Labs: BP 116/70 mmHg | HR 64/min | eGFR 72 | HbA1c 6.9%\n\nWhich revascularization recommendation BEST reflects current AHA/ACC guidelines and contemporary randomized trials?",
+    "options": [
+      "A. Recommend coronary artery bypass grafting (CABG) plus continued GDMT (Class 1 for survival benefit at long-term follow-up), rather than routine multivessel PCI",
+      "B. Recommend multivessel PCI over CABG because REVIVED-BCIS2 proved PCI reduces mortality by 30% in viable ischemic HFrEF",
+      "C. Perform revascularization only if he develops rest angina because CABG has no mortality benefit in ischemic HFrEF",
+      "D. Discontinue GDMT after CABG because revascularization cures ischemic cardiomyopathy",
+      "E. Defer all revascularization because cardiac MRI viability precludes surgical benefit"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: STICH / STICHES / REVIVED-BCIS2). In surgical candidates with ischemic HFrEF (LVEF <=35%) and multivessel CAD, CABG + optimal medical therapy carries a Class 1, LOE B-R recommendation to improve long-term survival based on the 10-year STICHES trial (NEJM 2016: 16% reduction in all-cause mortality, HR 0.84, p=0.02, and 21% reduction in CV death, HR 0.79). In sharp contrast, the landmark REVIVED-BCIS2 RCT (NEJM 2022, n=700) proved that multivessel PCI on top of optimal GDMT did NOT reduce all-cause death or HF hospitalization (HR 0.99, p=0.96) and did NOT improve LVEF—even in patients selected specifically for extensive myocardial viability (B). GDMT must always continue post-CABG (D)."
+  },
+  {
+    "id": 30,
+    "topic": "Inpatient ADHF: Continuing GDMT & Mild Creatinine Rise",
+    "stem": "A 67-year-old man with chronic HFrEF (LVEF 30%) taking sacubitril/valsartan 49/51 mg twice daily, carvedilol 12.5 mg twice daily, spironolactone 25 mg daily, and dapagliflozin 10 mg daily is admitted 'Warm and Wet' with 7 kg weight gain, orthopnea, JVP 14 cm H2O, and 3+ leg edema. After 48 hours of IV furosemide 80 mg twice daily, he has lost 3.2 kg, feels markedly less dyspneic, and remains normotensive with warm extremities, though JVP is still 10 cm H2O with 1+ ankle edema. Morning labs show a modest rise in serum creatinine.\n\nVitals & Labs: BP 116/72 mmHg | HR 70/min | Cr 1.5 mg/dL (up from 1.2 mg/dL on admission) | BUN 32 mg/dL | K+ 4.4 mEq/L | Lactate 1.1 mmol/L\n\nWhich of the following is the most appropriate inpatient management?",
+    "options": [
+      "A. Immediately hold carvedilol, sacubitril/valsartan, spironolactone, and dapagliflozin until discharge to protect kidney function",
+      "B. Continue all four chronic GDMT medications AND continue IV loop diuresis until complete clinical euvolemia is achieved, recognizing a mild Cr rise (+0.3 mg/dL) with brisk decongestion reflects hemoconcentration rather than true tubular injury",
+      "C. Stop IV furosemide immediately and give 1 liter of IV lactated Ringer's solution to reverse acute kidney injury",
+      "D. Switch IV furosemide to ultrafiltration immediately because ultrafiltration preserves renal function better than stepped pharmacologic diuresis",
+      "E. Discharge today with residual congestion to prevent further creatinine increase"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2022 AHA/ACC HF Guidelines / B-CONVINCED / DOSE / CARRESS-HF). Two high-yield inpatient principles govern this scenario: (1) Per AHA/ACC Class 1 guidelines and B-CONVINCED, chronic oral GDMT (especially beta-blockers and RAASi/SGLT2i) should be CONTINUED during ADHF hospitalization unless cardiogenic shock, symptomatic hypotension, or severe AKI/hyperkalemia occurs—stopping GDMT increases post-discharge mortality and lowers long-term prescription rates (A); and (2) a small transient Cr rise (+0.3 mg/dL) accompanied by active weight loss, clinical improvement, and persistent congestion reflects benign hemoconcentration/intraglomerular hemodynamic change, NOT tubular injury—stopping diuretics prematurely or discharging wet (C, E) drives far higher readmission and mortality. Ultrafiltration increased serum Cr and serious adverse events vs stepped loop diuretics in CARRESS-HF (D)."
+  }
+]
