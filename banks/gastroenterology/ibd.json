@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "topic": "Diagnosis & Initial Workup",
+    "stem": "A 29-year-old woman presents with 7 weeks of 5 bloody bowel movements daily, fecal urgency, and mild left lower quadrant cramping. Temperature is 37.1°C, heart rate is 78/min, and blood pressure is 118/72 mm Hg. Hemoglobin is 12.6 g/dL, CRP is 14 mg/L, and fecal calprotectin is 680 µg/g. She has no recent antibiotic use or travel. Which diagnostic step is MOST appropriate per the 2025 ACG guidelines?",
+    "options": [
+      "A. Obtain serum pANCA and ASCA antibody panel to establish ulcerative colitis before endoscopy",
+      "B. Perform stool testing for Clostridioides difficile and enteric pathogens, followed by ileocolonoscopy with segmental biopsies of affected and unaffected mucosa",
+      "C. Start empiric oral mesalamine 4.8 g/day and defer colonoscopy unless symptoms persist at 8 weeks",
+      "D. Order MR enterography as the primary test to confirm ulcerative colitis and establish colonic extent",
+      "E. Perform flexible sigmoidoscopy without biopsy to minimize perforation risk in suspected ulcerative colitis"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Per the 2025 ACG UC Guideline (PMID: 40701556), all patients with suspected IBD require stool testing to exclude C. difficile (strong recommendation) and enteric pathogens, plus ileocolonoscopy with segmental biopsies of both inflamed and macroscopically normal mucosa to confirm chronic architectural changes and map disease extent. ACG strongly recommends AGAINST serologic antibody panels (pANCA/ASCA) for UC diagnosis or prognosis (A). Empiric treatment without histologic confirmation delays accurate diagnosis (C), MRE does not replace endoscopy for UC diagnosis (D), and biopsies are essential to confirm chronicity and rule out mimics (E)."
+  },
+  {
+    "id": 2,
+    "topic": "Ulcerative Proctitis (E1)",
+    "stem": "A 34-year-old man is newly diagnosed with mild-to-moderate ulcerative proctitis (continuous erythema, friability, and shallow erosions limited to the distal 14 cm of the rectum; Mayo Endoscopic Score 2). Stool C. difficile PCR is negative. He prefers the most effective initial therapy. Which regimen is MOST appropriate?",
+    "options": [
+      "A. Oral mesalamine 2.4 g daily as monotherapy",
+      "B. Rectal mesalamine suppository 1 g nightly",
+      "C. Rectal hydrocortisone foam nightly as first-line induction",
+      "D. Oral prednisone 40 mg daily with an 8-week taper",
+      "E. Oral azathioprine 2 mg/kg daily"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. In mild-to-moderate ulcerative proctitis (E1, <=18 cm from the anal verge), rectal 5-ASA suppositories at 1 g/day are the first-line strong recommendation for both induction and maintenance (ACG 2025 UC Guideline, PMID: 40701556). Topical 5-ASA delivers superior mucosal drug concentrations and higher remission rates than oral 5-ASA monotherapy (A) or topical corticosteroids (C). Systemic steroids (D) are unnecessary for mild-to-moderate proctitis, and thiopurines (E) are ineffective for induction of remission."
+  },
+  {
+    "id": 3,
+    "topic": "Mild-to-Moderate Left-Sided UC Escalation",
+    "stem": "A 42-year-old woman with left-sided ulcerative colitis (E2) has persistent 4–5 bloody stools daily and urgency despite 6 weeks of adherent therapy with oral delayed-release mesalamine 4.8 g daily plus mesalamine 4 g nightly enemas. Stool C. difficile and enteric PCR panel are negative. She has no fever, tachycardia, or anemia (Hb 12.9 g/dL, albumin 4.1 g/dL). Which is the MOST appropriate next step in management?",
+    "options": [
+      "A. Switch from delayed-release mesalamine to oral balsalazide at an equivalent 5-ASA dose",
+      "B. Add oral budesonide MMX 9 mg daily for 8 weeks",
+      "C. Initiate subcutaneous methotrexate 25 mg weekly as monotherapy",
+      "D. Increase oral mesalamine to 7.2 g daily in divided doses",
+      "E. Add oral ciprofloxacin and metronidazole for 14 days"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. In patients with mild-to-moderate UC who fail appropriately dosed oral plus rectal 5-ASA, ACG 2025 recommends adding colonic-release oral budesonide MMX 9 mg/day (supported by CORE I, PMID: 22892337) to induce remission with minimal systemic corticosteroid toxicity before escalating to systemic steroids or advanced therapy. Switching between different oral 5-ASA formulations after adequate-dose failure is NOT recommended (A), exceeding 4.8 g/day oral 5-ASA lacks proven benefit (D), methotrexate failed to beat placebo in METEOR (PMID: 26632520) and MERIT-UC (PMID: 29964043) (C), and routine antibiotics are ineffective in uncomplicated UC flares (E)."
+  },
+  {
+    "id": 4,
+    "topic": "Moderate-to-Severe Bio-Naive UC & 5-ASA De-Escalation",
+    "stem": "A 56-year-old biologic-naive man with moderate-to-severe extensive ulcerative colitis (Mayo Endoscopic Score 3) failed high-dose 5-ASA and required two courses of oral prednisone in the past 6 months. He has a history of recurrent cellulitis and asks about an outpatient biologic with strong head-to-head efficacy in UC and a favorable systemic infection profile. Which option aligns BEST with the 2024 AGA Living Guideline and pivotal head-to-head data?",
+    "options": [
+      "A. Start subcutaneous methotrexate 25 mg weekly to maintain steroid-free remission",
+      "B. Start adalimumab monotherapy because it outperformed vedolizumab in a head-to-head UC trial",
+      "C. Start vedolizumab (a higher-efficacy bio-naive option that beat adalimumab in VARSITY) and plan to discontinue oral 5-ASA once remission is achieved",
+      "D. Start oral azathioprine monotherapy to induce rapid endoscopic remission",
+      "E. Continue prednisone 15 mg daily indefinitely because systemic steroids carry lower infection risk than biologics"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C. In biologic-naive moderate-to-severe UC, the 2024 AGA Living Guideline (PMID: 39572132) places vedolizumab in the higher-efficacy tier over adalimumab based on the head-to-head VARSITY RCT (PMID: 31553834; week-52 remission 31.3% vs 22.5%, P=0.006), and its gut-selective mechanism offers an advantageous systemic safety profile. Furthermore, AGA 2024 suggests stopping concomitant 5-ASA once remission is achieved on advanced therapy. Methotrexate is ineffective for UC maintenance (MERIT-UC, A), adalimumab was inferior to vedolizumab in VARSITY (B), thiopurines do not induce remission (D), and chronic steroids increase serious infection and mortality risk (E)."
+  },
+  {
+    "id": 5,
+    "topic": "Biologic-Exposed UC & Mechanistic Switching",
+    "stem": "A 38-year-old man with extensive ulcerative colitis initially responded to infliximab 5 mg/kg IV every 8 weeks plus azathioprine, but developed recurrent bloody diarrhea (6 stools/day) and fecal calprotectin of 1,140 µg/g after 14 months. Colonoscopy confirms Mayo Endoscopic Score 3 pancolitis; stool C. difficile and CMV biopsies are negative. Reactive therapeutic drug monitoring shows an infliximab trough level of 13.8 µg/mL with undetectable anti-infliximab antibodies. He is a nonsmoker with no cardiovascular risk factors and received 2 doses of recombinant zoster vaccine last year. Which is the MOST appropriate next therapy?",
+    "options": [
+      "A. Switch within class to adalimumab 160/80 mg loading followed by 40 mg every 2 weeks",
+      "B. Escalate infliximab to 10 mg/kg every 4 weeks",
+      "C. Switch out of class to a higher-efficacy TNF-experienced option such as upadacitinib or a selective IL-23 p19 inhibitor (e.g., risankizumab or guselkumab)",
+      "D. Stop infliximab and restart oral mesalamine 4.8 g/day plus azathioprine",
+      "E. Add oral budesonide MMX 9 mg daily for indefinite maintenance"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C. Active endoscopic inflammation in the setting of a high therapeutic infliximab trough level (>10 µg/mL) and absent anti-drug antibodies represents pharmacodynamic (mechanistic) failure of anti-TNF therapy. Neither dose escalation (B) nor switching within the anti-TNF class to adalimumab (A) is likely to succeed. Per the 2024 AGA Living Guideline (PMID: 39572132) and 2025 ACG UC Guideline (PMID: 40701556), switching out of class to a higher-efficacy agent for TNF-exposed UC—such as upadacitinib (U-ACHIEVE/U-ACCOMPLISH, PMID: 35644166), tofacitinib, ustekinumab, or selective IL-23 p19 inhibitors (risankizumab, guselkumab, mirikizumab)—is preferred. 5-ASA/AZA (D) and chronic budesonide MMX (E) are inappropriate."
+  },
+  {
+    "id": 6,
+    "topic": "Hospitalized Acute Severe Ulcerative Colitis (ASUC)",
+    "stem": "A 26-year-old man with pancolitis is hospitalized with 11 bloody bowel movements per day, abdominal tenderness, temperature 38.4°C, heart rate 112/min, hemoglobin 9.6 g/dL, albumin 2.8 g/dL, and CRP 92 mg/L. Abdominal radiograph shows colonic wall thickening without dilatation (transverse colon 4.2 cm) or free air. Stool C. difficile PCR has been sent. Which inpatient order set is MOST appropriate on Day 1?",
+    "options": [
+      "A. IV methylprednisolone 60 mg/day, prophylactic subcutaneous enoxaparin, unprepped flexible sigmoidoscopy with CMV biopsies within 24–72 hours, and early surgical consultation",
+      "B. Hold IV corticosteroids until stool C. difficile and bacterial cultures finalize in 48 hours; withhold DVT prophylaxis due to active hematochezia",
+      "C. IV methylprednisolone 60 mg/day, empiric IV piperacillin-tazobactam, NPO status with total parenteral nutrition (TPN) for bowel rest, and sequential compression devices only",
+      "D. Full bowel preparation with polyethylene glycol for complete ileocolonoscopy tomorrow morning, IV hydrocortisone, and morphine PCA for abdominal cramps",
+      "E. Oral prednisone 40 mg daily, oral mesalamine 4.8 g daily, and loperamide 4 mg after each loose stool"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A. This patient meets Truelove & Witts criteria for Acute Severe Ulcerative Colitis (ASUC). Per ACG 2025 (PMID: 40701556), the mandatory inpatient bundle includes immediate IV corticosteroids (methylprednisolone 60 mg/day or hydrocortisone 100 mg q6–8h—do not delay awaiting stool results in established UC), pharmacologic VTE prophylaxis (LMWH/UFH is strongly recommended despite rectal bleeding unless life-threatening hemorrhage), unprepped flexible sigmoidoscopy within 24–72h for CMV immunohistochemistry/PCR biopsies, and early surgical comanagement. Routine empiric antibiotics and TPN for bowel rest are strongly recommended AGAINST (C), full colonoscopy prep and opioids risk toxic megacolon/perforation (D), and loperamide/oral outpatient therapy are dangerous in ASUC (E)."
+  },
+  {
+    "id": 7,
+    "topic": "Steroid-Refractory ASUC Rescue Therapy",
+    "stem": "The 26-year-old man with hospitalized ASUC from the prior scenario has received 72 hours of IV methylprednisolone 60 mg/day. Stool C. difficile PCR and flexible sigmoidoscopy CMV biopsies are negative (UCEIS 7). On Day 3, he continues to pass 9 bloody stools/day with a CRP of 64 mg/L and albumin 2.7 g/dL. He is afebrile without peritoneal signs or colonic dilatation. He is biologic-naive. Which is the MOST appropriate next management step?",
+    "options": [
+      "A. Continue IV methylprednisolone alone for 10 full days before declaring steroid failure",
+      "B. Initiate rescue therapy with standard-dose infliximab 5 mg/kg IV (or IV cyclosporine 2 mg/kg/day)",
+      "C. Initiate mandatory upfront high-dose infliximab 10 mg/kg IV because RCTs proved it cuts 3-month colectomy rates in half",
+      "D. Start subcutaneous vedolizumab monotherapy as rapid inpatient rescue",
+      "E. Perform immediate total proctocolectomy with IPAA today"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. On Day 3 of IV steroids, >8 stools/day (or 3–8 stools/day with CRP >45 mg/L) meets Oxford criteria predicting ~85% colectomy risk without rescue therapy. ACG 2025 recommends rescue therapy with infliximab or IV cyclosporine (which showed equivalent efficacy in CYSIF [PMID: 23063316] and CONSTRUCT [PMID: 27595142]). Importantly, the PREDICT-UC RCT (PMID: 39236736) demonstrated that routine upfront 10 mg/kg or accelerated infliximab dosing did NOT outperform initial 5 mg/kg dosing (C). Extending IV steroids beyond 5–7 days increases infection and surgical morbidity (A), vedolizumab is too slow for acute ASUC rescue (D), and emergent 1-stage IPAA is contraindicated in acute sick patients (when surgery is needed, subtotal colectomy with end ileostomy is performed) (E)."
+  },
+  {
+    "id": 8,
+    "topic": "Mild-to-Moderate Ileocecal Crohn's Disease",
+    "stem": "A 45-year-old nonsmoking woman presents with 4 months of intermittent right lower quadrant discomfort and 3 non-bloody loose stools daily. She has no weight loss, fever, or perianal symptoms. Ileocolonoscopy shows mild patchy aphthous ulcerations limited to the distal 10 cm of the terminal ileum; colon is normal. MR enterography confirms mild mucosal enhancement in the distal 10 cm of ileum without stricturing, prestenotic dilatation, or fistulas. Which initial therapy is MOST appropriate per the 2025 ACG Crohn's Disease Guideline?",
+    "options": [
+      "A. Oral delayed-release mesalamine 4.8 g daily",
+      "B. Controlled ileal-release oral budesonide 9 mg daily for 8–12 weeks",
+      "C. Oral azathioprine 2.5 mg/kg daily as monotherapy for rapid induction",
+      "D. Oral prednisone 40 mg daily followed by long-term budesonide 6 mg daily indefinitely",
+      "E. Oral ciprofloxacin 500 mg twice daily for 8 weeks"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. For low-risk, mild-to-moderate luminal Crohn's disease limited to the ileum and/or right colon, controlled ileal-release oral budesonide 9 mg daily for 8–12 weeks is first-line induction therapy (Greenberg NEJM RCT, PMID: 8078529; ACG 2025 CD Guideline, PMID: 40701562). ACG 2025 strongly recommends AGAINST oral 5-ASA/mesalamine for induction or maintenance of Crohn's disease due to lack of superiority over placebo (A). Thiopurines do not induce remission (C), budesonide should not be used for chronic long-term maintenance beyond ~4 months in CD (D), and antibiotics are not indicated for uncomplicated luminal CD (E)."
+  },
+  {
+    "id": 9,
+    "topic": "Early Top-Down Therapy in High-Risk Luminal CD",
+    "stem": "A 23-year-old man who smokes 1 pack/day is newly diagnosed with Crohn's disease after 5 months of abdominal pain, watery diarrhea, and 10-kg weight loss. Ileocolonoscopy shows deep longitudinal ulcerations across the terminal ileum, cecum, and transverse colon (SES-CD 18). MRE shows 35 cm of active ileal inflammation without abscess. CRP is 46 mg/L and fecal calprotectin is 1,350 µg/g. Which management strategy is MOST strongly supported by the 2025 ACG / AGA guidelines and recent RCT evidence?",
+    "options": [
+      "A. Start oral budesonide 9 mg daily and step up to biologics only if two steroid courses fail",
+      "B. Start oral mesalamine 4 g daily plus smoking cessation and reassess in 6 months",
+      "C. Initiate early top-down advanced therapy (e.g., infliximab plus azathioprine) along with aggressive smoking cessation",
+      "D. Start oral azathioprine monotherapy and add biologics only if stricturing develops",
+      "E. Recommend an exclusive low-FODMAP diet as standalone disease-modifying therapy"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C. This patient has multiple high-risk features for disabling progressive CD (age <30, active tobacco use, extensive ileocolonic disease, deep ulcerations, weight loss). Both the 2025 ACG CD Guideline (PMID: 40701562) and December 2025 AGA Living Guideline (PMID: 41274746) recommend early introduction of advanced therapy rather than prolonged step-up. In the landmark PROFILE RCT (PMID: 38402895), top-down infliximab + immunomodulator achieved 79% 48-week steroid- and surgery-free remission vs 15% with accelerated step-up (P<0.0001) and reduced abdominal surgery 10-fold, building on SONIC (PMID: 20393175). Smoking cessation is mandatory. Prolonged step-up (A, D), 5-ASA (B), and low-FODMAP diets (E—symptom aid only, not anti-inflammatory) are inadequate."
+  },
+  {
+    "id": 10,
+    "topic": "Biologic-Exposed Crohn's Disease & IL-23 p19 Positioning",
+    "stem": "A 36-year-old woman with moderate-to-severe ileocolonic Crohn's disease developed secondary loss of response to adalimumab despite a therapeutic trough concentration of 12.4 µg/mL and no anti-drug antibodies. Repeat colonoscopy confirms deep ileal and colonic ulcerations (SES-CD 14). Based on head-to-head RCT data and the 2025 ACG / AGA Crohn's guidelines, which agent offers the strongest evidence for achieving endoscopic remission in anti-TNF-failed Crohn's disease?",
+    "options": [
+      "A. Risankizumab (selective anti-IL-23 p19)",
+      "B. Certolizumab pegol",
+      "C. Vedolizumab",
+      "D. Oral methotrexate 15 mg weekly",
+      "E. Sulfasalazine 4 g daily"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A. In anti-TNF-experienced Crohn's disease, the Dec 2025 AGA Living Guideline (PMID: 41274746) places risankizumab, guselkumab, and upadacitinib in the HIGHER-efficacy tier, above intermediate-efficacy agents (ustekinumab, mirikizumab) and lower-efficacy agents (vedolizumab [C], certolizumab pegol [B]). In the head-to-head SEQUENCE RCT (PMID: 39018531) of TNF-failed CD, risankizumab was superior to ustekinumab for week-48 endoscopic remission (31.8% vs 16.2%; P<0.001). Oral methotrexate (D) has poor bioavailability and is avoided in favor of SC/IM MTX only for maintenance in select cases, and sulfasalazine (E) is ineffective for moderate-to-severe ileocolonic CD."
+  },
+  {
+    "id": 11,
+    "topic": "Perianal Fistulizing Crohn's Disease",
+    "stem": "A 31-year-old man with colonic Crohn's disease presents with 5 days of severe perianal pain, purulent drainage, and fever to 38.3°C. Pelvic MRI demonstrates a 3.2-cm intersphincteric perianal abscess with a complex transsphincteric fistula tract and mild rectal inflammation. He is currently not on biologic therapy. Which initial management sequence is MOST appropriate?",
+    "options": [
+      "A. Start high-dose oral prednisone 60 mg daily and infliximab immediately without surgical intervention",
+      "B. Perform examination under anesthesia (EUA) with abscess incision/drainage and non-cutting loose seton placement plus antibiotics, followed by infliximab initiation",
+      "C. Perform immediate fistulotomy and primary mucosal closure without medical therapy",
+      "D. Administer local injection of allogeneic adipose-derived mesenchymal stem cells (darvadstrocel) as first-line monotherapy",
+      "E. Treat with a 6-week course of oral mesalamine plus ciprofloxacin alone"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Complex perianal fistulizing CD with an abscess requires prompt multidisciplinary control of sepsis BEFORE initiating or escalating biologic therapy: EUA with incision and drainage of the abscess, placement of a non-cutting loose seton to maintain drainage, and short-course antibiotics (ciprofloxacin/metronidazole), followed by anti-TNF therapy—specifically infliximab (strongest RCT evidence per ACCENT II, PMID: 14985485; ideally with thiopurine and targeting higher trough levels >=10 µg/mL). Starting steroids/biologics over an undrained abscess risks severe pelvic sepsis (A), fistulotomy in transsphincteric tracts risks fecal incontinence (C), darvadstrocel failed its confirmatory phase 3 ADMIRE-CD II trial in 2026 (PMID: 41790076) (D), and 5-ASA is ineffective in CD (E)."
+  },
+  {
+    "id": 12,
+    "topic": "Postoperative Crohn's Disease Management",
+    "stem": "A 39-year-old man undergoes his second ileocecal resection for penetrating (fistulizing) ileal Crohn's disease complicated by an enteroenteric fistula. He continues to smoke half a pack of cigarettes daily. His postoperative recovery is uncomplicated. Which postoperative strategy is MOST appropriate per the 2025 ACG CD Guideline and landmark RCTs?",
+    "options": [
+      "A. Start oral mesalamine 4 g daily and defer colonoscopy unless clinical diarrhea recurs",
+      "B. Observe off medications for 2 years because surgical resection is curative",
+      "C. Initiate smoking cessation, start early postoperative biologic prophylaxis (anti-TNF or vedolizumab) within 4 weeks, and perform ileocolonoscopy at 6 months",
+      "D. Start oral budesonide 9 mg daily indefinitely for postoperative recurrence prevention",
+      "E. Check serum ASCA titers at 6 months instead of performing ileocolonoscopy"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C. This patient is at very HIGH risk of postoperative CD recurrence (prior resection, penetrating/B3 phenotype, active tobacco use). Guidelines recommend aggressive smoking cessation, early postoperative biologic prophylaxis within 4 weeks—with anti-TNF (infliximab/adalimumab; PREVENT, PMID: 26946343) or vedolizumab (newly supported by the positive double-blind REPREVIO RCT, PMID: 39571587, showing 23.3% vs 62.2% severe endoscopic recurrence at 26 weeks)—and mandatory ileocolonoscopy at 6 months (POCER, PMID: 25542620) to grade the modified Rutgeerts score and escalate therapy for >=i2b disease. Oral 5-ASA (A), observation alone (B), chronic budesonide (D), and serologies (E) do not prevent postoperative CD recurrence."
+  },
+  {
+    "id": 13,
+    "topic": "Fibrostenotic Stricture in Crohn's Disease",
+    "stem": "A 48-year-old woman with ileocolonic Crohn's disease (prior ileocecal resection 7 years ago, maintained in clinical remission on ustekinumab) develops postprandial colicky abdominal pain and nausea without fever or weight loss. CRP is 2.1 mg/L and fecal calprotectin is 65 µg/g. MR enterography reveals a single 3-cm, non-angulated anastomotic stricture with proximal prestenotic bowel dilatation (3.6 cm), minimal mural hyperenhancement, and no abscess or fistula. Colonoscopy reaches the stricture and confirms benign mucosa without deep ulceration. What is the MOST appropriate next intervention?",
+    "options": [
+      "A. Switch ustekinumab to upadacitinib to dissolve the fibrotic stricture",
+      "B. Perform endoscopic through-the-scope (TTS) balloon dilation of the anastomotic stricture",
+      "C. Start IV methylprednisolone 60 mg daily for 7 days",
+      "D. Perform immediate extensive small-bowel resection without attempting endoscopic therapy",
+      "E. Insert a permanent self-expanding metal stent across the anastomosis"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Low inflammatory biomarkers (normal CRP/FC), minimal MRE enhancement, and absence of deep ulceration indicate a predominantly fibrostenotic anastomotic stricture. For short (<=4–5 cm), non-angulated, reachable strictures without adjacent abscess, fistula, or malignancy, endoscopic balloon dilation is the preferred bowel-sparing first-line intervention (ACG 2025 CD Guideline, PMID: 40701562). Escalating immunosuppression (A) or steroids (C) does not reverse established fibrosis, surgery (D) is reserved for long (>5 cm), complex, or dilation-refractory strictures, and permanent metal stents (E) carry high migration/perforation risk in benign IBD strictures."
+  },
+  {
+    "id": 14,
+    "topic": "Treat-to-Target & Biomarker Monitoring (STRIDE-II)",
+    "stem": "A 33-year-old woman with ileocolonic Crohn's disease started adalimumab 40 mg every 2 weeks 6 months ago. At clinic follow-up, she reports feeling completely well with 1–2 formed stools daily and no abdominal pain. However, routine labs reveal CRP of 18 mg/L (normal <5 mg/L) and fecal calprotectin of 590 µg/g (baseline 740 µg/g). Stool C. difficile and enteric pathogens are negative. What is the MOST appropriate next step?",
+    "options": [
+      "A. Reassure the patient and make no changes because symptomatic remission is the sole target in Crohn's disease",
+      "B. Discontinue adalimumab now that clinical symptoms have resolved",
+      "C. Perform endoscopic/objective reassessment (and adalimumab therapeutic drug monitoring) to evaluate persistent inflammation and optimize therapy",
+      "D. Add oral mesalamine 4.8 g daily to normalize fecal calprotectin",
+      "E. Repeat fecal calprotectin in 12 months without further workup"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C. Under STRIDE-II (PMID: 33359090), the AGA Biomarker Guideline for CD (PMID: 37981354), and the CALM RCT (PMID: 29096949), clinical symptoms correlate poorly with mucosal healing in Crohn's disease. Persistently elevated CRP and fecal calprotectin (>=250 µg/g) despite asymptomatic status strongly predict active endoscopic inflammation and future flares/complications. Objective confirmation via endoscopy (and reactive TDM to guide dose optimization vs switching) is warranted rather than ignoring the biomarkers (A, E), stopping therapy (B), or adding ineffective 5-ASA (D)."
+  },
+  {
+    "id": 15,
+    "topic": "Chronic Antibiotic-Refractory Pouchitis (CARP)",
+    "stem": "A 41-year-old man underwent restorative proctocolectomy with ileal pouch-anal anastomosis (IPAA) 5 years ago for medically refractory ulcerative colitis. Over the past 10 months, he developed persistent increased stool frequency (10–12/day), pelvic cramping, and urgency that initially improved with ciprofloxacin but now fails to respond to 4 weeks of ciprofloxacin plus metronidazole. Stool C. difficile is negative. Pouchoscopy shows diffuse pouch body erythema, friability, and ulcerations with a normal rectal cuff and normal pre-pouch ileum; biopsies are negative for CMV. Which therapy has the STRONGEST randomized controlled trial evidence per the 2024 AGA Pouchitis Guideline?",
+    "options": [
+      "A. High-potency 8-strain probiotic (De Simone formulation) monotherapy to induce remission",
+      "B. Intravenous vedolizumab",
+      "C. Oral mesalamine 4.8 g daily",
+      "D. Permanent pouch excision immediately without trying medical therapy",
+      "E. Long-term oral metronidazole 1,500 mg daily indefinitely"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. This patient has Chronic Antibiotic-Refractory Pouchitis (CARP) after excluding secondary causes (C. difficile, CMV, ischemia) and cuffitis/CLDP. Per the 2024 AGA Pouchitis Guideline (PMID: 38128971), advanced immunosuppressive therapy is recommended for CARP, and vedolizumab holds the strongest RCT evidence based on the phase 4 EARNEST trial (NEJM 2023, PMID: 36988594), where vedolizumab achieved 31% week-14 mPDAI remission vs 10% placebo (P=0.01). Probiotics are conditionally used only for secondary prevention of recurrent pouchitis—not acute/refractory induction (A), oral 5-ASA lacks efficacy for pouchitis (C), pouch excision is a last resort (D), and prolonged high-dose metronidazole risks irreversible peripheral neuropathy (E)."
+  },
+  {
+    "id": 16,
+    "topic": "Microscopic Colitis Diagnosis & Management",
+    "stem": "A 66-year-old woman presents with 4 months of 6–8 watery, non-bloody bowel movements daily, including nocturnal diarrhea and urgency. She takes omeprazole for mild dyspepsia, ibuprofen intermittently for knee osteoarthritis, and sertraline. Hemoglobin, CRP, celiac serologies, and stool infectious panels are normal. Full colonoscopy demonstrates entirely normal colonic mucosa throughout, but random biopsies of the right and left colon reveal a thickened subepithelial collagen band (>15 µm) and lamina propria lymphocytic infiltrate. Which management plan is MOST appropriate?",
+    "options": [
+      "A. Oral delayed-release mesalamine 3 g daily for 8 weeks",
+      "B. Discontinue NSAIDs and review/de-escalate PPI/SSRI where feasible, and initiate oral ileal-release budesonide 9 mg daily for 6–8 weeks",
+      "C. Start oral prednisone 40 mg daily for 12 weeks",
+      "D. Start infliximab 5 mg/kg IV every 8 weeks as first-line induction",
+      "E. Reassure the patient with a diagnosis of IBS-D because gross colonoscopy was normal"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. The clinical picture and histology confirm collagenous colitis (a subtype of microscopic colitis). Per UEG/EMCG guidelines (PMID: 33619914), management starts with eliminating culprit medications where feasible (NSAIDs, PPIs, SSRIs) and initiating oral ileal-release budesonide 9 mg/day for 6–8 weeks (~80% remission; maintain at lowest effective dose 3–6 mg/d if relapse occurs). Crucially, oral mesalamine failed to beat placebo and was significantly inferior to budesonide in a landmark RCT (PMID: 24440672) and is strongly recommended AGAINST (A). Systemic prednisone is less effective and more toxic (C), biologics are reserved for severe budesonide-refractory disease (D), and normal gross mucosa does not exclude microscopic colitis (E)."
+  },
+  {
+    "id": 17,
+    "topic": "Extraintestinal Manifestations: Axial SpA & Pyoderma Gangrenosum",
+    "stem": "A 35-year-old man with moderate-to-severe ileocolonic Crohn's disease also has progressive inflammatory low back pain with 90 minutes of morning stiffness that improves with exercise. Pelvic MRI demonstrates active bilateral sacroiliitis (axial spondyloarthritis), and physical exam reveals a painful 3-cm violaceous undermined ulcer on his anterior shin consistent with pyoderma gangrenosum. Which biologic/targeted therapy choice is MOST appropriate to control both his luminal Crohn's disease and these extraintestinal manifestations?",
+    "options": [
+      "A. Vedolizumab monotherapy plus surgical debridement of the shin ulcer",
+      "B. Infliximab (or adalimumab) plus systemic corticosteroids/wound care, avoiding surgical debridement of the ulcer",
+      "C. Risankizumab monotherapy because selective IL-23 p19 blockade is first-line for axial spondyloarthritis",
+      "D. Scheduled high-dose oral naproxen 500 mg twice daily plus oral mesalamine",
+      "E. Oral ozanimod monotherapy"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Both axial spondyloarthritis (ankylosing spondylitis) and pyoderma gangrenosum generally run a course independent of luminal IBD activity. Per the 2024 ECCO EIM Guidelines (PMID: 37351850), anti-TNF therapy (infliximab or adalimumab) or JAK1 inhibitors (upadacitinib) are preferred because they effectively treat luminal CD, axial SpA, and pyoderma gangrenosum. Surgical debridement of pyoderma gangrenosum MUST be avoided due to pathergy (worsening ulceration after trauma) (A). Gut-selective vedolizumab (A) and selective IL-23 p19 inhibitors (C—failed axial SpA trials) do NOT control axial spondyloarthritis; chronic NSAIDs risk IBD flares (D); and ozanimod is not approved for CD or axial SpA (E)."
+  },
+  {
+    "id": 18,
+    "topic": "Primary Sclerosing Cholangitis (PSC) & Dysplasia Surveillance",
+    "stem": "A 44-year-old man with a 2-year history of mild extensive ulcerative colitis (well controlled on oral mesalamine 2.4 g/day) is found on routine labs to have an elevated alkaline phosphatase of 340 U/L. MRCP reveals multifocal stricturing and beading of the intrahepatic and extrahepatic bile ducts diagnostic of primary sclerosing cholangitis (PSC). He asks when he should undergo his next colonoscopy for colorectal cancer screening. What is the MOST appropriate recommendation?",
+    "options": [
+      "A. Begin surveillance colonoscopy 8 years after his initial UC diagnosis, then every 3 years",
+      "B. Begin annual high-definition surveillance colonoscopy with chromoendoscopy immediately upon PSC diagnosis",
+      "C. Perform stool multitarget DNA (Cologuard) testing annually instead of colonoscopy",
+      "D. Defer surveillance colonoscopy indefinitely because his UC is in clinical remission on 5-ASA",
+      "E. Recommend prophylactic total proctocolectomy immediately because PSC is present"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. PSC confers a markedly elevated (~4- to 5-fold higher) lifetime risk of colorectal cancer in IBD patients, often with subclinical pancolitis and right-sided predominance. Both ACG 2025 (PMID: 40701556 / 40701559) and AGA Dysplasia Surveillance guidance (PMID: 34416977) mandate starting ANNUAL high-definition colonoscopy with virtual (NBI/i-SCAN) or dye-spray chromoendoscopy IMMEDIATELY at the time of PSC diagnosis—never waiting 8 years (A, D). Non-invasive stool CRC tests are NOT validated for IBD dysplasia surveillance (C), and prophylactic colectomy is not indicated without unresectable dysplasia or cancer (E)."
+  },
+  {
+    "id": 19,
+    "topic": "2025 ACG Preventive Care: Adult IBD Vaccinations",
+    "stem": "A 32-year-old woman with moderate-to-severe ulcerative colitis is scheduled to start upadacitinib 45 mg daily next week after failing infliximab. She received routine childhood vaccinations (including 2 doses of MMR and varicella) and had a Tdap booster 3 years ago, but has never received pneumococcal, herpes zoster, or this season's influenza vaccine. Which vaccination recommendation aligns BEST with the 2025 ACG Preventive Care Guideline Update?",
+    "options": [
+      "A. Delay upadacitinib for 6 months until all vaccine series are completed; withhold recombinant zoster vaccine (RZV) because she is under age 50",
+      "B. Administer inactivated influenza, PCV20 (or PCV21), and the 2-dose recombinant zoster vaccine (RZV) now (or during therapy without delaying urgent IBD treatment); avoid live vaccines",
+      "C. Administer live-attenuated intranasal influenza vaccine and live-attenuated zoster vaccine before starting upadacitinib",
+      "D. Check serum MMR and varicella IgG titers first and delay JAKi therapy until titers confirm seropositivity",
+      "E. Hold all vaccines while on JAK inhibitors because non-live vaccines trigger UC flares"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Per the 2025 ACG Preventive Care Guideline Update (PMID: 40701559; DOI: 10.14309/ajg.0000000000003541): (1) Recombinant zoster vaccine (RZV, 2 doses) is recommended for ALL IBD adults >=50 AND adults >=19 years on or starting immunosuppression—especially JAK inhibitors, which carry the highest herpes zoster reactivation risk; (2) PCV20 or PCV21 is recommended for adults 19–49 on immune-modifying therapy (and all adults >=50); (3) Annual inactivated influenza vaccine is safe and recommended; and (4) Urgent IBD therapy should NEVER be delayed solely to finish non-live vaccinations. Live vaccines are contraindicated on immunosuppression (C), routine MMR/VZV serologies are discouraged when 2-dose vaccination is documented due to false negatives (D), and non-live vaccines do not trigger IBD flares (E)."
+  },
+  {
+    "id": 20,
+    "topic": "Pre-Therapy Screening, HBV Reactivation & Cancer Maintenance",
+    "stem": "A 52-year-old man with steroid-dependent Crohn's disease is being evaluated to start infliximab plus azathioprine. Pre-biologic screening labs show: QuantiFERON-TB Gold negative, HIV negative, HCV antibody negative, HBsAg POSITIVE, anti-HBc total POSITIVE, anti-HBs negative, HBV DNA 1,200 IU/mL, normal ALT/AST, and normal TPMT/NUDT15 genotype. Which statement represents the MOST appropriate pre-therapy and ongoing preventive care plan?",
+    "options": [
+      "A. Proceed with infliximab + azathioprine without antiviral therapy and monitor ALT every 6 months",
+      "B. Initiate antiviral prophylaxis (entecavir or tenofovir) prior to/with infliximab + azathioprine, and institute regular full-body dermatology exams for skin cancer surveillance",
+      "C. Administer Hepatitis B vaccination series instead of antiviral prophylaxis",
+      "D. Avoid dermatology screening unless he develops a visible pigmented lesion, and stop skin checks immediately if azathioprine is ever discontinued",
+      "E. Give 9 months of isoniazid monotherapy because of his positive anti-HBc"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B. Patients who are HBsAg-positive carry a high risk of severe or fulminant Hepatitis B reactivation upon starting anti-TNF therapy and/or immunomodulators. Antiviral prophylaxis with a high-barrier nucleos(t)ide analogue (entecavir or tenofovir) must be started prior to or concurrently with immunosuppression and continued for >=6–12 months after cessation (ACG 2025 Preventive Care Update, PMID: 40701559). Additionally, patients on thiopurines require regular full-body dermatology exams for non-melanoma skin cancer (which persists even AFTER stopping thiopurines, making D false) and anti-TNF therapy warrants melanoma vigilance. Monitoring ALT alone risks fatal reactivation (A), HBV vaccine is ineffective in active HBsAg+ infection (C), and isoniazid treats latent TB, not HBV (E)."
+  }
+]
