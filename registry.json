@@ -22,5 +22,13 @@
     "files": [
       "banks/pulmonary/pe.json"
     ]
+  },
+  {
+    "id": "neurology",
+    "name": "Neurology",
+    "weight": 4,
+    "files": [
+      "banks/neurology/ais.json"
+    ]
   }
 ]
