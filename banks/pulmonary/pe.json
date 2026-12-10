@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "topic": "Diagnosis & PERC Rule",
+    "stem": "A 34-year-old man presents to the emergency department with 6 hours of mild sharp right-sided chest discomfort that worsens slightly with deep inspiration after playing recreational basketball yesterday. He has no hemoptysis, no prior DVT or PE, no recent surgery or trauma, no estrogen exposure, and no leg swelling. His Wells PE score is 0 (low pretest probability), and musculoskeletal chest wall strain is considered the most likely diagnosis.\n\nVitals & Exam: BP 118/74 mmHg | HR 78/min | RR 14/min | SpO2 99% on room air | Normal lungs, heart, and lower extremities | Normal ECG\n\nWhich of the following is the most appropriate next diagnostic step regarding pulmonary embolism?",
+    "options": [
+      "A. Order a quantitative high-sensitivity D-dimer assay",
+      "B. Exclude pulmonary embolism clinically without ordering D-dimer or chest imaging",
+      "C. Perform CT pulmonary angiography (CTPA) to definitively rule out subsegmental PE",
+      "D. Order bilateral lower-extremity compression ultrasonography",
+      "E. Administer a single empiric dose of enoxaparin while awaiting a V/Q scan"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: PERC Rule [Kline 2008] / PROPER). When pretest probability is low (Wells <2 or gestalt <15%) and all 8 Pulmonary Embolism Rule-Out Criteria are negative (PERC = 0: age <50, HR <100, SpO2 >=95%, no hemoptysis, no estrogen, no prior VTE, no unilateral leg swelling, no surgery/trauma <=4 wks), acute PE can be safely excluded WITHOUT ordering a D-dimer or imaging (Class 1). PROPER (JAMA 2018) confirmed a 0.1% 3-month VTE rate while cutting CTPA utilization by 10%. Why not others: Ordering a D-dimer in a PERC-negative low-PTP patient increases false-positive results and downstream unnecessary CTPA radiation and contrast exposure without improving patient safety."
+  },
+  {
+    "id": 2,
+    "topic": "Age-Adjusted & Probability-Adapted D-Dimer",
+    "stem": "A 74-year-old woman presents to the ED with 1 day of mild exertional dyspnea and pleuritic discomfort. She has no clinical signs of DVT, no hemoptysis, no active cancer, and no prior VTE; an alternative diagnosis (early viral bronchitis) is considered at least as likely as PE. Her Wells PE score is 1.5 (HR 106/min; low pretest probability, 0 YEARS items). A high-sensitivity quantitative D-dimer returns at 680 ng/mL FEU (standard lab cutoff <500 ng/mL).\n\nVitals & Labs: BP 132/78 mmHg | HR 106/min | SpO2 96% on room air | eGFR 58 | Wells = 1.5 | YEARS items = 0 | D-Dimer = 680 ng/mL\n\nWhich of the following is the most appropriate next step in evaluation?",
+    "options": [
+      "A. Order CT pulmonary angiography immediately because D-dimer exceeds 500 ng/mL",
+      "B. Order a ventilation-perfusion (V/Q) scan to avoid contrast nephropathy",
+      "C. Safely rule out acute PE without chest imaging using validated age-adjusted or probability-adapted D-dimer thresholds",
+      "D. Start therapeutic apixaban and repeat D-dimer in 48 hours",
+      "E. Order a bedside transthoracic echocardiogram to rule out PE"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: ADJUST-PE / YEARS / PEGeD). The 2026 AHA/ACC PE guideline gives Class 1, LOE A recommendations to use Age-Adjusted D-dimer (Age x 10 ng/mL above age 50 -> here 74 x 10 = 740 ng/mL; ADJUST-PE showed 0.3% 3-month VTE failure and 5x more rule-outs in age >=75) or clinical-probability-adapted thresholds (YEARS 0 items <1,000 ng/mL; PEGeD low Wells <1,000 ng/mL, 0.0% 90-day VTE failure). Because 680 ng/mL is below both 740 and 1,000 ng/mL, PE is safely excluded without CTPA. Why not others: Relying on a fixed 500 ng/mL threshold in older adults drives excessive CTPA and V/Q imaging. Empiric anticoagulation is unwarranted once PE is excluded, and normal TTE cannot rule out PE."
+  },
+  {
+    "id": 3,
+    "topic": "Pregnancy-Adapted YEARS Algorithm (ARTEMIS)",
+    "stem": "A 29-year-old woman at 22 weeks' gestation presents to the ED with acute shortness of breath and mild left pleuritic chest pain. She has no hemoptysis and no clinical signs of DVT (normal symmetric calves), and an alternative diagnosis is equally likely (0 YEARS items). A quantitative D-dimer returns at 790 ng/mL FEU.\n\nVitals & Imaging: BP 114/70 mmHg | HR 94/min | RR 18/min | SpO2 98% on room air | Chest X-ray: Normal | YEARS items = 0 | D-Dimer = 790 ng/mL\n\nBased on the pregnancy-adapted YEARS (ARTEMIS) algorithm and the 2026 AHA/ACC guideline, which of the following is most appropriate?",
+    "options": [
+      "A. Safely exclude acute PE without CTPA or V/Q scan because she has 0 YEARS items and D-dimer <1,000 ng/mL",
+      "B. Proceed immediately to CTPA because D-dimer is unreliable and must never be used in pregnancy",
+      "C. Initiate empiric oral apixaban 10 mg twice daily until delivery",
+      "D. Initiate empiric warfarin (INR 2.0-3.0) to avoid maternal radiation",
+      "E. Perform emergent pulmonary angiography"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: ARTEMIS [NEJM 2019]). In the landmark ARTEMIS study (N=498), the pregnancy-adapted YEARS algorithm safely ruled out acute PE without chest radiation whenever a pregnant patient had 0 YEARS items (no DVT signs, no hemoptysis, PE not most likely) and D-dimer <1,000 ng/mL (or >=1 item with D-dimer <500 ng/mL), achieving a 3-month VTE failure rate of only 0.21% and cutting CTPAs by 39-65%. Why not others: D-dimer IS validated in pregnancy when embedded in the ARTEMIS/YEARS protocol. Both DOACs (apixaban) and warfarin are Class 3: Harm in pregnancy (weight-adjusted LMWH is the sole Class 1 anticoagulant if PE is confirmed)."
+  },
+  {
+    "id": 4,
+    "topic": "Category B2 Low-Risk PE & Outpatient Discharge",
+    "stem": "A 46-year-old man presents to the ED with 1 day of pleuritic right chest pain after a 12-hour international flight. CTPA confirms an acute segmental right lower lobe pulmonary embolism with a normal RV/LV ratio of 0.78 and no saddle thrombus. He has no history of cancer or cardiopulmonary disease, lives 10 minutes from the hospital with his spouse, has reliable pharmacy access, and meets zero Hestia exclusion criteria.\n\nVitals & Labs: BP 126/78 mmHg | HR 84/min | RR 16/min | SpO2 98% on room air | hs-cTnI normal | BNP normal | CrCl 104 mL/min | sPESI = 0\n\nUnder the 2026 AHA/ACC Acute PE Classification, what is his clinical category and recommended disposition?",
+    "options": [
+      "A. Category C1 — admit for 72 hours of IV unfractionated heparin and telemetry",
+      "B. Category A — withhold anticoagulation and repeat bilateral leg ultrasounds in 7 days",
+      "C. Category B2 — direct ED discharge or early (<=24h) home discharge on single-drug oral DOAC therapy",
+      "D. Category C2 — admit for PERT activation and ultrasound-assisted catheter thrombolysis",
+      "E. Category B1 — place a retrievable IVC filter prior to discharge"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: OTPE / Hestia / HoT-PE / HOME-PE). Symptomatic PE with low clinical severity (sPESI = 0 or Hestia = 0), normal RV function, normal biomarkers, and normal oxygenation is classified as 2026 Category B (B1 if subsegmental; B2 if segmental, lobar, or main PA). Direct ED or early (<=24h) home discharge on an oral DOAC (apixaban or rivaroxaban) is a Class 1, LOE A recommendation supported by OTPE, Hestia, HoT-PE (0.6% 3-mo recurrent VTE, 0 fatal PEs), and HOME-PE. Why not others: Category A applies to asymptomatic/incidental PE, and surveillance without anticoagulation is never appropriate for symptomatic segmental PE. IV UFH hospitalization, PERT, and IVC filters (Class 3: No Benefit with anticoagulation, PREPIC2) are unnecessary in Category B2."
+  },
+  {
+    "id": 5,
+    "topic": "Category D2R Normotensive Shock & PERT Activation",
+    "stem": "A 61-year-old man presents with acute dyspnea and presyncope. CTPA shows a large saddle pulmonary embolism with an RV/LV ratio of 1.6 and reflux of contrast into the IVC. On examination, his systemic blood pressure is 102/70 mmHg, but he is diaphoretic with cool mottled knees, tachypneic at 32 breaths/min, and requires 8 L/min oxygen by face mask to maintain SpO2 91%. Foley catheterization yields only 15 mL of urine over 2 hours.\n\nVitals & Labs: BP 102/70 mmHg | HR 122/min | RR 32/min | SpO2 91% on 8 L/min O2 | Arterial Lactate 3.6 mmol/L | hs-cTnI 410 ng/L | Cr 1.7 mg/dL (baseline 0.9)\n\nHow is this patient classified under the 2026 AHA/ACC Acute PE Clinical Categories, and what is the immediate Class 1 action?",
+    "options": [
+      "A. Category C2 — admit to medical floor on oral apixaban; no PERT needed because SBP is >=90 mmHg",
+      "B. Category D2R (Normotensive Shock + Respiratory Modifier) — immediate ICU admission and Class 1 multidisciplinary PERT activation",
+      "C. Category B2 — observe in ED observation unit for 24 hours on enoxaparin",
+      "D. Category E2 — withhold anticoagulation until lactate normalizes",
+      "E. Category C1 — administer 3 liters of isotonic normal saline bolus immediately"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2026 AHA/ACC PE Classification / FLASH Registry / PERT Consortium). A defining innovation of the 2026 AHA/ACC Acute PE guideline is Category D2 ('Normotensive Shock'): SBP >=90 mmHg accompanied by tissue hypoperfusion (lactate >2.0 mmol/L, oliguria, AKI, cool/clammy skin, or cardiac index <2.2 L/min/m²—identified in 34% of intermediate-risk patients in the FLASH Registry). Adding high oxygen requirement (>6 L/min) and RR >30/min appends the Respiratory Modifier ('R') -> Category D2R, mandating ICU admission and Class 1 PERT activation. Why not others: Reassuringly normal cuff SBP (102 mmHg) masks severe low-output shock driven by compensatory vasoconstriction; floor admission risks sudden arrest. Aggressive fluid boluses (>500 mL) worsen RV overdistension, ventricular interdependence, and LV underfilling."
+  },
+  {
+    "id": 6,
+    "topic": "Hospitalized Parenteral Anticoagulation: LMWH vs. IV UFH",
+    "stem": "A 63-year-old woman is admitted to a telemetry unit with Category C2 acute bilateral lobar pulmonary embolism (sPESI = 1, RV/LV ratio 1.15, normal troponin, stable hemodynamics, no plans for imminent thrombolysis or catheter intervention). Her renal function and bleeding risk are normal. You decide to initiate parenteral anticoagulation during the first 24-48 hours of hospitalization.\n\nVitals & Labs: BP 130/78 mmHg | HR 96/min | SpO2 95% on 2 L/min NC | Weight 78 kg | CrCl 84 mL/min | Platelets 250,000/uL | No prior HIT\n\nAccording to the 2026 AHA/ACC Acute PE guideline, which parenteral anticoagulant is preferred?",
+    "options": [
+      "A. Low-molecular-weight heparin (enoxaparin 1 mg/kg SC every 12 hours) over IV unfractionated heparin",
+      "B. Continuous intravenous unfractionated heparin (UFH) infusion over LMWH for all hospitalized PE patients",
+      "C. Subcutaneous prophylactic-dose enoxaparin 40 mg daily until repeat CTPA in 72 hours",
+      "D. IV bivalirudin infusion as first-line parenteral therapy",
+      "E. No parenteral or oral anticoagulation is needed until RV/LV ratio exceeds 1.5"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: 2026 AHA/ACC Parenteral Shift / Hokusai-VTE). A major 2026 AHA/ACC clinical shift is an explicit Class 1, LOE A preference for LMWH (e.g., enoxaparin 1 mg/kg SC q12h or 1.5 mg/kg QD) or fondaparinux over IV UFH in hospitalized Category C-D patients receiving parenteral anticoagulation. LMWH achieves rapid, predictable therapeutic levels, reduces recurrent VTE and major bleeding compared with erratic aPTT-guided IV UFH, and carries far lower HIT risk. Reserve IV UFH for imminent reperfusion (Category E), CrCl <30 mL/min, or extreme bleeding risk. Why not others: Routine IV UFH frequently yields subtherapeutic or supratherapeutic aPTTs during the critical first 24 hours. Prophylactic dosing does not treat acute PE, and bivalirudin is reserved for HIT."
+  },
+  {
+    "id": 7,
+    "topic": "Single-Drug Oral DOAC Regimens vs. Parenteral Lead-In",
+    "stem": "A 55-year-old man with newly diagnosed Category B2 symptomatic pulmonary embolism is being discharged directly from the emergency department on oral anticoagulation. He prefers a single-drug oral regimen starting immediately today without needing 5 days of subcutaneous enoxaparin injections first.\n\nVitals & Labs: BP 124/76 mmHg | HR 80/min | Weight 86 kg | CrCl 92 mL/min | Normal liver enzymes | No cancer, APS, or strong CYP3A4/P-gp drugs\n\nWhich of the following direct oral anticoagulant (DOAC) regimens is correctly dosed as a single-drug regimen without parenteral lead-in?",
+    "options": [
+      "A. Dabigatran 150 mg twice daily starting immediately without parenteral lead-in",
+      "B. Edoxaban 60 mg once daily starting immediately without parenteral lead-in",
+      "C. Apixaban 5 mg twice daily starting immediately on Day 1",
+      "D. Apixaban 10 mg twice daily for 7 days followed by 5 mg twice daily (or Rivaroxaban 15 mg twice daily with food for 21 days followed by 20 mg daily)",
+      "E. Warfarin 5 mg daily monotherapy without heparin bridging"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: AMPLIFY / EINSTEIN-PE / Hokusai-VTE / RE-COVER). Only two DOACs are validated as single-drug acute PE regimens requiring NO parenteral lead-in (Class 1, LOE A): Apixaban 10 mg BID x 7 days -> 5 mg BID (AMPLIFY: 69% lower major bleeding vs warfarin) and Rivaroxaban 15 mg BID with food x 21 days -> 20 mg daily (EINSTEIN-PE: 51% lower major bleeding vs warfarin). Why not others: Both Dabigatran (RE-COVER I/II) and Edoxaban (Hokusai-VTE) REQUIRE 5-10 days of parenteral LMWH/UFH lead-in prior to starting oral dosing. Starting Apixaban at 5 mg BID on Day 1 under-treats acute thrombus burden. Warfarin monotherapy without parenteral bridging risks early protein C/S-mediated hypercoagulability."
+  },
+  {
+    "id": 8,
+    "topic": "Cancer-Associated PE & Luminal GI Malignancy Bleeding",
+    "stem": "A 67-year-old man with locally advanced, unresected gastric adenocarcinoma undergoing systemic chemotherapy presents with acute segmental pulmonary embolism (Category C1, stable hemodynamics). He has no active bleeding today, normal platelet count, and no severe renal dysfunction, and asks for an oral anticoagulant if safe.\n\nVitals & Labs: BP 128/74 mmHg | HR 88/min | Hb 11.2 g/dL | Platelets 185,000/uL | CrCl 76 mL/min | Unresected primary gastric tumor in situ\n\nWhich of the following anticoagulant choices best balances efficacy and gastrointestinal bleeding safety in this patient?",
+    "options": [
+      "A. Warfarin (target INR 2.0-3.0) because DOACs are contraindicated in all malignancies",
+      "B. Oral apixaban (or subcutaneous LMWH) rather than rivaroxaban or edoxaban",
+      "C. Oral rivaroxaban 15 mg twice daily because SELECT-D showed zero GI bleeding in gastric cancer",
+      "D. Aspirin 325 mg daily plus retrievable IVC filter",
+      "E. Oral dabigatran 150 mg twice daily monotherapy starting today"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: CARAVAGGIO / Hokusai VTE Cancer / SELECT-D). For cancer-associated PE, oral Factor Xa DOACs or LMWH are Class 1, LOE A over warfarin. However, in patients with unresected luminal gastrointestinal (especially gastroesophageal) or genitourinary malignancies, both edoxaban (Hokusai VTE Cancer: major bleed 6.9% vs 4.0%, p=0.04) and rivaroxaban (SELECT-D: CRNM bleed 13% vs 4%) caused higher upper GI mucosal bleeding. In contrast, CARAVAGGIO proved Apixaban was non-inferior to dalteparin for VTE (HR 0.63) with NO increase in major bleeding (3.8% vs 4.0%) or major GI bleeding (1.9% vs 1.7%), making Apixaban (or SC LMWH, which remains preferred by several oncology guidelines if mucosal bleeding risk is very high) the best choice. Why not others: Warfarin has inferior efficacy and unstable INRs in active cancer. Aspirin does not treat acute PE, and dabigatran requires parenteral lead-in."
+  },
+  {
+    "id": 9,
+    "topic": "Triple-Positive Antiphospholipid Syndrome (TRAPS / ASTRO-APS)",
+    "stem": "A 42-year-old woman with systemic lupus erythematosus and known triple-positive antiphospholipid syndrome (persistently positive lupus anticoagulant, high-titer anticardiolipin IgG, and anti-beta2-glycoprotein I IgG) is admitted with an acute lobar pulmonary embolism (Category C1). She asks to be discharged on apixaban or rivaroxaban to avoid INR blood draws.\n\nVitals & Labs: BP 120/76 mmHg | HR 86/min | SpO2 97% on room air | CrCl 96 mL/min | Platelets 172,000/uL | Not pregnant\n\nWhich of the following is the most appropriate oral anticoagulation recommendation?",
+    "options": [
+      "A. Discharge on apixaban 10 mg BID x 7 days -> 5 mg BID because ASTRO-APS proved apixaban is safe in APS",
+      "B. Discharge on rivaroxaban 15 mg BID x 21 days -> 20 mg daily because TRAPS showed superiority over warfarin",
+      "C. Initiate LMWH/UFH bridged to Warfarin (target INR 2.0-3.0) and explicitly avoid DOACs (Class 3: Harm)",
+      "D. Treat with reduced-dose apixaban 2.5 mg BID plus aspirin 81 mg daily",
+      "E. Treat with clopidogrel 75 mg daily alone"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: TRAPS / ASTRO-APS). In thrombotic Antiphospholipid Syndrome (especially triple-positive APS or prior arterial thrombosis), Warfarin (target INR 2.0-3.0) is Class 1 and DOACs carry a Class 3: Harm contraindication. TRAPS (rivaroxaban vs warfarin) stopped early for harm (19% vs 3% composite events; HR 6.7, with 7 arterial strokes/MIs vs 0), and ASTRO-APS (apixaban vs warfarin) similarly stopped early after 26% (6/23) on apixaban suffered ischemic strokes vs 0% on warfarin. Why not others: Both Factor Xa DOACs (rivaroxaban and apixaban) failed to suppress arterial thromboembolism in high-risk APS. Antiplatelet therapy alone does not treat acute PE."
+  },
+  {
+    "id": 10,
+    "topic": "Normotensive Category C3 PE & Systemic Thrombolysis Harm",
+    "stem": "A 69-year-old man is admitted with an acute bilateral pulmonary embolism (sPESI = 1). CTPA shows an RV/LV ratio of 1.25, and high-sensitivity troponin I is elevated at 140 ng/L. He is comfortable at rest on 2 L/min nasal cannula with SpO2 95%, RR 18/min, warm extremities, normal urine output, and arterial lactate 1.1 mmol/L (2026 Category C3 without R modifier). Therapeutic enoxaparin has been started.\n\nVitals & Labs: BP 134/80 mmHg | HR 92/min | RR 18/min | SpO2 95% on 2 L/min | Lactate 1.1 mmol/L | RV/LV 1.25 | Troponin I 140 ng/L\n\nWhich of the following statements regarding routine upfront full-dose systemic thrombolysis (e.g., IV tenecteplase or alteplase 100 mg) is most accurate?",
+    "options": [
+      "A. Routine full-dose systemic thrombolysis is Class 1 in all Category C3 patients because PEITHO reduced 30-day mortality by 50%",
+      "B. Routine full-dose systemic thrombolysis prevents long-term CTEPH at 3 years without increasing hemorrhagic stroke",
+      "C. Routine full-dose systemic thrombolysis should be given immediately alongside a prophylactic IVC filter",
+      "D. Routine full-dose systemic thrombolysis is Class 3: Harm in stable normotensive Category C PE because it increases major bleeding 5-fold and stroke 10-fold without reducing mortality",
+      "E. Full-dose systemic thrombolysis is required whenever troponin is detectable, regardless of blood pressure or perfusion"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: PEITHO [NEJM 2014] & 3-Year Follow-Up). In the landmark PEITHO trial (N=1,005), full-dose systemic tenecteplase in normotensive intermediate-high risk PE (2026 Category C3) lowered early hemodynamic collapse (1.6% vs 5.0%), but produced NO mortality reduction (1.2% vs 1.8% at 7 days, p=0.42) and NO 3-year CTEPH reduction while causing a 5-fold surge in major extracranial bleeding (6.3% vs 1.2%) and a 10-fold surge in stroke (2.4% vs 0.2%; 2.0% hemorrhagic stroke). Thus, routine full-dose systemic lysis in stable Category C PE is Class 3: Harm (LOE A). Why not others: Stable Category C3 patients without respiratory distress (R) or hypoperfusion (Category D) should be managed with therapeutic anticoagulation, close telemetry monitoring, and PERT awareness for rescue escalation only if clinical deterioration occurs."
+  },
+  {
+    "id": 11,
+    "topic": "Category E1R Shock with Lysis Contraindication & Clot-in-Transit",
+    "stem": "A 58-year-old man who underwent craniotomy for resection of a benign meningioma 9 days ago develops sudden severe dyspnea and syncope on the surgical ward. Urgent bedside echocardiography demonstrates severe RV dilation, McConnell sign, and a mobile clot-in-transit in the right atrium. His blood pressure remains 76/48 mmHg for 20 minutes despite norepinephrine infusion (2026 Category E1). Continuous IV unfractionated heparin has just been initiated.\n\nVitals & Labs: BP 76/48 mmHg on norepinephrine | HR 128/min | SpO2 86% on non-rebreather | Lactate 5.1 mmol/L | Craniotomy 9 days ago\n\nWhich of the following is the most appropriate immediate reperfusion strategy?",
+    "options": [
+      "A. Administer full-dose IV alteplase 100 mg over 2 hours immediately",
+      "B. Administer half-dose IV tenecteplase because reduced-dose systemic lysis has zero intracranial hemorrhage risk",
+      "C. Activate PERT for emergent lytic-free Large-Bore Mechanical Thrombectomy or Surgical Pulmonary Embolectomy (and prepare VA-ECMO if shock progresses to E2)",
+      "D. Administer 2 liters of isotonic crystalloid bolus and defer reperfusion until 30 days post-craniotomy",
+      "E. Place a retrievable IVC filter alone without thrombus removal"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: 2026 AHA/ACC Category E Reperfusion / FLASH Registry). This patient has Category E1R acute PE (persistent vasopressor-dependent cardiogenic shock + severe hypoxemia) PLUS a mobile right-atrial clot-in-transit AND an absolute contraindication to systemic thrombolysis (craniotomy 9 days ago). In Category E PE with high bleeding risk or contraindication to systemic lysis, emergent Large-Bore Mechanical Thrombectomy (MT) or Surgical Pulmonary Embolectomy carries a Class 2a recommendation (with VA-ECMO as a bridge in Category E2 refractory shock/arrest). Why not others: Both full-dose and reduced-dose systemic thrombolytics carry catastrophic risk of fatal intracranial hemorrhage 9 days after craniotomy. Aggressive fluid loading (>500 mL) worsens RV overdistension and LV compression. An IVC filter alone does not relieve acute obstructive RV failure."
+  },
+  {
+    "id": 12,
+    "topic": "Ultrasound-Assisted Catheter Thrombolysis (HI-PEITHO)",
+    "stem": "A 64-year-old woman is admitted to the ICU with acute bilateral proximal pulmonary embolism. CTPA reveals an RV/LV ratio of 1.45, and hs-cTnI is elevated at 290 ng/L. Although her systolic BP is 104/66 mmHg without vasopressors, she remains persistently tachycardic (HR 118/min), tachypneic (RR 28/min), and hypoxemic (SpO2 88% on room air, requiring 6 L/min oxygen) despite therapeutic heparin—classified as 2026 Category C3R. She has no contraindications to low-dose thrombolysis.\n\nVitals & Labs: BP 104/66 mmHg | HR 118/min | RR 28/min | SpO2 88% RA | RV/LV 1.45 | Troponin I 290 ng/L | Meets HI-PEITHO distress criteria\n\nBased on the landmark March 2026 NEJM HI-PEITHO randomized trial, what was the clinical impact of ultrasound-facilitated catheter-directed fibrinolysis (USAT / EKOS) plus anticoagulation versus anticoagulation alone in this exact patient profile?",
+    "options": [
+      "A. USAT reduced only 48-hour RV/LV ratio on CT with zero impact on 7-day clinical decompensation",
+      "B. USAT reduced the 7-day hard primary composite of PE-related death, cardiorespiratory decompensation, or recurrent PE by 61% (4.0% vs 10.3%; RR 0.39, P=0.005) with 0% intracranial hemorrhage",
+      "C. USAT caused a 3.5% rate of hemorrhagic stroke, offsetting its hemodynamic benefit",
+      "D. USAT increased 7-day major bleeding 5-fold compared with anticoagulation alone",
+      "E. USAT was inferior to full-dose systemic tenecteplase in normotensive Category C PE"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: HI-PEITHO [NEJM March 2026] / OPTALYSE PE). Published in NEJM in March 2026 (N=544), HI-PEITHO was the first catheter-directed PE trial powered for hard clinical outcomes. In intermediate-high risk PE with elevated physiological distress (RV/LV >=1.0 + elevated troponin + >=2 of: SBP <=110, HR >=100, RR >20 or SpO2 <90—matching Category C3R / D1), low-dose USAT (~9 mg tPA/lung over 6h) cut the 7-day composite of PE death, cardiorespiratory collapse, or recurrent PE by 61% (4.0% vs 10.3%; RR 0.39, P=0.005) with 0% ICH and comparable ISTH major bleeding (4.1% vs 3.3%). Why not others: Unlike full-dose systemic lysis in PEITHO (2.0% hemorrhagic stroke), low-dose USAT achieved 0% ICH and demonstrated a hard clinical outcome reduction beyond surrogate RV/LV ratios."
+  },
+  {
+    "id": 13,
+    "topic": "Mechanical Thrombectomy vs. CDT (PEERLESS / STORM-PE)",
+    "stem": "A 66-year-old man with Category D1 acute saddle PE (transient SBP drop to 84 mmHg responding to 250 mL fluid, RV/LV 1.5, elevated troponin and BNP) is evaluated by your institutional PERT. Both large-bore mechanical thrombectomy (LBMT) and catheter-directed thrombolysis (CDT) are available on site, and he has no absolute contraindication to low-dose thrombolytics.\n\nVitals & Labs: BP 108/68 mmHg post-fluid | HR 114/min | RV/LV 1.5 | Troponin elevated | No active bleeding | PERT weighing LBMT vs CDT\n\nAccording to the 550-patient head-to-head PEERLESS randomized trial comparing LBMT (FlowTriever) versus CDT in intermediate-high risk PE, which of the following accurately describes the primary outcome?",
+    "options": [
+      "A. CDT outperformed LBMT with a Win Ratio of 3.2 due to lower 30-day mortality",
+      "B. LBMT significantly won the primary hierarchical endpoint (Win Ratio 5.01, P<0.001), driven by lower clinical deterioration/bailout therapy (1.8% vs 5.4%) and markedly fewer ICU admissions and ICU stays >24 hours, with similar 30-day mortality and major bleeding",
+      "C. LBMT caused significantly higher intracranial hemorrhage than CDT (2.5% vs 0.2%)",
+      "D. Both therapies required mandatory 48-hour ICU infusions with identical length of stay",
+      "E. LBMT failed to reduce RV/LV ratio compared with anticoagulation alone in STORM-PE"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: PEERLESS [Circulation 2025] / STORM-PE / FLARE). In PEERLESS (N=550), Large-Bore Mechanical Thrombectomy (FlowTriever) won the 5-tier hierarchical primary endpoint against CDT with a Win Ratio of 5.01 (95% CI 3.68-6.97, P<0.001), driven by a 67% lower rate of clinical deterioration or bailout therapy (1.8% vs 5.4%, P=0.04) and far fewer ICU admissions (41.6% vs 98.6%) and ICU stays >24h (19.3% vs 64.5%), with 0% ICH and similar 30-day mortality (0.4% vs 0.8%) and major bleeding (6.9% vs 6.9%). STORM-PE further showed vacuum thrombectomy doubled 48-hour RV/LV reduction vs anticoagulation alone (-0.52 vs -0.24, P<0.001). Why not others: Mechanical thrombectomy is lytic-free (0% ICH in PEERLESS, FLARE, and EXTRACT-PE) and avoids prolonged multi-hour ICU thrombolytic infusions."
+  },
+  {
+    "id": 14,
+    "topic": "IVC Filter Class 3: No Benefit Trap (PREPIC2)",
+    "stem": "A 76-year-old man with active prostate cancer is hospitalized with an acute Category C2 bilateral pulmonary embolism and a large concomitant right iliofemoral deep vein thrombosis. He is hemodynamically stable, has a normal hemoglobin and platelet count, no history of bleeding, and is tolerating therapeutic enoxaparin smoothly. A consultant suggests placing a retrievable IVC filter 'for extra protection' because of his age, cancer, and large proximal clot burden.\n\nVitals & Labs: BP 132/76 mmHg | HR 88/min | Hb 13.1 g/dL | Platelets 220,000/uL | CrCl 68 mL/min | Tolerating therapeutic LMWH\n\nWhich of the following is the most appropriate recommendation regarding an IVC filter?",
+    "options": [
+      "A. Place a retrievable IVC filter immediately because age >75 + cancer + iliofemoral DVT is a Class 1 indication even on anticoagulation",
+      "B. Place a permanent IVC filter to eliminate any need for long-term oral anticoagulation",
+      "C. Do NOT place an IVC filter because adding a filter to therapeutic anticoagulation provides no benefit (Class 3: No Benefit, PREPIC2)",
+      "D. Stop enoxaparin and place an IVC filter as monotherapy for 3 months",
+      "E. Place an IVC filter only if his D-dimer remains above 2,000 ng/mL"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: PREPIC2 [JAMA 2015]). Adding a retrievable IVC filter on top of therapeutic anticoagulation—even in high-risk PE patients with proximal iliofemoral DVT, cancer, age >75, or RV strain—is strictly Class 3: No Benefit (LOE A). In PREPIC2 (N=399), which specifically enrolled severe PE + lower-limb DVT with >=1 severity factor, adding an IVC filter to anticoagulation did NOT reduce 3-month recurrent PE (3.0% vs 1.5%; RR 2.00, p=0.50) or mortality. Retrievable IVC filters are Class 1 ONLY when therapeutic anticoagulation is strictly contraindicated (with a mandatory retrieval follow-up plan). Why not others: An IVC filter is never a substitute for anticoagulation when anticoagulation is tolerated, and permanent filters cause high rates of late DVT and caval thrombosis."
+  },
+  {
+    "id": 15,
+    "topic": "Isolated Subsegmental PE (SSPE) Surveillance",
+    "stem": "A 51-year-old woman without active cancer, prior VTE, or persistent immobility undergoes CTPA for mild dyspnea and is found to have a single isolated subsegmental pulmonary embolism (SSPE, Category B1) with normal RV size, normal biomarkers, and normal vital signs. Bilateral lower-extremity compression ultrasonography at baseline is completely negative for DVT. She has a history of recurrent severe epistaxis requiring ENT cauterization and asks about the risks of avoiding anticoagulation.\n\nVitals & Imaging: BP 120/74 mmHg | HR 72/min | SpO2 99% RA | Single isolated SSPE | Negative baseline bilateral CUS | Elevated bleeding concern\n\nHow do the 2026 AHA/ACC guideline and the Kearon 2022 prospective SSPE study guide management of isolated SSPE without proximal DVT or cancer?",
+    "options": [
+      "A. Clinical surveillance with repeat bilateral venous compression ultrasound at Day 7 may be considered (Class 2b) in low-risk isolated SSPE, while counseling that Kearon 2022 found a 3.1% 90-day recurrent VTE rate (2.1% for single SSPE, 5.7% for multiple SSPEs) with 0 fatal PEs",
+      "B. Isolated SSPE carries a 25% 90-day fatal PE rate and always requires inpatient IV heparin and catheter thrombectomy",
+      "C. Kearon 2022 proved a 0.0% 90-day VTE recurrence rate, making anticoagulation Class 3: Harm in all SSPE patients",
+      "D. Clinical surveillance without anticoagulation is preferred even in patients with active malignancy or proximal DVT",
+      "E. Aspirin 81 mg daily is equivalent to apixaban for isolated SSPE"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: SSPE Cohort [Kearon 2022, Ann Intern Med]). In low-risk isolated subsegmental PE (Category A or B1) WITHOUT active cancer, proximal DVT, or persistent provoking factors, clinical surveillance with serial bilateral CUS (baseline and Day 7) is a cautious Class 2b option, particularly when bleeding risk is elevated. Clinicians must share the nuanced findings of Kearon 2022 (N=292): the study stopped early because 90-day recurrent VTE was 3.1% overall (2.1% in single SSPE vs 5.7% in multiple SSPEs), higher than the 1% target, though with 0 fatal PEs. Why not others: Patients with active cancer, proximal DVT, or multiple SSPEs/low bleeding risk should receive full anticoagulation. Surveillance is never Class 1 over anticoagulation, and aspirin does not replace therapeutic anticoagulation."
+  },
+  {
+    "id": 16,
+    "topic": "Duration of Anticoagulation in Unprovoked PE (PADIS-PE)",
+    "stem": "A 57-year-old man returns to clinic 6 months after a first completely unprovoked symptomatic bilateral lobar pulmonary embolism. He has tolerated apixaban 5 mg twice daily with zero bleeding events, has no surgical or trauma history preceding the PE, and has normal renal and hepatic function. He asks whether stopping anticoagulation now—or extending therapy for a fixed total of 2 years and then stopping—will permanently eliminate his recurrence risk.\n\nVitals & Labs: BP 126/78 mmHg | HR 68/min | Hb 14.4 g/dL | CrCl 88 mL/min | First unprovoked PE | Low bleeding risk\n\nBased on the 2026 AHA/ACC PE guideline and the PADIS-PE randomized trial, which of the following recommendations is most accurate?",
+    "options": [
+      "A. Discontinue apixaban today because 6 months of therapy cures a first unprovoked PE",
+      "B. Extend anticoagulation to exactly 24 months total and then stop permanently, as PADIS-PE proved this eliminates late rebound recurrence",
+      "C. Continue indefinite extended oral anticoagulation (Class 1, LOE A) with annual bleeding/benefit reassessment, because finite extensions merely postpone recurrence after discontinuation",
+      "D. Stop apixaban and switch to aspirin 81 mg daily, which provides equal VTE protection",
+      "E. Place a retrievable IVC filter now so apixaban can be safely stopped"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: PADIS-PE [JAMA 2015]). While PE provoked by a major transient/reversible factor (e.g., surgery >30 min, major trauma) is treated for 3-6 months and stopped (Class 1), unprovoked PE, persistent risk factors, or recurrent VTE carry a Class 1, LOE A recommendation for INDEFINITE extended oral anticoagulation with annual reassessment. PADIS-PE proved that extending therapy to 24 months cut VTE by ~78% while on drug, but once stopped, recurrence rebounded sharply so 42-month cumulative VTE was similar (17.9% vs 22.1%, p=0.22)—proving finite extensions only delay recurrence. Why not others: EINSTEIN CHOICE proved aspirin is vastly inferior to reduced-dose DOAC (4.4% vs 1.2% recurrence). IVC filters are not indicated to allow cessation of well-tolerated anticoagulation."
+  },
+  {
+    "id": 17,
+    "topic": "Extended Reduced-Dose DOACs (AMPLIFY-EXT / RENOVE)",
+    "stem": "A 62-year-old woman with a history of unprovoked acute PE has completed 9 months of full-dose rivaroxaban 20 mg daily without recurrent VTE. She has mild gum bleeding and bruising, a BMI of 26 kg/m², no antiphospholipid syndrome, and no history of recurrent VTE while on anticoagulation. She wants to remain protected against recurrent PE while lowering her bleeding risk.\n\nVitals & Labs: BP 122/74 mmHg | BMI 26 kg/m² | CrCl 82 mL/min | Completed 9 mo full-dose DOAC | Low-to-moderate thrombotic burden\n\nWhich of the following extended-phase strategies is most strongly supported by AMPLIFY-EXT, EINSTEIN CHOICE, and the 2025 RENOVE trial?",
+    "options": [
+      "A. Transition to reduced-dose DOAC (rivaroxaban 10 mg daily or apixaban 2.5 mg twice daily; Class 2a), which markedly reduces bleeding while maintaining strong VTE protection",
+      "B. Switch to aspirin 100 mg daily because EINSTEIN CHOICE showed aspirin is non-inferior to rivaroxaban 10 mg",
+      "C. Switch to clopidogrel 75 mg daily",
+      "D. Reduce rivaroxaban to 2.5 mg twice daily monotherapy",
+      "E. Keep full-dose warfarin (INR 2.5-3.5) as the safest extended regimen"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: AMPLIFY-EXT / EINSTEIN CHOICE / RENOVE [Lancet 2025]). After completing >=6 months of primary full-dose anticoagulation, stepping down to reduced-dose Apixaban (2.5 mg BID, AMPLIFY-EXT: 1.7% vs 8.8% placebo, RR 0.19) or Rivaroxaban (10 mg QD, EINSTEIN CHOICE: 1.2% vs 4.4% aspirin, HR 0.26) is Class 2a, LOE B-R. In RENOVE (Lancet 2025, N=2,768), reduced-dose DOAC cut 5-year major/CRNM bleeding by 39% (9.9% vs 15.2%, HR 0.61) with very low 5-year VTE (2.2% vs 1.8%, though narrowly missing its strict statistical non-inferiority margin—supporting full-dose continuation in extreme prothrombotic phenotypes such as BMI >40 or recurrent VTE on low-dose). Why not others: EINSTEIN CHOICE proved rivaroxaban 10 mg reduced recurrent VTE by 74% vs aspirin 100 mg with similar low major bleeding. Rivaroxaban 2.5 mg BID is for vascular CAD/PAD (COMPASS), not VTE monotherapy."
+  },
+  {
+    "id": 18,
+    "topic": "Extended Cancer-Associated PE Anticoagulation (API-CAT)",
+    "stem": "A 68-year-old woman with metastatic hormone-receptor-positive breast cancer on ongoing systemic therapy completed 6 months of full-dose apixaban 5 mg twice daily following an acute segmental PE. Her cancer remains active and incurable, so extended anticoagulation is required, but she recently developed recurrent minor mucosal bleeding.\n\nVitals & Labs: BP 120/72 mmHg | Weight 68 kg | Hb 11.4 g/dL | Platelets 195,000/uL | CrCl 74 mL/min | Completed 6 mo apixaban 5 mg BID\n\nBased on the landmark 2025 NEJM API-CAT trial, which of the following extended-phase regimens beyond 6 months is best supported?",
+    "options": [
+      "A. Discontinue anticoagulation at 6 months despite active metastatic cancer",
+      "B. Step down to reduced-dose apixaban 2.5 mg twice daily, which was non-inferior to 5 mg twice daily for recurrent VTE while reducing clinically relevant bleeding by 25%",
+      "C. Switch from apixaban to full-dose subcutaneous dalteparin indefinitely",
+      "D. Switch to warfarin (target INR 2.0-3.0) for Months 6-18",
+      "E. Switch to aspirin 81 mg daily"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: API-CAT [NEJM 2025]). In the landmark API-CAT trial (N=1,766) of patients with active cancer who had completed >=6 months of full-dose anticoagulation for proximal DVT or PE, extended reduced-dose Apixaban (2.5 mg BID) was non-inferior to full-dose Apixaban (5 mg BID) for 12-month recurrent VTE (2.1% vs 2.8%; adjusted sHR 0.76, p=0.001 for non-inferiority) while significantly lowering clinically relevant major or non-major bleeding by 25% (12.1% vs 15.6%; sHR 0.75, p=0.03). Why not others: Active metastatic cancer is a major persistent provoking factor requiring extended anticoagulation beyond 6 months. Switching to injectable dalteparin or warfarin increases patient burden and bleeding compared with reduced-dose apixaban 2.5 mg BID."
+  },
+  {
+    "id": 19,
+    "topic": "Post-PE Syndrome & CTEPH Screening (FOCUS)",
+    "stem": "A 59-year-old man returns to your outpatient clinic 5 months after an acute Category C3 pulmonary embolism. He has been fully adherent to apixaban 5 mg twice daily, yet reports persistent NYHA Class II-III exertional dyspnea and inability to climb a single flight of stairs without stopping (worse than his pre-PE baseline). Pulmonary examination is clear, and his hemoglobin and spirometry are normal.\n\nVitals & Functional Status: BP 126/76 mmHg | HR 78/min | SpO2 95% RA (drops to 89% on 6-min walk) | Clear lungs | Normal PFTs | 5 mo therapeutic DOAC\n\nUnder the 2026 AHA/ACC Acute PE guideline, what is the mandatory Class 1 next step in evaluating him for Chronic Thromboembolic Pulmonary Disease (CTEPD / CTEPH)?",
+    "options": [
+      "A. Reassure him that dyspnea for 12 months is expected after PE and defer testing until Year 2",
+      "B. Order a repeat quantitative D-dimer assay to rule out CTEPH",
+      "C. Order transthoracic echocardiography (TTE) AND a planar or SPECT ventilation-perfusion (V/Q) scan (preferred over CTPA to screen for mismatched perfusion defects)",
+      "D. Stop apixaban immediately and perform empiric catheter-directed thrombolysis",
+      "E. Order a routine CTPA alone because CTPA has 100% sensitivity for chronic distal thromboembolic webs"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: FOCUS Study / CTEPH Screening). The 2026 AHA/ACC guideline issues a Class 1 mandate to screen all PE survivors at every clinic visit for >=1 year for persistent dyspnea, functional limitation, and CTEPD/CTEPH (driven by FOCUS: 16.0% developed Post-PE Impairment and 2.3% confirmed CTEPH by 2 years). When symptoms persist after >=3 months of effective anticoagulation, perform TTE + planar/SPECT V/Q scan (V/Q is strongly preferred over CTPA because CTPA frequently misses distal chronic webs/bands, whereas a normal V/Q virtually rules out CTEPH). Why not others: D-dimer cannot exclude CTEPH. Catheter-directed thrombolysis is ineffective for organized fibrotic chronic thrombus. Delaying CTEPH diagnosis worsens RV failure and surgical operability."
+  },
+  {
+    "id": 20,
+    "topic": "Inoperable CTEPH Management (CHEST-1 / RACE)",
+    "stem": "A 64-year-old woman with persistent exertional dyspnea 6 months after acute PE has multiple segmental mismatched perfusion defects on V/Q scan and an elevated estimated PASP of 68 mmHg on TTE. Referral to an expert CTEPH center with right heart catheterization (mPAP 44 mmHg, PCWP 10 mmHg, PVR 7.8 Wood units) and selective pulmonary angiography confirms chronic distal subsegmental/segmental thromboembolic disease deemed technically inoperable for Pulmonary Endarterectomy (PEA).\n\nHemodynamics: mPAP 44 mmHg | PCWP 10 mmHg | PVR 7.8 WU | Distal inoperable CTEPH | Therapeutic anticoagulation ongoing\n\nWhich of the following multimodal CTEPH management plans is most strongly supported by CHEST-1, the RACE trial, and the 2026 AHA/ACC guideline?",
+    "options": [
+      "A. Discontinue anticoagulation and start high-dose sildenafil monotherapy",
+      "B. Continue lifelong therapeutic anticoagulation, initiate medical therapy with Riociguat (Class 1), and evaluate for staged Balloon Pulmonary Angioplasty (BPA) at an expert center (with Riociguat pretreatment lowering BPA lung-injury complications)",
+      "C. Administer systemic IV tenecteplase to dissolve the chronic distal clots",
+      "D. Place a permanent IVC filter as definitive CTEPH therapy",
+      "E. Start ambrisentan plus bosentan dual therapy and avoid BPA due to lack of hemodynamic benefit"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: CHEST-1 / RACE Trial). Confirmed CTEPH requires lifelong therapeutic anticoagulation (VKA preferred if concurrent APS) plus multimodal therapy at an expert CTEPH center (Class 1): Pulmonary Endarterectomy (PEA) is curative for operable proximal disease, whereas for INOPERABLE or residual distal CTEPH, the FDA-approved sGC stimulator Riociguat (CHEST-1: +46 m placebo-corrected 6MWD, -226 dyn·s·cm^-5 PVR from baseline [-246 vs placebo]; Class 1, LOE B-R) combined with staged Balloon Pulmonary Angioplasty (BPA) is the standard of care. In the RACE trial (Lancet Respir Med 2022), BPA produced greater PVR reduction (to 39.9% vs 66.7% of baseline), and pre-treating with Riociguat before BPA cut BPA-related lung injury/hemoptysis by two-thirds (14% vs 42%). Why not others: Anticoagulation is lifelong in CTEPH. Systemic thrombolysis cannot lyse fibrotic organized chronic thrombus."
+  },
+  {
+    "id": 21,
+    "topic": "Heparin-Induced Thrombocytopenia (HIT) with Acute PE",
+    "stem": "A 66-year-old man who underwent total hip arthroplasty 7 days ago and has been receiving prophylactic subcutaneous unfractionated heparin develops acute dyspnea, pleuritic chest pain, and right calf swelling. CTPA confirms an acute bilateral lobar pulmonary embolism. His platelet count, which was 260,000/uL preoperatively, has dropped to 94,000/uL today. He has no fever, infection, active bleeding, or other new medications.\n\nVitals & Labs: BP 124/76 mmHg | HR 102/min | SpO2 94% on 2 L/min | Platelets 94,000/uL (64% drop on Day 7) | CrCl 78 mL/min | Normal PT/INR and fibrinogen | 4Ts Score = 8 (High Probability)\n\nWhile awaiting anti-PF4/heparin ELISA and serotonin release assay results, which of the following is the MOST appropriate immediate management?",
+    "options": [
+      "A. Switch unfractionated heparin to therapeutic enoxaparin 1 mg/kg SC every 12 hours and transfuse 1 unit of platelets",
+      "B. Stop all heparin products (including line flushes), initiate a non-heparin parenteral anticoagulant (argatroban, bivalirudin, or fondaparinux), and defer warfarin until platelets recover to >=150,000/uL",
+      "C. Start warfarin 10 mg daily immediately without parenteral anticoagulation to avoid further platelet drops",
+      "D. Continue IV unfractionated heparin until the serotonin release assay returns positive in 5 days",
+      "E. Hold all anticoagulation and place a permanent IVC filter because platelet count is below 100,000/uL"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: ASH HIT Guidelines). A >=50% platelet drop occurring 5-10 days after heparin exposure combined with new thrombosis (acute PE) and no alternative cause yields a High Probability 4Ts score (7-8). Immediate empiric therapy—WITHOUT waiting for PF4/SRA confirmation—requires stopping ALL heparin (including catheter flushes and LMWH, which cross-reacts with HIT antibodies [A]) and starting a therapeutic non-heparin anticoagulant (IV argatroban, IV bivalirudin, or SC fondaparinux; DOACs are an option once stabilized). Crucially, warfarin MUST NOT be initiated during acute thrombocytopenic HIT (C) because acute protein C depletion precipitates venous limb gangrene and skin necrosis—wait until platelets recover to >=150,000/uL with >=5 days overlap. Prophylactic platelet transfusion fuels thrombosis (A), and holding anticoagulation causes progressive fatal thrombosis (E)."
+  },
+  {
+    "id": 22,
+    "topic": "Acute PE Anticoagulation in Severe CKD (CrCl <30 mL/min)",
+    "stem": "A 72-year-old man with Stage 4 chronic kidney disease (Cockcroft-Gault CrCl 18 mL/min, not on dialysis), hypertension, and diabetes is admitted with a hemodynamically stable Category C1 acute segmental pulmonary embolism. He has no history of HIT or active bleeding.\n\nVitals & Labs: BP 134/78 mmHg | HR 88/min | SpO2 96% on room air | Weight 84 kg | Serum Cr 3.4 mg/dL | CrCl 18 mL/min | Platelets 210,000/uL | Baseline INR 1.0\n\nWhich of the following initial parenteral-to-oral anticoagulation regimens is SAFEST and most appropriate for his severe renal impairment?",
+    "options": [
+      "A. Subcutaneous fondaparinux 7.5 mg daily bridged to dabigatran 150 mg twice daily",
+      "B. Standard therapeutic enoxaparin 1 mg/kg SC every 12 hours bridged to edoxaban 60 mg daily",
+      "C. Continuous IV unfractionated heparin (aPTT- or anti-Xa-guided) bridged to warfarin (target INR 2.0-3.0)",
+      "D. Rivaroxaban 15 mg twice daily x 21 days followed by 20 mg daily",
+      "E. Aspirin 325 mg daily plus clopidogrel 75 mg daily to avoid renal drug accumulation"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: CHEST / ESC / 2026 AHA/ACC Renal Anticoagulation Guidance). In severe renal impairment (CrCl <30 mL/min, and especially <15-20 mL/min), unfractionated heparin (which is cleared primarily by reticuloendothelial/hepatic pathways rather than the kidney) bridged to warfarin (INR 2.0-3.0) is the safest, guideline-endorsed acute PE regimen. Why not others: Fondaparinux is strictly contraindicated at CrCl <30 mL/min, dabigatran (~80% renal clearance) is avoided/contraindicated for VTE at CrCl <30 (A), full-dose BID enoxaparin accumulates dangerously in CrCl <30 (requires 1 mg/kg once daily with anti-Xa monitoring if ever used) and edoxaban is contraindicated in CrCl <15-30/ESKD (B), rivaroxaban labeling advises avoiding use in VTE when CrCl <15-30 mL/min (D), and DAPT does not treat acute PE (E)."
+  },
+  {
+    "id": 23,
+    "topic": "Acute PE Anticoagulation in Severe Obesity (BMI >40 kg/m²)",
+    "stem": "A 49-year-old man with Class III obesity (weight 148 kg, BMI 46.2 kg/m²) and knee osteoarthritis presents with an acute symptomatic segmental pulmonary embolism (Category B2, normal RV size, normal biomarkers, sPESI = 0) 2 weeks after an uncomplicated outpatient knee arthroscopy. His renal and hepatic function are normal, and he asks whether he can be treated with a standard-dose oral DOAC or requires warfarin.\n\nVitals & Labs: BP 130/80 mmHg | HR 82/min | SpO2 97% on room air | Weight 148 kg | BMI 46.2 kg/m² | CrCl 128 mL/min | No APS or strong CYP3A4 inducers\n\nBased on the 2021 ISTH Guidance and contemporary PE guidelines, which of the following oral regimens is MOST appropriate?",
+    "options": [
+      "A. Standard-dose apixaban (10 mg BID x 7d -> 5 mg BID) or standard-dose rivaroxaban (15 mg BID x 21d -> 20 mg daily) without routine DOAC drug-level monitoring",
+      "B. Standard-dose dabigatran 150 mg twice daily as the preferred first-line DOAC in BMI >40 kg/m²",
+      "C. Standard-dose edoxaban 60 mg daily starting on Day 1 without parenteral lead-in",
+      "D. Double-dose apixaban (20 mg BID x 7d -> 10 mg BID) to adjust for body weight >120 kg",
+      "E. Fixed-dose enoxaparin capped at 100 mg twice daily regardless of actual body weight"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: 2021 ISTH SSC Guidance on DOACs in Obesity). Based on accumulating pharmacokinetic, subgroup, and real-world cohort evidence, the 2021 ISTH guidance states that STANDARD-DOSE apixaban or rivaroxaban are appropriate and effective for acute VTE treatment regardless of high BMI (>40 kg/m²) or weight (>120 kg), and routine peak/trough DOAC level monitoring is NOT recommended (A). Why not others: ISTH specifically recommends AGAINST dabigatran (B) and edoxaban (C) in BMI >40 kg/m² or weight >120 kg due to limited clinical data and concern for subtherapeutic exposure (plus edoxaban requires parenteral lead-in). Doubling DOAC doses (D) is unvalidated and dangerous, and if LMWH is used in severe obesity, weight-based dosing (1 mg/kg q12h) should NOT be arbitrarily capped (E)."
+  },
+ {
+    "id": 24,
+    "topic": "Life-Threatening Bleeding on Factor Xa Inhibitor (Reversal)",
+    "stem": "A 71-year-old man who was started on apixaban 10 mg twice daily 5 days ago for an acute lobar PE is brought to the emergency department with sudden-onset slurred speech, left hemiparesis, and progressive obtundation. His last dose of apixaban was 4 hours ago. Emergent non-contrast head CT reveals a 35-mL acute right putaminal intracerebral hemorrhage with surrounding edema.\n\nVitals & Labs: BP 178/98 mmHg | HR 84/min | GCS 11 | CrCl 66 mL/min | Platelets 225,000/uL | INR 1.3 | Last apixaban dose: 4 hours ago\n\nIn addition to stopping apixaban, controlling blood pressure, and considering a retrievable IVC filter while acute PE anticoagulation is held, which hemostatic reversal agent is MOST appropriate in current U.S. practice?",
+    "options": [
+      "A. IV idarucizumab 5 g",
+      "B. IV protamine sulfate 50 mg",
+      "C. IV vitamin K 10 mg plus fresh frozen plasma (FFP)",
+      "D. IV 4-factor prothrombin complex concentrate (4F-PCC)",
+      "E. IV andexanet alfa (Andexxa)"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: 2025 FDA Andexxa Safety Communication / ANNEXA-I / AHA ICH Guidance). For life-threatening hemorrhage (such as acute ICH) on an oral Factor Xa inhibitor (apixaban or rivaroxaban), immediate drug cessation plus IV 4-factor prothrombin complex concentrate (4F-PCC, e.g., 50 units/kg or institutional fixed-dose protocol) is the U.S. standard of care. Why not others: Andexanet alfa (Andexxa, E) was withdrawn from the U.S. market effective December 22, 2025, after the FDA concluded from ANNEXA-I and postmarketing data that its thromboembolic risks (including higher ischemic stroke, MI, and 30-day thrombosis-related death [2.5% vs 0.9%] compared with usual care/4F-PCC) outweighed its benefits. Idarucizumab (A) reverses ONLY dabigatran, protamine (B) reverses unfractionated heparin, and vitamin K/FFP (C) is for warfarin reversal. Because therapeutic anticoagulation must be held during acute ICH in a 5-day-old lobar PE, temporary retrievable IVC filter placement is also a Class 1 consideration."
+  },
+  {
+    "id": 25,
+    "topic": "Confirmed Acute PE in Pregnancy & Peripartum Management",
+    "stem": "A 32-year-old woman at 30 weeks' gestation presents with acute dyspnea, pleuritic chest pain, and tachycardia. Bilateral lower-extremity compression ultrasound is negative, and a low-dose ventilation-perfusion scan confirms a high-probability acute right lower lobe pulmonary embolism. She is hemodynamically stable with normal RV function, normal renal function (CrCl 124 mL/min), and weight 76 kg.\n\nVitals & Status: BP 116/72 mmHg | HR 102/min | SpO2 97% on room air | 30 weeks' gestation | Normal fetal heart tracing\n\nWhich of the following anticoagulation and delivery management plans is MOST appropriate?",
+    "options": [
+      "A. Initiate oral apixaban 10 mg BID x 7d -> 5 mg BID and continue until 36 weeks' gestation",
+      "B. Initiate weight-adjusted therapeutic LMWH (e.g., enoxaparin 1 mg/kg SC every 12 hours), continue throughout pregnancy and for at least 6 weeks postpartum (minimum 3 months total), and plan scheduled delivery holding therapeutic LMWH >=24 hours prior to neuraxial anesthesia",
+      "C. Initiate warfarin (target INR 2.0-3.0) because the first trimester has already passed",
+      "D. Treat with therapeutic LMWH for 4 weeks only and stop prior to delivery to eliminate postpartum hemorrhage risk",
+      "E. Place a permanent IVC filter and withhold all anticoagulation until after delivery"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: ASH Pregnancy VTE Guidelines / ESC / 2026 AHA/ACC PE Guideline). Weight-adjusted therapeutic LMWH (enoxaparin 1 mg/kg q12h or dalteparin) is the Class 1 anticoagulant of choice throughout pregnancy because it does not cross the placenta and carries lower bleeding/HIT/osteoporosis risk than UFH. Anticoagulation must continue throughout pregnancy AND for at least 6 weeks postpartum (minimum total duration 3 months), because the immediate postpartum period carries the highest VTE risk (D). Planned delivery with discontinuation of therapeutic LMWH >=24 hours prior to scheduled induction/cesarean allows safe neuraxial anesthesia without spinal hematoma. Note: Routine anti-Xa monitoring is not required in uncomplicated pregnancy. Why not others: DOACs cross the placenta and are contraindicated in pregnancy (and breastfeeding) (A); warfarin crosses the placenta causing fetal embryopathy/CNS hemorrhage throughout pregnancy (C; safe postpartum during breastfeeding); IVC filters do not treat acute PE (E)."
+  },
+  {
+    "id": 26,
+    "topic": "Estrogen/OCP-Provoked PE & Hormonal Contraception Overlap",
+    "stem": "A 27-year-old previously healthy woman who started a combined ethinyl estradiol/norgestimate oral contraceptive pill (OCP) 4 months ago for heavy menstrual bleeding and contraception presents with an acute symptomatic segmental pulmonary embolism (Category B2, normal RV, sPESI = 0). She has no family history of VTE, no cancer, and no recent surgery. You initiate apixaban 10 mg twice daily x 7 days followed by 5 mg twice daily.\n\nVitals & Labs: BP 114/70 mmHg | HR 82/min | SpO2 99% on room air | Hb 12.2 g/dL | Negative urine hCG\n\nWhich of the following counseling statements regarding anticoagulation duration and her oral contraceptive pill is MOST accurate?",
+    "options": [
+      "A. Continue lifelong indefinite anticoagulation because combined OCP-associated PE carries the same recurrence risk as unprovoked PE",
+      "B. Stop the combined OCP abruptly today even if it triggers severe heavy menstrual bleeding, and avoid all progestin-only contraception permanently",
+      "C. Treat with anticoagulation for 3-6 months (hormone-provoked VTE), allow her to continue hormonal therapy temporarily while fully anticoagulated to prevent rebound heavy menstrual bleeding/unintended pregnancy, and transition off estrogen to a progestin-only or non-hormonal method BEFORE stopping apixaban",
+      "D. Continue the combined estrogen-containing OCP indefinitely after stopping apixaban at 3 months",
+      "E. Order a full inherited thrombophilia panel today to decide whether to treat for 3 months vs lifelong"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: ISTH / ASH / CHEST VTE Guidelines). Estrogen-containing combined hormonal contraception is a reversible/transient provoking risk factor; once estrogen is discontinued, recurrence risk is low (~1-3%/yr) and a finite 3-6 month course of anticoagulation is recommended (A). A high-yield board pearl from ISTH/ASH guidelines: patients do NOT need to stop their OCP abruptly on Day 1 while therapeutically anticoagulated (EINSTEIN analysis showed no excess recurrent VTE on concurrent OAC + hormones), because abrupt cessation during high-dose DOAC loading frequently triggers severe rebound abnormal uterine bleeding and unintended pregnancy (B). Instead, transition to a safe non-estrogen method (levonorgestrel IUD, copper IUD, or progestin-only pill/implant) and discontinue estrogen at least 4 weeks BEFORE stopping anticoagulation (D). Acute thrombophilia panels are uninformative during acute clot/anticoagulation (E)."
+  },
+  {
+    "id": 27,
+    "topic": "Occult Malignancy & Thrombophilia Workup After Unprovoked PE",
+    "stem": "A 58-year-old man with no significant medical history presents with a first completely unprovoked bilateral lobar pulmonary embolism (Category C1). He has no B-symptoms, weight loss, hemoptysis, abdominal pain, or hematochezia. Complete blood count, comprehensive metabolic panel, urinalysis, and chest radiograph are completely normal. He had a normal screening colonoscopy 2 years ago. He is started on apixaban with plans for indefinite extended anticoagulation.\n\nVitals & Labs: BP 128/76 mmHg | HR 84/min | Hb 14.2 g/dL | Platelets 245,000/uL | Normal LFTs, calcium, and Cr | Normal CXR\n\nWhich of the following additional diagnostic workups is MOST appropriate?",
+    "options": [
+      "A. Perform age- and sex-appropriate limited cancer screening only (history, physical, basic labs, CXR, up-to-date routine screening) and avoid routine extensive CT abdomen/pelvis or acute inherited thrombophilia panels",
+      "B. Order routine contrast-enhanced CT of the abdomen and pelvis plus whole-body FDG-PET/CT to detect occult malignancy",
+      "C. Order an immediate inherited thrombophilia panel (Protein C, Protein S, Antithrombin III, Factor V Leiden, prothrombin G20210A) today during acute PE hospitalization",
+      "D. Order serum CEA, CA 19-9, and CA-125 tumor markers to screen for occult cancer",
+      "E. Perform upper endoscopy and bone marrow biopsy before discharge"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: SOME Trial [NEJM 2015] / ASH Thrombophilia Guidelines). In the landmark SOME RCT (Carrier et al., NEJM 2015, N=854), adding routine extensive CT abdomen/pelvis to a limited occult-cancer screening strategy (thorough history/physical, CBC, CMP, CXR, and age/sex-appropriate screening such as colonoscopy/mammography/PSA as indicated) did NOT increase cancer detection (4.5% vs 3.2%, p=0.28) and did NOT reduce cancer-related mortality while increasing radiation and incidentalomas (B). Similarly, tumor marker panels (D) lack diagnostic utility. Furthermore, per ASH 2023 Thrombophilia Guidelines, routine inherited thrombophilia testing is NOT recommended after an unprovoked PE where indefinite anticoagulation is already planned—and acute testing for Protein C, Protein S, and Antithrombin yields false-positive low levels during acute thrombosis and anticoagulation (C)."
+  },
+  {
+    "id": 28,
+    "topic": "Incidental Asymptomatic PE in Active Cancer (Category A)",
+    "stem": "A 64-year-old woman with stage IV colon adenocarcinoma currently receiving FOLFOX chemotherapy undergoes a routine restaging contrast-enhanced CT of the chest, abdomen, and pelvis. She reports feeling well with no dyspnea, chest pain, or cough. The scan unexpectedly demonstrates an acute intraluminal filling defect in the right upper lobe segmental pulmonary artery (Category A incidental PE) with a normal RV/LV ratio.\n\nVitals & Labs: BP 122/74 mmHg | HR 78/min | SpO2 98% on room air | Hb 11.4 g/dL | Platelets 175,000/uL | CrCl 72 mL/min | Resected primary colon tumor (no luminal GI lesion in situ)\n\nWhich of the following is the MOST appropriate management?",
+    "options": [
+      "A. Observe clinically without anticoagulation because she is completely asymptomatic",
+      "B. Start aspirin 81 mg daily and repeat CT chest in 3 months",
+      "C. Place a retrievable IVC filter without anticoagulation",
+      "D. Initiate full therapeutic anticoagulation (oral Factor Xa DOAC or weight-adjusted LMWH) using the same intensity and duration as symptomatic cancer-associated PE",
+      "E. Start prophylactic-dose enoxaparin 40 mg SC daily for 4 weeks"
+    ],
+    "answer": 3,
+    "rationale": "Correct: D (Evidence Anchor: CHEST / ASCO / 2026 AHA/ACC PE Guideline). In patients with active malignancy, incidental (asymptomatic, Category A) segmental or more proximal pulmonary embolism carries essentially the SAME risk of recurrent VTE and mortality as symptomatic PE. All major guidelines (AHA/ACC, CHEST, ASCO, ESC) assign a strong recommendation to treat incidental proximal/segmental cancer-associated PE with full therapeutic anticoagulation (Factor Xa DOAC or LMWH; here her primary colon tumor is resected so apixaban/rivaroxaban/edoxaban or LMWH are appropriate) for >=6 months and while cancer remains active. Why not others: Surveillance without anticoagulation (A), aspirin (B), IVC filters without bleeding contraindication (C), and prophylactic dosing (E) leave patients at high risk of fatal recurrent PE."
+  },
+  {
+    "id": 29,
+    "topic": "Acute RV Failure Resuscitation & Airway Pitfalls (Category E PE)",
+    "stem": "A 62-year-old man with no history of recent surgery, trauma, or bleeding presents to the ED with syncope and severe dyspnea. CTPA reveals a massive saddle PE with severe RV dilation (RV/LV ratio 1.8) and flattening of the interventricular septum bowing into the left ventricle. He is awake and conversant in short phrases, diaphoretic, and hypotensive with markedly elevated jugular venous pressure.\n\nVitals & Labs: BP 78/48 mmHg | HR 128/min | RR 28/min | SpO2 88% on 6 L/min NC | Lactate 4.4 mmol/L | Hb 13.8 g/dL | Platelets 240,000/uL | No lysis contraindications\n\nWhich of the following immediate ICU resuscitation and reperfusion bundles is MOST appropriate?",
+    "options": [
+      "A. Rapidly infuse 3 liters of isotonic normal saline to boost RV preload, perform immediate rapid-sequence intubation with propofol, and defer thrombolysis until BP stabilizes",
+      "B. Initiate IV norepinephrine to restore RV coronary perfusion pressure, support oxygenation with high-flow nasal cannula (avoiding unnecessary intubation), avoid aggressive fluid boluses (>500 mL), and administer systemic thrombolysis (e.g., IV alteplase 100 mg over 2h) alongside IV UFH",
+      "C. Start IV phenylephrine monotherapy and IV furosemide 80 mg to unload the dilated right ventricle",
+      "D. Start IV nitroglycerin infusion to lower pulmonary vascular resistance and wait for IV heparin to dissolve the clot",
+      "E. Intubate immediately with high PEEP (15 cm H2O) to recruit alveoli and reverse hypoxemia"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2026 AHA/ACC Category E Hemodynamic Management / ESC Acute PE Guideline). In massive (Category E) PE, acute pulmonary vascular obstruction causes RV overdistension, leftward septal shift (interventricular dependence), impaired LV filling, and systemic hypotension—triggering a lethal 'RV death spiral' of RV ischemia. Optimal resuscitation requires: (1) early IV norepinephrine (restores systemic MAP and right coronary perfusion pressure without worsening tachycardia); (2) oxygen via high-flow nasal cannula while AVOIDING intubation/positive-pressure ventilation unless strictly refractory (induction agents drop systemic vascular resistance and positive intrathoracic pressure/high PEEP crush venous return and raise PVR, frequently triggering cardiac arrest [A, E]); (3) strictly avoiding large fluid boluses (>500 mL worsens RV overdistension and LV compression [A]); and (4) prompt systemic thrombolysis (Class 1 in Category E without bleeding contraindications). Why not others: Phenylephrine (C) increases PVR without inotropic benefit, and systemic nitroglycerin (D) causes catastrophic hypotension."
+  },
+  {
+    "id": 30,
+    "topic": "Non-Thrombotic PE: Fat Embolism Syndrome",
+    "stem": "A 26-year-old man who sustained a closed right femoral shaft fracture in a motorcycle collision 36 hours ago (currently in skeletal traction awaiting operative fixation) develops acute tachypnea, hypoxemia, fever, and acute confusion/agitation. Physical examination reveals a non-blanching petechial rash across his bilateral axillae, anterior upper chest, and palpebral conjunctivae. Urgent CT pulmonary angiography shows NO intraluminal pulmonary arterial filling defects, instead showing diffuse patchy bilateral ground-glass opacities and interlobular septal thickening.\n\nVitals & Labs: Temp 38.6°C | BP 116/72 mmHg | HR 118/min | RR 26/min | SpO2 87% on room air | Hb 9.4 g/dL (down from 12.6) | Platelets 98,000/uL | CTPA: Negative for thromboembolism\n\nWhich of the following is the MOST likely diagnosis and appropriate management?",
+    "options": [
+      "A. Acute submassive thromboembolic PE missed on CTPA — administer IV alteplase 100 mg",
+      "B. Acute thromboembolic PE — initiate full-dose therapeutic IV unfractionated heparin immediately",
+      "C. Fat Embolism Syndrome (FES) — provide supportive respiratory/hemodynamic care and proceed with early definitive orthopedic fracture stabilization, avoiding therapeutic anticoagulation or thrombolysis",
+      "D. Amniotic fluid embolism — administer IV tranexamic acid and fresh frozen plasma",
+      "E. Septic pulmonary emboli — administer IV vancomycin plus piperacillin-tazobactam and defer fracture fixation for 2 weeks"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: Gurd & Wilson Criteria / Non-Thrombotic PE). The classic triad occurring 24-72 hours after long-bone or pelvic fracture—acute hypoxemic respiratory distress, neurological dysfunction (confusion/agitation), and a pathognomonic petechial rash over the axillae, anterior chest, neck, and conjunctivae—accompanied by fever, anemia, thrombocytopenia, and ground-glass opacities without filling defects on CTPA is diagnostic of Fat Embolism Syndrome (FES). Pathophysiology involves both mechanical marrow fat globule obstruction and toxic free fatty acid-induced pneumonitis/endothelial injury. Management is strictly SUPPORTIVE (oxygen, lung-protective ventilation if ARDS develops, fluid/hemodynamic support) plus early definitive orthopedic stabilization (which reduces ongoing marrow embolization). Why not others: Systemic thrombolysis (A) and therapeutic anticoagulation (B) provide NO benefit in fat embolism and cause severe hemorrhage in trauma/fracture patients."
+  }
+]
