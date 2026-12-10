@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "topic": "Recent Myocardial Infarction & Elective Surgery Timing",
+    "stem": "A 67-year-old man who sustained a non-ST-elevation myocardial infarction (NSTEMI) 35 days ago—managed medically without percutaneous coronary intervention due to diffuse small-vessel disease—presents for preoperative cardiovascular evaluation prior to an elective right total knee arthroplasty for chronic osteoarthritis. He is currently pain-free on aspirin, clopidogrel, atorvastatin 80 mg, metoprolol succinate, and lisinopril. His LVEF is 55%.\n\nClinical Data: Medically Managed NSTEMI 35 Days Ago (No PCI) | Scheduled for Elective Total Knee Arthroplasty | Pain-Free | LVEF 55%\n\nUnder the 2024 AHA/ACC Perioperative Guideline (Step 1), what is the Class 1 recommendation regarding surgical timing?",
+    "options": [
+      "A. Clear him for elective knee arthroplasty next week because 30 days have passed since his MI",
+      "B. Order an immediate pharmacologic nuclear stress test and proceed if ischemia is mild",
+      "C. Postpone elective noncardiac surgery until at least >=60 days (>=8 weeks) have elapsed after his acute myocardial infarction (Class 1, LOE B-NR—Livhits cohort: post-op MI 18.7% at 31-60d vs 8.4% at 61-90d)",
+      "D. Proceed directly to surgery if he receives a preoperative dobutamine echocardiogram",
+      "E. Switch clopidogrel to prasugrel and proceed to surgery within 2 weeks"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: Livhits Post-MI Cohort [Ann Surg 2011] / 2024 AHA/ACC Perioperative Guideline). Recent acute myocardial infarction (<=60 days) is a Class 1 Active Cardiac Condition requiring postponement of elective noncardiac surgery. In the 563,842-patient Livhits cohort, 30-day postoperative MI rates were 32.8% when surgery occurred 0-30 days post-MI and 18.7% at 31-60 days, dropping sharply to 8.4% at 61-90 days and 5.9% at >90 days (with 30-day mortality falling from 14.2% to <5% after 60 days). Wait at least >=60 days (>=8 weeks) before elective NCS. Why not others: A normal stress test does not override the myocardial vulnerability of a recent (<60-day) MI. Only emergent (<2h) life- or limb-threatening surgery bypasses this delay window."
+  },
+  {
+    "id": 2,
+    "topic": "Time-Sensitive Surgery After Drug-Eluting Stent (DES)",
+    "stem": "A 64-year-old woman underwent elective PCI with a contemporary 2nd-generation drug-eluting stent (DES) to her mid-RCA 4 months (120 days) ago for stable angina. Yesterday, a colonoscopy revealed a non-obstructing, biopsy-proven adenocarcinoma of the ascending colon. Her surgical oncologist classifies hemicolectomy as time-sensitive (delaying an additional 2 months risks tumor progression) and states clopidogrel must be held for the resection, though aspirin 81 mg can be continued.\n\nClinical Data: Elective 2nd-Gen DES 4 Months Ago | Time-Sensitive Colon Cancer Resection | Surgeon Must Hold Clopidogrel but Can Continue Aspirin 81 mg\n\nBased on the 2024 AHA/ACC Perioperative Guideline (Hawn, Egholm, POISE-2 PCI), what is the most appropriate multidisciplinary plan?",
+    "options": [
+      "A. Strictly prohibit surgery until 12 full months after elective DES implantation regardless of cancer progression",
+      "B. Proceed with time-sensitive colon resection now (Class 2a at >=3 to <6 months with modern DES when surgical delay risk exceeds stent thrombosis risk—Egholm), CONTINUE Aspirin 81 mg perioperatively (Class 1—POISE-2 PCI: -50% MI), hold clopidogrel for 5 days pre-op, and resume clopidogrel within 24 hours post-op",
+      "C. Stop both aspirin and clopidogrel 7 days before surgery and bridge with subcutaneous enoxaparin",
+      "D. Proceed only if a bare-metal stent is placed inside the DES first",
+      "E. Surgery between 3 and 6 months after DES is Class 3: Harm even for time-sensitive oncology procedures"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: Hawn VA Cohort / Egholm Western Denmark DES / POISE-2 PCI). For contemporary drug-eluting stents (DES), the 2024 AHA/ACC Guideline stratifies timing sharply: <30 days (or <3 months if P2Y12 must be stopped) is Class 3: Harm; >=3 to <6 months is Class 2a, LOE B-NR for time-sensitive surgery when delay risk outweighs thrombosis risk (Egholm Western Denmark DES registry showed excess MACE concentrated in months 0-3, normalizing after 3 months); and >=6 months (>=12 months if ACS PCI) is Class 1 for elective NCS (Hawn). Always CONTINUE Aspirin 81 mg perioperatively in stented patients (Class 1; POISE-2 PCI subgroup cut death/MI 50%), hold clopidogrel 5 days, and restart within 24 hours post-op. Why not others: Heparin/LMWH bridging does NOT protect against platelet-mediated coronary stent thrombosis and dramatically increases surgical hemorrhage."
+  },
+  {
+    "id": 3,
+    "topic": "Low-Risk Surgery & Preoperative Testing Restraint",
+    "stem": "A 72-year-old woman with well-controlled hypertension and hyperlipidemia—no history of CAD, heart failure, stroke, diabetes, or CKD—is scheduled for outpatient cataract extraction under topical anesthesia. She walks 2 miles daily without symptoms. Her RCRI score is 0 and her AUB-HAS2 score is 0 (<1% 30-day MACE). The ambulatory surgery center asks whether she needs a preoperative 12-lead ECG, basic metabolic panel, and stress test.\n\nClinical Data: Age 72 | HTN & Hyperlipidemia Only | RCRI = 0, AUB-HAS2 = 0 (<1% MACE) | Scheduled for Low-Risk Cataract Surgery\n\nUnder the 2024 AHA/ACC Guideline and the Schein randomized trial (N=19,557), what is the correct preoperative testing recommendation?",
+    "options": [
+      "A. Obtain a routine 12-lead ECG and basic metabolic panel because all patients >=65 years require pre-op testing",
+      "B. Order a preoperative NT-proBNP and resting TTE prior to cataract surgery",
+      "C. Proceed directly to cataract surgery with NO routine preoperative 12-lead ECG, laboratory testing, or cardiac imaging (Class 3: No Benefit—Schein RCT: identical 31.3 per 1,000 events, RR 1.00)",
+      "D. Order an exercise treadmill ECG to document functional capacity",
+      "E. Obtain a preoperative Coronary CTA to exclude silent CAD"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: Schein Cataract Pre-Op Testing RCT [NEJM 2000] / RCRI & AUB-HAS2). In asymptomatic patients undergoing low-risk noncardiac procedures (<1% 30-day MACE, such as cataract surgery, endoscopy, or superficial dermatologic/breast surgery), routine preoperative 12-lead ECG, laboratory panels, biomarkers, and cardiac imaging are strictly Class 3: No Benefit. In the landmark Schein RCT (N=19,557 cataract operations), perioperative medical events were identical at 31.3 per 1,000 in tested vs untested arms (RR 1.00). Preoperative ECG is Class 2a specifically for patients with known CVD undergoing elevated-risk NCS. Why not others: Routine testing before low-risk procedures adds zero safety, drives incidental false-positive cascades, and causes unnecessary delays."
+  },
+  {
+    "id": 4,
+    "topic": "High-Risk Clinical Modifiers: Recent Stroke & Severe OSA",
+    "stem": "A 68-year-old man is evaluated for an elective total hip arthroplasty. Two months (65 days) ago, he suffered an acute left MCA ischemic stroke from which he has recovered well. He also has severe untreated obstructive sleep apnea (STOP-Bang score 6; loud snoring, witnessed apneas, daytime somnolence). His RCRI score is 1 (cerebrovascular disease alone).\n\nClinical Data: Acute Ischemic Stroke 2 Months Ago | Severe OSA (STOP-Bang = 6) | RCRI = 1 | Scheduled for Elective Total Hip Arthroplasty\n\nHow should these two high-risk clinical modifiers (Step 2B) guide surgical timing and perioperative care?",
+    "options": [
+      "A. Proceed with elective hip arthroplasty next week because his RCRI score is only 1",
+      "B. Postpone elective surgery for at least >=6 to 9 months (minimum >=3 months) after his acute ischemic stroke due to impaired cerebral autoregulation (Jorgensen cohort: 14-fold MACE at <3m, 5-fold at 3-6m), AND formally address his severe OSA with continuous postoperative CPAP and pulse oximetry (POSA: severe OSA doubles 30-day MINS/AFib/cardiac death, aHR 2.23)",
+      "C. Wait 14 days after ischemic stroke and skip OSA screening because OSA does not affect cardiovascular outcomes",
+      "D. Proceed next week if he starts preoperative clonidine to prevent stroke recurrence",
+      "E. Delay surgery only if he also has insulin-dependent diabetes"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: Jorgensen Stroke Cohort [JAMA 2014] / POSA Study [JAMA 2019]). Step 2B emphasizes high-risk clinical modifiers NOT fully captured by standard RCRI scoring: (1) Prior acute ischemic stroke—in the 481,183-surgery Danish cohort (Jorgensen et al., JAMA 2014), 30-day MACE was increased 14-fold when elective surgery occurred <3 months post-stroke (OR 14.23), 5-fold at 3-6 months (OR 4.85), and 3-fold at 6-12 months before stabilizing at 9 months -> delay elective NCS >=6-9 months (minimum >=3 months); (2) Severe OSA—in POSA (JAMA 2019, N=1,218), severe OSA doubled 30-day MINS, AFib, HF, and cardiac death (30.1% vs 14.2%; aHR 2.23) -> mandate continuous postoperative CPAP and oximetry. Why not others: Standard RCRI gives only 1 point for prior stroke regardless of recency—catching the 6-9 month post-stroke delay rule is a classic ABIM clinical judgment test."
+  },
+  {
+    "id": 5,
+    "topic": "Structured Functional Capacity (DASI) vs. Subjective METs",
+    "stem": "A 69-year-old man with stable CAD and insulin-treated type 2 diabetes (RCRI = 3, elevated risk >=1% MACE) is scheduled for elective open sigmoid colectomy for recurrent diverticulitis. During a quick office visit, he says he 'gets around fine,' and a trainee subjectively estimates >=4 METs. However, when you administer the structured 12-item Duke Activity Status Index (DASI), his score is 24 (and he cannot climb 2 flights of stairs without stopping).\n\nClinical Data: Open Colectomy | RCRI = 3 (Elevated Risk) | Subjective Estimate: >=4 METs | Structured DASI Score = 24 (<=34) | Unable to Climb 2 Flights\n\nBased on the METS Study (Lancet 2018) and the 2024 AHA/ACC Guideline, what is the best next step?",
+    "options": [
+      "A. Rely on the trainee's subjective >=4 METs estimate and proceed directly to surgery without biomarker assessment",
+      "B. Recognize that subjective clinician METs estimation has only 19% sensitivity for poor objective fitness (METS Study) and that DASI <=34 indicates poor functional capacity -> apply the Step 3 Biomarker Gatekeeper by measuring preoperative BNP/NT-proBNP and/or baseline hs-cTn (Class 2a, LOE B-NR)",
+      "C. Proceed directly to preoperative invasive coronary angiography",
+      "D. Cancel colectomy permanently because DASI <=34 is an absolute contraindication to surgery",
+      "E. Order an immediate resting TTE and Coronary CTA instead of biomarkers"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: METS Study [Wijeysundera, Lancet 2018] / BASEL-PMI). A signature paradigm shift of the 2024 AHA/ACC Guideline is replacing unstructured clinician METs estimation with the structured 12-item Duke Activity Status Index (DASI, Class 2a). In the international METS Study (N=1,401), subjective clinician assessment had only 19.2% sensitivity for detecting poor cardiopulmonary fitness (peak VO2 <14 mL/kg/min) and did NOT predict 30-day death or MI (p=0.33), whereas DASI (cutoff <=34) independently predicted 30-day death/MI alongside NT-proBNP. When elevated-risk patients have DASI <=34 (or cannot climb 2 flights, BASEL-PMI), proceed to the Step 3 Biomarker Gatekeeper (pre-op BNP/NT-proBNP and/or baseline hs-cTn, Class 2a). Why not others: Had his DASI score been >34 (adequate functional capacity), he would proceed directly to surgery on GDMT without biomarkers or stress testing."
+  },
+  {
+    "id": 6,
+    "topic": "Preoperative Biomarker Gatekeeper (NT-proBNP & Baseline hs-cTn)",
+    "stem": "A 71-year-old woman with peripheral artery disease, hypertension, and insulin-dependent type 2 diabetes (RCRI = 2, elevated risk) is scheduled for elective infrainguinal arterial bypass. Because her structured DASI score is 27 (<=34, limited by claudication), you obtain preoperative biomarkers per the 2024 AHA/ACC Biomarker Gatekeeper: her NT-proBNP is 165 ng/L and her preoperative baseline hs-cTnT is 24 ng/L (99th percentile URL 14 ng/L; she is completely asymptomatic with a normal baseline ECG).\n\nLabs & Data: Infrainguinal Bypass | RCRI = 2 | DASI = 27 (<=34) | Pre-Op NT-proBNP = 165 ng/L (<300) | Pre-Op Baseline hs-cTnT = 24 ng/L (Chronically Mildly Elevated, Asymptomatic)\n\nHow do the VISION NT-proBNP cohort, Rodseth meta-analysis, and BASEL-PMI study guide your interpretation of these two preoperative biomarkers?",
+    "options": [
+      "A. Cancel surgery immediately and send her for emergent coronary angiography because baseline hs-cTnT is 24 ng/L",
+      "B. Order a dobutamine stress echocardiogram because every patient with DASI <=34 requires stress imaging regardless of NT-proBNP",
+      "C. Her normal NT-proBNP (<300 ng/L; BNP equivalent <92 ng/L) predicts low 30-day MACE (~1%-1.5%) and allows bypassing preoperative stress testing (VISION / Rodseth); meanwhile, her baseline hs-cTnT of 24 ng/L identifies chronic myocardial injury (present in 15%-25% of older vascular patients) and serves as an essential baseline reference so 24-48h postoperative hs-cTn surveillance accurately detects an acute delta rise (MINS, BASEL-PMI)",
+      "D. Ignore both results because biomarkers are Class 3: No Benefit before vascular surgery",
+      "E. Postpone surgery until NT-proBNP falls below 20 ng/L"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: VISION NT-proBNP [2020] / Rodseth Meta-Analysis [2014] / BASEL-PMI [2018]). Preoperative BNP/NT-proBNP and baseline hs-cTn carry Class 2a, LOE B-NR recommendations in elevated-risk patients with poor/unknown functional capacity (DASI <=34). Per Rodseth (JACC 2014) and VISION NT-proBNP (N=10,402), NT-proBNP <300 ng/L (or BNP <92 ng/L) defines low 30-day risk (~1%-1.5%) allowing safe bypass of stress testing, whereas >=300 / >=92 ng/L predicts a 3- to 7-fold jump in MACE. Equally important, BASEL-PMI (Circulation 2018) proved 15%-25% of older vascular/thoracic patients have chronic baseline hs-cTn elevation—obtaining a pre-op baseline prevents misclassifying chronic elevation as acute postoperative MINS (defined as acute delta >=14 ng/L above baseline). Why not others: Chronic stable pre-op troponin elevation without ischemic symptoms or ECG changes does NOT warrant emergent catheterization."
+  },
+  {
+    "id": 7,
+    "topic": "Severe Aortic Stenosis: Asymptomatic vs. Symptomatic NCS",
+    "stem": "You are asked to evaluate two 75-year-old patients with echocardiographically confirmed severe aortic stenosis (AVA 0.85 cm², Vmax 4.2 m/s, mean gradient 44 mmHg, LVEF 62%) before elective noncardiac surgery. Patient A is completely asymptomatic (walks 30 minutes daily without angina, dyspnea, or presyncope) and needs an elective laparoscopic cholecystectomy. Patient B has progressive exertional dyspnea and lightheadedness walking one block and needs an elective right colectomy.\n\nClinical Data: Both: Severe AS (AVA 0.85 cm², Vmax 4.2 m/s, LVEF 62%) | Patient A: Asymptomatic, Laparoscopic Cholecystectomy | Patient B: Symptomatic (Dyspnea/Presyncope), Elective Colectomy\n\nBased on the 2024 AHA/ACC Perioperative Guideline and the Tashiro / Mayo Severe AS cohort, how should management differ?",
+    "options": [
+      "A. Both Patient A and Patient B must undergo surgical aortic valve replacement (SAVR) before any noncardiac surgery",
+      "B. Both Patient A and Patient B can proceed directly to elective noncardiac surgery without aortic valve intervention",
+      "C. Patient A (Asymptomatic Severe AS with LVEF >=50%): Reasonable to proceed with elective low-to-intermediate risk NCS with careful invasive hemodynamic monitoring (Class 2a—Tashiro: 30d mortality 3.3% vs 2.7%, p=0.73); Patient B (Symptomatic Severe AS): Postpone elective NCS and perform TAVR or SAVR first (Class 1—symptomatic severe AS carries 28.3% 30d MACE)",
+      "D. Patient A requires TAVR first; Patient B can proceed directly to colectomy with phenylephrine infusion",
+      "E. Perform balloon aortic valvuloplasty alone in Patient A and defer surgery permanently in Patient B"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: Tashiro / Mayo Severe AS Cohort [Mayo Clin Proc 2014]). Symptom status dictates severe aortic stenosis perioperative management: (1) Symptomatic severe AS (Patient B) is an Active Cardiac Condition (28.3% 30-day MACE and 9.4% mortality in Tashiro) requiring TAVR or SAVR BEFORE elective elevated-risk NCS (Class 1; or TAVR/BAV bridge if time-sensitive, Class 2a); (2) Asymptomatic severe AS with normal LVEF >=50% (Patient A) had 30-day mortality (3.3% vs 2.7%, p=0.73) and MACE (12.0% vs 10.7%, p=0.41) similar to matched controls, so proceeding with elective low-to-intermediate risk NCS using careful invasive hemodynamic monitoring is reasonable (Class 2a). Why not others: Resting TTE is Class 1 ONLY for suspected new/worsening HF, unexplained dyspnea, or suspected moderate-to-severe valve disease (if no TTE within 1 year), and Class 3: No Benefit as a routine screen."
+  },
+  {
+    "id": 8,
+    "topic": "Preoperative Coronary CTA & Stress Imaging Restraint",
+    "stem": "A 66-year-old man with hypertension, hyperlipidemia, and stage 3 CKD (RCRI = 2) is scheduled for elective open abdominal aortic aneurysm repair. On structured assessment, his DASI score is 44 (>34; he plays doubles tennis and climbs 3 flights of stairs without any chest pain or dyspnea). A surgical colleague asks you to order a preoperative Coronary CT Angiogram (CCTA) or a regadenoson nuclear SPECT scan 'just to be sure his coronaries are clear before vascular surgery.'\n\nClinical Data: Elective Open AAA Repair | RCRI = 2 | Structured DASI = 44 (>34, Plays Doubles Tennis, Asymptomatic) | Colleague Requesting Pre-Op CCTA or Stress SPECT\n\nBased on the 2024 AHA/ACC Perioperative Guideline, Coronary CTA VISION, and Pappas et al., what is the most appropriate response?",
+    "options": [
+      "A. Order a preoperative Coronary CTA because CCTA improves risk stratification before major vascular surgery",
+      "B. Order a regadenoson nuclear SPECT scan because all vascular surgery patients require Class 1 stress testing",
+      "C. Decline both tests and proceed to AAA repair on optimized GDMT: routine preoperative CCTA is Class 3: No Benefit (Coronary CTA VISION overestimated risk in 82 per 1,000 patients), and stress testing is Class 3: No Benefit when functional capacity is adequate (DASI >34)—stress imaging is downgraded to Class 2b ONLY if BOTH DASI <=34 AND biomarkers are abnormal and testing will alter management",
+      "D. Order an exercise stress echocardiogram and delay AAA repair by 2 months",
+      "E. Proceed directly to diagnostic left heart catheterization"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: Coronary CTA VISION [BMJ 2015] / Pappas et al. [2023] / 2024 AHA/ACC Guideline). The 2024 AHA/ACC Guideline sets a high bar against low-value preoperative cardiac imaging: (1) Routine preoperative Coronary CTA is Class 3: No Benefit after Coronary CTA VISION (N=955) proved adding CCTA to RCRI led to inappropriate risk overestimation in 82 per 1,000 patients who never had an event, risking harmful stenting delays; (2) Preoperative stress imaging is Class 3: No Benefit when functional capacity is adequate (DASI >34), and even in poor capacity (DASI <=34) was downgraded to Class 2b ONLY if biomarkers are ALSO elevated and results will change perioperative management (supported by Pappas et al., N=136,935 showing zero causal mortality benefit from stress testing). Why not others: Even before major open vascular surgery (AAA repair), adequate functional capacity (DASI >34) without active cardiac symptoms bypasses noninvasive stress testing and CCTA."
+  },
+  {
+    "id": 9,
+    "topic": "Prophylactic Preoperative Coronary Revascularization (CARP)",
+    "stem": "A 69-year-old man scheduled for elective open infrarenal abdominal aortic aneurysm (5.9-cm) repair previously underwent coronary angiography 6 months ago for mild chronic exertional angina (now completely controlled on metoprolol succinate, amlodipine, atorvastatin 80 mg, and aspirin). Angiography showed an 80% mid-LAD stenosis and 75% mid-RCA stenosis, with NO unprotected left main stenosis (<20%) and normal LVEF (58%). The vascular team asks whether prophylactic PCI of the LAD and RCA before AAA repair will lower his perioperative MI and mortality risk.\n\nClinical Data: Elective 5.9-cm AAA Repair | Stable 2-Vessel CAD (80% Mid-LAD, 75% RCA) | NO Left Main Disease | LVEF 58% | Controlled Mild Angina\n\nBased on the CARP trial, DECREASE-V, and the 2024 AHA/ACC Perioperative Guideline, what is the evidence-based recommendation?",
+    "options": [
+      "A. Perform prophylactic PCI of the LAD and RCA first, then delay AAA repair by 6 months",
+      "B. Perform prophylactic CABG before AAA repair to prevent perioperative MI",
+      "C. Do NOT perform routine prophylactic preoperative PCI or CABG (Class 3: No Benefit, LOE A—CARP proved prophylactic revascularization before vascular surgery did NOT reduce 30-day MI [11.6% vs 14.3%], 30-day death [3.1% vs 3.4%], or 2.7-year mortality [22% vs 23%] while delaying surgery 36 days and introducing DAPT/stent thrombosis risk); proceed to AAA repair on optimized GDMT",
+      "D. Perform balloon angioplasty without stenting 48 hours prior to AAA repair",
+      "E. Prophylactic PCI is Class 1 before AAA repair whenever any epicardial stenosis exceeds 70%"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: CARP Trial [NEJM 2004] / DECREASE-V Pilot [JACC 2007]). In stable CAD scheduled for noncardiac surgery (including major vascular surgery), routine prophylactic preoperative coronary revascularization (PCI or CABG) solely to reduce perioperative cardiac risk is strictly Class 3: No Benefit, LOE A. In the landmark CARP RCT (N=510 vascular surgery patients with >=70% CAD excluding >=50% left main or LVEF <20%), revascularization failed to reduce 30-day MI (11.6% vs 14.3%, p=0.37), 30-day mortality (3.1% vs 3.4%), or 2.7-year mortality (22% vs 23%; RR 0.98) while delaying surgery 36 days. DECREASE-V confirmed identical futility even with extensive multi-territory ischemia. Reserve pre-op revascularization strictly for independent Class 1 indications (ACS, unstable angina, or unprotected Left Main >=50%). Why not others: Stenting stable non-left-main CAD before AAA repair creates a massive DAPT bleeding vs. acute stent thrombosis trap without lowering perioperative risk."
+  },
+  {
+    "id": 10,
+    "topic": "Day-0 Beta-Blocker Harm, Clonidine & Statin Continuation",
+    "stem": "A 70-year-old man with peripheral artery disease and hypertension (RCRI = 2) is scheduled for elective femoral-popliteal bypass surgery tomorrow morning. His current medications include atorvastatin 40 mg daily and amlodipine 10 mg daily; he is completely beta-blocker naive (resting HR 76 bpm, BP 132/76 mmHg). To 'protect his heart during surgery,' a resident writes orders for: (1) metoprolol succinate 100 mg PO 2 hours before incision tomorrow morning; (2) transdermal clonidine 0.2 mg/day; and (3) holding atorvastatin while NPO.\n\nClinical Data: Elective Fem-Pop Bypass Tomorrow | Beta-Blocker Naive (HR 76, BP 132/76) | Chronic Atorvastatin 40 mg | Proposed: Day-0 Metoprolol + Clonidine + Hold Statin\n\nWhich modification correctly fixes all three orders under the 2024 AHA/ACC Perioperative Guideline (POISE-1, POISE-2, VISION Statin)?",
+    "options": [
+      "A. Approve all three orders because Day-0 metoprolol and clonidine reduce perioperative mortality",
+      "B. CANCEL Day-0 metoprolol (Class 3: Harm, LOE A—POISE-1 proved Day-0 beta-blocker initiation doubles stroke [HR 2.17] and increases all-cause death 33% [HR 1.33]), CANCEL clonidine (Class 3: No Benefit/Harm—POISE-2 tripled nonfatal cardiac arrest [HR 3.20] and raised hypotension), and CONTINUE chronic atorvastatin uninterrupted through surgery (Class 1—VISION: -42% 30-day mortality)",
+      "C. Keep Day-0 metoprolol 100 mg but cancel clonidine and hold atorvastatin",
+      "D. Keep clonidine and atorvastatin but double Day-0 metoprolol to 200 mg",
+      "E. Cancel atorvastatin and clonidine, and start IV esmolol bolus immediately before induction"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: POISE-1 [Lancet 2008] / POISE-2 Clonidine [NEJM 2014] / VISION Statin). All three proposed orders violate core evidence anchors: (1) Initiating de novo beta-blockers on the day of surgery is Class 3: Harm, LOE A—POISE-1 (N=8,351) proved Day-0 extended-release metoprolol doubled 30-day stroke (1.0% vs 0.5%; HR 2.17) and increased 30-day mortality by 33% (3.1% vs 2.3%; HR 1.33) via severe hypotension/bradycardia (whereas chronic beta-blockers ARE continued [Class 1], and new indicated beta-blockers must be started >=7 days [ideally 2-4 wks] pre-op [Class 2b]); (2) Perioperative clonidine is Class 3: No Benefit/Harm (POISE-2: HR 3.20 nonfatal cardiac arrest, HR 1.32 hypotension, zero MI/death reduction); (3) Chronic statins MUST be continued through surgery (Class 1; VISION Statin: -42% 30-day mortality)."
+  },
+  {
+    "id": 11,
+    "topic": "Perioperative SGLT2 Inhibitor Hold (eDKA Prevention)",
+    "stem": "A 65-year-old man with HFrEF (LVEF 36%) and stage 3a CKD—WITHOUT type 2 diabetes mellitus (HbA1c 5.5%)—is scheduled for elective laparoscopic partial nephrectomy next week. His home medications include sacubitril/valsartan, carvedilol, spironolactone, atorvastatin 40 mg, and empagliflozin 10 mg daily. A colleague asks whether empagliflozin can be continued through surgery since the patient does not have diabetes, and whether ertugliflozin has the same hold window.\n\nClinical Data: Non-Diabetic HFrEF (LVEF 36%, HbA1c 5.5%) | Taking Empagliflozin 10 mg QD | Scheduled for Elective Partial Nephrectomy\n\nUnder the 2024 AHA/ACC Perioperative Guideline, what is the Class 1, LOE C-LD recommendation for SGLT2 inhibitors?",
+    "options": [
+      "A. Continue empagliflozin up to the morning of surgery because perioperative euglycemic DKA occurs only in type 1 diabetes",
+      "B. Withhold empagliflozin for 3 days prior to scheduled surgery (3 days for dapagliflozin, empagliflozin, canagliflozin, or sotagliflozin; 4 days for ertugliflozin) REGARDLESS of diabetes, HF, or CKD indication (Class 1, LOE C-LD) to prevent perioperative euglycemic DKA, monitoring ketones/anion gap if NPO and resuming only once oral intake and volume are stable",
+      "C. Withhold empagliflozin only on the morning of surgery (24 hours)",
+      "D. Withhold empagliflozin for 14 days preoperatively and replace with sliding-scale glipizide",
+      "E. Hold ertugliflozin for 1 day and empagliflozin for 7 days"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2024 AHA/ACC Perioperative Guideline / FDA SGLT2i eDKA Advisory). A landmark Class 1, LOE C-LD mandate in the 2024 AHA/ACC Guideline requires withholding SGLT2 inhibitors prior to scheduled noncardiac surgery—3 days before surgery for dapagliflozin, empagliflozin, canagliflozin, and sotagliflozin, and 4 days before surgery for ertugliflozin—across ALL indications (T2DM, HFrEF/HFpEF, and CKD). Because SGLT2i pharmacodynamic glucosuria lasts 3-4 days, surgical stress + NPO fasting precipitates life-threatening euglycemic ketoacidosis (eDKA) with blood glucose often <200 mg/dL. Monitor serum beta-hydroxybutyrate/anion gap if NPO and restart only after normal oral intake resumes. Why not others: Holding only 24 hours is insufficient given 11-13h half-lives and prolonged renal glucosuria."
+  },
+  {
+    "id": 12,
+    "topic": "Risk-Stratified Perioperative GLP-1 Receptor Agonist Management",
+    "stem": "You are evaluating two patients taking weekly subcutaneous semaglutide prior to elective general anesthesia for ventral hernia repair. Patient A has been on a stable maintenance dose of semaglutide 1.0 mg weekly for 14 months for type 2 diabetes with ZERO nausea, vomiting, bloating, or abdominal pain. Patient B started semaglutide 3 weeks ago (currently in the dose-escalation phase) and reports frequent postprandial fullness and intermittent nausea.\n\nClinical Data: Patient A: Stable Maintenance Semaglutide (14 mos), Zero GI Symptoms | Patient B: Dose-Escalation Phase (3 wks), Active Nausea & Early Satiety\n\nBased on the October 2024 Multisociety Perioperative GLP-1/GIP Guidance (ASA/AGA/ASMBS/ISPCOP/SAGES) and the Sen gastric ultrasound study, how should these two patients be managed?",
+    "options": [
+      "A. Cancel surgery in both patients unless semaglutide has been held for at least 4 full weeks",
+      "B. Apply risk-stratified management rather than a blanket 1-week hold: Patient A (low risk—stable maintenance dose, no GI symptoms) may CONTINUE semaglutide perioperatively; Patient B (elevated delayed gastric emptying risk—dose escalation + active GI symptoms) should follow a 24-hour preoperative clear liquid diet, undergo day-of-surgery point-of-care gastric ultrasound (POCUS), and receive full-stomach rapid-sequence intubation (RSI) or deferral if solid contents are present",
+      "C. Proceed with standard 6-hour solid fasting in both patients because GLP-1 RAs do not delay gastric emptying",
+      "D. Switch both patients to oral liraglutide on the morning of surgery",
+      "E. Administer IV metoclopramide alone in Patient B without dietary modification or airway precautions"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: Oct 2024 Multisociety GLP-1 Guidance / Sen Gastric Ultrasound [JAMA Surg 2024]). While Sen et al. demonstrated increased retained gastric contents on preoperative ultrasound in GLP-1 RA users (56% vs 19%), the October 2024 Multisociety Guidance (ASA, AGA, ASMBS, ISPCOP, SAGES) replaced the blanket 2023 1-week hold rule with risk-stratified care: (1) Low aspiration risk (stable maintenance dose, no GI symptoms—Patient A) -> continue GLP-1 RA; (2) Elevated risk (dose-escalation phase, high dose, active GI symptoms, or diabetic gastroparesis—Patient B) -> 24-hour preoperative clear liquid diet + day-of-surgery gastric POCUS + rapid-sequence intubation (RSI) or postponement if solid contents remain. Why not others: Blanket 4-week holds cause severe glycemic destabilization and unnecessary surgical cancellations in asymptomatic maintenance users."
+  },
+  {
+    "id": 13,
+    "topic": "Perioperative RAAS Inhibitors: STOP-or-NOT & HFrEF vs. HTN",
+    "stem": "A 66-year-old woman with essential hypertension (normal LVEF 62%, no heart failure) taking lisinopril 20 mg daily is scheduled for major abdominal surgery under general plus epidural anesthesia. On the same consult list is a 63-year-old man with HFrEF (LVEF 32%) taking sacubitril/valsartan for guideline-directed heart failure therapy scheduled for elective hip replacement.\n\nClinical Data: Patient 1: Lisinopril for Hypertension ONLY (LVEF 62%) + Epidural Anesthesia | Patient 2: Sacubitril/Valsartan for HFrEF (LVEF 32%)\n\nHow do the 2024 AHA/ACC Guideline, STOP-or-NOT (JAMA Sept 2024), POISE-3 BP, and SPACE trials guide perioperative RAAS inhibitor management?",
+    "options": [
+      "A. Continuing RAAS inhibitors doubles 28-day all-cause mortality and acute kidney injury in all surgical patients",
+      "B. For HTN-only (Patient 1), withholding lisinopril 24 hours before elevated-risk NCS may be considered (Class 2b) to reduce intraoperative hypotension requiring vasopressors (STOP-or-NOT: 54% vs 41% hypotension, though 28-day death/complications [22% vs 22%, RR 1.02] and AKI [11% vs 11%] were identical; SPACE noted rebound post-op HTN when stopped); for HFrEF (Patient 2), continuing RAASi/ARNI is reasonable (Class 2a)",
+      "C. Mandate holding sacubitril/valsartan for 7 days in HFrEF while continuing lisinopril in HTN-only patients",
+      "D. Always switch lisinopril to intravenous nitroprusside 48 hours preoperatively",
+      "E. Discontinue lisinopril permanently after surgery because ACE inhibitors cannot be restarted postoperatively"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: STOP-or-NOT [JAMA Sept 2024] / POISE-3 BP / SPACE [EHJ 2024]). The 2024 AHA/ACC Guideline stratifies RAAS inhibitors (ACEi/ARB/ARNI) by indication: continuing is reasonable in HFrEF (Class 2a), whereas withholding 24 hours before elevated-risk NCS may be considered if taken solely for hypertension (Class 2b). The landmark STOP-or-NOT RCT (N=2,222) proved continuing vs stopping RAASi 48h pre-op yielded identical 28-day mortality/major complications (22% vs 22%; RR 1.02, p=0.66) and AKI (11% vs 11%), while continuing raised transient intraoperative vasopressor use (54% vs 41%)—mirroring POISE-3 BP (HR 0.99) and SPACE (higher rebound post-op HTN when stopped). If held, resume once hemodynamically stable and euvolemic."
+  },
+  {
+    "id": 14,
+    "topic": "Perioperative Antiplatelets: POISE-2 Dichotomy & P2Y12 Hold Windows",
+    "stem": "A 68-year-old man with hypertension, hyperlipidemia, and mild nonobstructive carotid plaque—with NO history of prior coronary stenting, recent ACS, or stroke—takes aspirin 81 mg daily for primary prevention and is scheduled for elective radical prostatectomy (high bleeding risk). Separately, a 64-year-old woman who had a drug-eluting stent placed 8 months ago on aspirin plus prasugrel needs an elective colectomy requiring P2Y12 interruption.\n\nClinical Data: Patient 1: NO Coronary Stents, Primary Prevention Aspirin 81 mg, Radical Prostatectomy | Patient 2: Prior DES (8 mos ago) on ASA + Prasugrel, Colectomy\n\nBased on POISE-2 (Main Trial & Prior PCI Subgroup) and the 2024 AHA/ACC Guideline, which antiplatelet instructions are completely accurate?",
+    "options": [
+      "A. Patient 1: Continue aspirin 81 mg because POISE-2 cut 30-day MI by 50% in non-stented patients; Patient 2: Stop both aspirin and prasugrel 3 days pre-op",
+      "B. Patient 1 (No Coronary Stents): Stop/avoid routine perioperative aspirin (Class 3: No Benefit/Harm—POISE-2 showed zero death/MI reduction [HR 0.99] and +23% major bleeding [HR 1.23]); Patient 2 (Prior Coronary Stent): CONTINUE aspirin 81 mg perioperatively (Class 1—POISE-2 PCI subgroup cut death/MI 50% [HR 0.50]), hold prasugrel 7 days pre-op (vs 5d clopidogrel / 3-5d ticagrelor), and resume within 24h post-op",
+      "C. Patient 1: Double aspirin to 162 mg pre-op; Patient 2: Hold prasugrel for 2 days only",
+      "D. Both patients should be bridged with therapeutic subcutaneous enoxaparin during antiplatelet interruption",
+      "E. Hold prasugrel for 3 days, clopidogrel for 7 days, and ticagrelor for 10 days"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: POISE-2 [NEJM 2014] & Prior PCI Subgroup [Ann Intern Med 2018]). POISE-2 (N=10,010) and its prespecified Prior PCI Substudy (N=470; p_interaction=0.01) define the modern perioperative antiplatelet dichotomy: (1) Without prior coronary stents (Patient 1), routine perioperative aspirin is Class 3: No Benefit/Harm (7.0% vs 7.1% death/MI [HR 0.99], with +23% major bleeding [4.6% vs 3.8%, HR 1.23]); (2) With prior coronary stents (Patient 2), continuing Aspirin 81 mg is Class 1 (halved 30d death/MI: 6.0% vs 11.5%, HR 0.50). Standardized Class 1 P2Y12 hold windows are: Ticagrelor 3-5 days, Clopidogrel 5 days, and Prasugrel 7 days, resuming within 24 hours post-op (IV Cangrelor bridge [Class 2b] if urgent surgery within high-risk stent window)."
+  },
+  {
+    "id": 15,
+    "topic": "PAUSE Protocol: Dabigatran with CrCl <50 & High Bleeding Risk",
+    "stem": "A 74-year-old man with nonvalvular atrial fibrillation (CHA2DS2-VASc 4) and stage 3b CKD (CrCl 42 mL/min) is taking dabigatran 150 mg twice daily. He is scheduled for elective lumbar spinal laminectomy under neuraxial/general anesthesia (high bleeding risk procedure). He asks how many days to stop dabigatran, whether he needs subcutaneous enoxaparin bridging shots, and whether a preoperative coagulation level is required.\n\nClinical Data: AFib on Dabigatran 150 mg BID | CrCl 42 mL/min (<50) | Scheduled for High Bleeding Risk / Spinal Surgery\n\nUnder the Class 1, LOE B-NR PAUSE pharmacokinetic protocol, what is the exact hold window, bridging rule, and resumption timing?",
+    "options": [
+      "A. Hold dabigatran for 1 full day before surgery, bridge with LMWH, and resume 6 hours post-op",
+      "B. Hold dabigatran for 2 full days before surgery regardless of CrCl, and check a preoperative INR",
+      "C. Hold dabigatran for 4 FULL DAYS before high-bleeding-risk/neuraxial surgery (because CrCl is <50 mL/min; vs 2 days if CrCl >=50 or Factor Xa DOAC), use NO heparin bridging and NO routine coagulation testing (PAUSE: <1.85% major bleeding, 0.16%-0.60% arterial thromboembolism), and resume 48-72 hours post-op once hemostasis is secure",
+      "D. Continue dabigatran up to the morning of lumbar laminectomy",
+      "E. Hold dabigatran for 7 days and bridge with therapeutic IV unfractionated heparin"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: PAUSE Trial [Douketis et al., JAMA Intern Med 2019]). The PAUSE trial (N=3,007) established the Class 1, LOE B-NR standardized perioperative DOAC hold protocol WITHOUT heparin bridging and WITHOUT routine preoperative DOAC level testing: (1) Apixaban, Rivaroxaban, Edoxaban, or Dabigatran with CrCl >=50 mL/min -> hold 1 full day (low/mod bleed risk) or 2 full days (high bleed risk/neuraxial); (2) Dabigatran with CrCl <50 mL/min (~80% renal clearance) -> hold 2 full days (low/mod bleed risk) or 4 full days (high bleed risk/neuraxial). Resume DOAC 24h post-op after low/mod-bleed surgery and 48-72h post-op after high-bleed surgery. Why not others: Dabigatran + CrCl <50 mL/min + high bleeding risk/neuraxial surgery = 4 FULL DAYS (the classic ABIM PAUSE edge case)."
+  },
+  {
+    "id": 16,
+    "topic": "Warfarin Interruption Without Bridging (BRIDGE / PERIOP2)",
+    "stem": "A 71-year-old woman with permanent nonvalvular atrial fibrillation (CHA2DS2-VASc 3: age, hypertension, female sex; NO mechanical heart valve, NO prior stroke/TIA or VTE within the past 3 months) is taking warfarin (stable INR 2.4). She is scheduled for elective total knee arthroplasty next week. Her orthopedic surgeon asks whether she should receive therapeutic enoxaparin bridging injections during her 5-day warfarin interruption.\n\nClinical Data: Nonvalvular AFib on Warfarin | CHA2DS2-VASc = 3 (Low-to-Mod Thromboembolic Risk) | No Mechanical Valve | No Stroke/VTE <3 mos | Elective Total Knee Arthroplasty\n\nBased on the BRIDGE and PERIOP2 randomized trials and the 2024 AHA/ACC Guideline, what is the correct anticoagulation plan?",
+    "options": [
+      "A. Hold warfarin 5 days pre-op (target INR <1.5) and bridge both preoperatively and postoperatively with therapeutic LMWH",
+      "B. Hold warfarin 5 days pre-op (target INR <1.5) and DO NOT bridge with LMWH/UFH (Class 3: Harm, LOE A—BRIDGE proved forgoing bridging was non-inferior for thromboembolism [0.4% vs 0.3%] while LMWH bridging nearly tripled major bleeding [3.2% vs 1.3%, p=0.005]); restart warfarin postoperatively once hemostasis is achieved",
+      "C. Continue warfarin at INR 2.5 through total knee arthroplasty without interruption",
+      "D. Hold warfarin for 1 day and administer vitamin K 10 mg IV on the morning of surgery",
+      "E. Routine LMWH bridging is Class 1 for all patients taking warfarin with CHA2DS2-VASc >=2"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: BRIDGE Trial [NEJM 2015] / PERIOP2 [BMJ 2021]). In patients with nonvalvular atrial fibrillation at low-to-moderate thromboembolic risk (without mechanical heart valves or recent stroke/TIA/VTE within 3 months), routine preoperative/postoperative heparin bridging during 5-day warfarin interruption is strictly Class 3: Harm, LOE A. In the landmark BRIDGE RCT (N=1,884), omitting bridging was non-inferior for 30-day arterial thromboembolism (0.4% vs 0.3%, p=0.01 for non-inferiority) while LMWH bridging nearly tripled major bleeding (3.2% vs 1.3%, p=0.005). PERIOP2 similarly showed aggressive post-op dalteparin bridging offered zero thromboembolic benefit. Reserve bridging strictly for mechanical mitral/older aortic valves or recent stroke/VTE <3 months (Class 1/2a). Why not others: High-dose 10 mg IV vitamin K causes prolonged warfarin resistance postoperatively."
+  },
+  {
+    "id": 17,
+    "topic": "Intraoperative Bundle: MAP, Normothermia, TXA, PAC & ICD",
+    "stem": "A 72-year-old man with ischemic heart disease (LVEF 48%, dual-chamber ICD implanted in the left pectoral pocket) is undergoing major open colorectal resection (elevated bleeding risk) with monopolar electrocautery planned near the upper abdomen. During the preoperative timeout, the anesthesia and surgical teams review intraoperative hemodynamic, thermal, hemostatic, monitoring, and CIED protocols.\n\nClinical Data: Major Open Colorectal Resection | CAD (LVEF 48%) | Left Pectoral ICD | Monopolar Cautery Above Umbilicus\n\nWhich intraoperative bundle accurately incorporates all Class 1, Class 2a, and Class 3 evidence anchors from the 2024 AHA/ACC Guideline?",
+    "options": [
+      "A. Insert a routine Swan-Ganz pulmonary artery catheter (Class 1), allow mild therapeutic hypothermia (35.0°C), and avoid tranexamic acid due to massive thrombosis risk",
+      "B. Maintain MAP >=60-65 mmHg or within 10-20% of baseline (Class 1, INPRESS), maintain normothermia >=36.0°C (Class 1, Frank: -55% cardiac events), consider prophylactic IV tranexamic acid 1 g (Class 2a, POISE-3 TXA: -24% major bleeding), AVOID routine pulmonary artery catheterization (Class 3: No Benefit, Sandham: identical mortality & higher PE), and reprogram/disable ICD tachy-therapy (or apply magnet appropriately) during monopolar cautery above the umbilicus with restoration before PACU discharge (Class 1)",
+      "C. Leave ICD tachy-therapy active during monopolar cautery above the umbilicus so it can shock any intraoperative EMI artifact",
+      "D. Target intraoperative MAP 45-50 mmHg to reduce surgical blood loss",
+      "E. Avoid forced-air warming because mild hypothermia protects against perioperative myocardial ischemia"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: INPRESS / Frank Normothermia / POISE-3 TXA / Sandham PAC). Every element of this intraoperative bundle is anchored by landmark RCTs: (1) Maintain MAP >=60-65 mmHg / SBP within 10-20% of baseline (Class 1; INPRESS cut organ dysfunction 27%); (2) Maintain normothermia >=36.0°C via active warming (Class 1; Frank RCT cut morbid cardiac events 55%); (3) Prophylactic IV TXA 1 g in elevated bleeding-risk NCS (Class 2a; POISE-3 TXA cut major bleeding 24% [HR 0.76] with identical MINS and VTE); (4) NO routine Swan-Ganz PAC (Class 3: No Benefit; Sandham RCT showed identical mortality [7.8% vs 7.7%] and significantly higher PE); and (5) Because monopolar cautery is above the umbilicus (<15 cm from device), disable ICD tachy-therapy/reprogram (or use magnet per protocol) with continuous monitoring and restore before leaving recovery (Class 1). Why not others: Leaving ICD tachy-therapy enabled during upper-abdominal monopolar cautery risks inappropriate shocks triggered by EMI oversensing."
+  },
+  {
+    "id": 18,
+    "topic": "Myocardial Injury After Noncardiac Surgery (MINS) & MANAGE",
+    "stem": "A 73-year-old man with peripheral artery disease and hypertension (preoperative baseline hs-cTnT was 11 ng/L) undergoes elective open infrainguinal bypass. On postoperative Day 1 (24 hours), routine surveillance hs-cTnT rises to 112 ng/L (delta +101 ng/L), and Day 2 hs-cTnT is 128 ng/L. He has ZERO chest pain (on IV analgesia), his ECG shows mild nonspecific T-wave flattening without ST elevation, his surgical wound is dry with low bleeding risk, and his hemoglobin dropped to 8.2 g/dL with persistent tachycardia.\n\nLabs & Status: Post-Op Day 1-2 hs-cTnT: 11 -> 112 -> 128 ng/L | Completely Asymptomatic (MINS) | Dry Wound / Low Bleed Risk | Hb 8.2 g/dL + Tachycardia\n\nBased on VISION, BASEL-PMI, MANAGE, and MINT, how should this completely asymptomatic postoperative troponin elevation (MINS) be interpreted and managed?",
+    "options": [
+      "A. Dismiss the troponin rise as clinically insignificant because he has no chest pain and no ST-segment elevation",
+      "B. Recognize that 85%-93% of MINS is silent yet carries a 4- to 10-fold increase in 30-day mortality (~8.5%-10%, VISION/BASEL-PMI): initiate/optimize High-Intensity Statin + Low-Dose Aspirin + BP/HR control + cardiology follow-up (Class 1), consider Dabigatran 110 mg BID given low bleeding risk (Class 2b—MANAGE: -28% major vascular events, HR 0.72), and consider a higher Hb 8-10 g/dL transfusion threshold if active demand ischemia persists (MINT)",
+      "C. Send him immediately for systemic alteplase thrombolysis on postoperative Day 1",
+      "D. Strictly withhold blood transfusion unless Hb falls below 6.0 g/dL despite active ischemia",
+      "E. Stop his home statin to prevent postoperative myopathy"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: VISION Post-Op hs-cTn / BASEL-PMI / MANAGE [Lancet 2018] / MINT [NEJM 2023]). Myocardial Injury After Noncardiac Surgery (MINS) is silent in 85%-93% of cases (masked by analgesia/sedation) yet carries an alarming ~8.5%-10% 30-day mortality—identical whether symptomatic or completely asymptomatic (VISION, BASEL-PMI). Class 1 management includes High-Intensity Statin, Low-Dose Aspirin, BP/HR/oxygen-demand optimization, and outpatient cardiology follow-up. In low-bleeding-risk MINS, the MANAGE RCT (N=1,754) proved Dabigatran 110 mg BID reduced major vascular complications by 28% (11% vs 15%; HR 0.72, NNT = 24) without excess life-threatening bleeding (Class 2b). Finally, while FOCUS supports Hb >=7-8 g/dL in stable surgical patients, MINT supports considering a higher Hb 8-10 g/dL floor when active myocardial ischemia/MINS is present. Why not others: Systemic thrombolysis is strictly contraindicated on Day 1 after major surgery."
+  },
+  {
+    "id": 19,
+    "topic": "Postoperative Atrial Fibrillation (POAF) & COP-AF",
+    "stem": "A 70-year-old woman (hypertension, diabetes, CHA2DS2-VASc 4, LVEF 60%) with no prior history of atrial fibrillation undergoes a right upper lobectomy for lung cancer. On postoperative Day 2, she develops new-onset postoperative atrial fibrillation (POAF) at 126 bpm lasting 18 hours before converting spontaneously to normal sinus rhythm after IV metoprolol and potassium/magnesium repletion. Prior to discharge, her surgical team asks whether transient POAF is a benign surgical stress reaction requiring no follow-up, and whether prophylactic colchicine should be given routinely to future thoracic surgery patients.\n\nClinical Data: Post-Op Day 2 Thoracic Surgery | Transient New-Onset POAF (18 hrs, Converted to NSR) | CHA2DS2-VASc = 4 | Asking About Stroke Risk, OAC & Prophylactic Colchicine\n\nWhich statement accurately reflects the 2024 AHA/ACC Guideline, Butt cohort, and COP-AF trial?",
+    "options": [
+      "A. Transient POAF after noncardiac surgery carries zero long-term stroke risk and requires no outpatient follow-up or anticoagulation discussion",
+      "B. New-onset POAF after noncardiac surgery is NOT benign (4-5x AFib recurrence and long-term stroke risk virtually identical to chronic outpatient AFib [Butt: HR 0.95]): initiate oral anticoagulation (DOAC preferred) once surgical bleeding risk subsides (Class 2a, given CHA2DS2-VASc >=3) with mandatory outpatient rhythm/OAC follow-up (Class 1; awaiting definitive ASPIRE-AF RCT); do NOT give routine prophylactic colchicine (COP-AF failed to cut POAF [p=0.22] or MINS [p=0.16] and tripled diarrhea)",
+      "C. Start routine perioperative colchicine 0.5 mg BID x 10 days before all thoracic surgeries because COP-AF reduced POAF by 60%",
+      "D. Perform immediate catheter pulmonary vein isolation before hospital discharge",
+      "E. Prescribe lifelong amiodarone without anticoagulation"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: Butt POAF Cohort [JAMA Cardiol 2018] / COP-AF [Lancet 2023] / ASPIRE-AF). New-onset Postoperative Atrial Fibrillation (POAF) after noncardiac surgery is NOT a benign transient stress response. In the nationwide Butt cohort (N=3,020 POAF matched 1:4 to chronic AFib), long-term thromboembolism was virtually identical between surgical POAF and chronic nonvalvular AFib (31.7 vs 29.9/1,000 person-yrs; HR 0.95), and OAC cut thromboembolism by 48% (HR 0.52). Accordingly, guidelines mandate correcting triggers + rate control (Class 1), considering DOAC therapy in high CHA2DS2-VASc patients (>=2M / >=3F) once bleeding risk subsides (Class 2a; being definitively tested in ASPIRE-AF), and mandatory outpatient follow-up (Class 1). In COP-AF (N=3,209 thoracic surgeries), prophylactic colchicine was neutral for POAF and MINS while more than tripling diarrhea (8.3% vs 2.4%)."
+  },
+  {
+    "id": 20,
+    "topic": "International Perioperative Guidelines: AHA/ACC vs. ESC vs. CCS",
+    "stem": "During a multidisciplinary perioperative medicine grand rounds, you are asked to compare the biomarker and stress-testing algorithms across the three major North American and European perioperative guidelines: the 2024 AHA/ACC (US), the 2022 ESC (Europe), and the CCS (Canada).\n\nTopic: International Comparison — 2024 AHA/ACC (US) vs. 2022 ESC (Europe) vs. CCS (Canada)\n\nWhich summary accurately captures the signature structural differences across all three guidelines?",
+    "options": [
+      "A. All three guidelines assign Class I to routine preoperative stress testing before intermediate-risk surgery and prohibit preoperative BNP measurement",
+      "B. AHA/ACC uses a selective stepwise gatekeeper (DASI <=34 -> Class 2a pre-op BNP/NT-proBNP or cTn; post-op cTn Class 2a; stress imaging downgraded to Class 2b); ESC recommends broad routine Class I pre-op AND 24h/48h post-op hs-cTn surveillance in all intermediate/high-risk NCS patients >=65y or with CVD/RFs; and CCS uses a BNP/NT-proBNP-first gatekeeper (>=92 / >=300 ng/L -> daily post-op troponin) while strongly recommending AGAINST routine pre-op stress testing, TTE, or CCTA",
+      "C. CCS mandates routine preoperative Coronary CTA in all patients aged >=65 years, while ESC prohibits postoperative troponin monitoring",
+      "D. Only AHA/ACC recommends holding SGLT2 inhibitors for 3-4 days preoperatively; ESC and CCS advise continuing SGLT2 inhibitors through surgery",
+      "E. ESC prohibits holding ACE inhibitors on the day of surgery in patients without heart failure"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2024 AHA/ACC vs. 2022 ESC vs. CCS Perioperative Guidelines). (1) Biomarkers: AHA/ACC uses a selective stepwise gatekeeper (DASI <=34 -> Class 2a BNP/NT-proBNP or cTn; Class 2a 24-48h post-op cTn); 2022 ESC takes the broadest surveillance stance (Class I pre-op AND 24h/48h post-op hs-cTn in intermediate/high-risk NCS for >=65y or CVD/RFs); CCS uses a BNP/NT-proBNP-first gatekeeper (>=92 / >=300 ng/L triggers 48-72h post-op troponins). (2) Stress imaging: AHA/ACC downgraded to Class 2b; CCS strongly recommends AGAINST routine stress/TTE/CCTA. (3) Convergence: ALL THREE guidelines align on withholding SGLT2 inhibitors 3-4 days pre-op to prevent eDKA and delaying elective NCS >=6 months after DES."
+  },
+  {
+    "id": 21,
+    "topic": "Pulmonary Arterial Hypertension (PAH) & Noncardiac Surgery",
+    "stem": "A 56-year-old woman with Group 1 pulmonary arterial hypertension (WHO Functional Class II, mPAP 48 mmHg, PVR 7.2 Wood units) maintained on continuous IV epoprostenol, oral macitentan, and oral tadalafil requires an urgent laparoscopic appendectomy for acute non-perforated appendicitis. Her baseline SpO2 is 95% on room air, and her recent echocardiogram shows mild RV dilation with preserved RV systolic function.\n\nVitals & Status: BP 112/68 mmHg | HR 86/min | SpO2 95% RA | Continuous IV Epoprostenol + Macitentan + Tadalafil | Urgent Appendectomy\n\nWhich of the following perioperative management principles is MOST critical to prevent lethal acute right ventricular failure?",
+    "options": [
+      "A. Discontinue IV epoprostenol and tadalafil 24 hours before surgery to prevent intraoperative hypotension",
+      "B. Continue ALL targeted PAH pulmonary vasodilator therapies (including IV epoprostenol, endothelin receptor antagonist, and PDE5 inhibitor) UNINTERRUPTED through surgery, involve a PH specialist and cardiac anesthesiologist, strictly avoid hypoxia, hypercapnia, acidosis, and excessive PEEP/fluid boluses, and maintain RV coronary perfusion pressure (MAP)",
+      "C. Administer a 3-liter rapid IV normal saline bolus prior to induction to maximize RV preload",
+      "D. Use high PEEP (14 cm H2O) and permissive hypercapnia during laparoscopy",
+      "E. Cancel appendectomy permanently and treat acute appendicitis with oral NSAIDs alone"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2024 AHA/ACC Perioperative Guideline — Pulmonary Hypertension). Severe pulmonary hypertension carries very high perioperative morbidity and mortality (5%-15%+), so elective surgery should be avoided when possible. When urgent/necessary surgery is required: (1) NEVER interrupt chronic targeted PAH therapies (especially IV/SC prostacyclins like epoprostenol, which has a 3-5 minute half-life—abrupt cessation triggers catastrophic rebound pulmonary hypertensive crisis and RV arrest [A]); (2) Involve a PH specialist and experienced/cardiac anesthesiologist (Class 1); and (3) Strictly prevent triggers of acute PVR elevation (hypoxia, hypercapnia, metabolic acidosis, hypothermia, pain, high PEEP/pneumoperitoneum pressures [D]) and avoid large fluid boluses that overdistend the RV (C)."
+  },
+  {
+    "id": 22,
+    "topic": "Mechanical Mitral Valve: When Warfarin Bridging IS Indicated",
+    "stem": "A 63-year-old woman with a mechanical bileaflet mitral valve replacement (implanted 4 years ago for rheumatic mitral stenosis) and chronic atrial fibrillation is maintained on warfarin (target INR 2.5-3.5). She is scheduled for an elective laparoscopic right hemicolectomy for a large, unresectable tubulovillous adenoma. Her renal function is normal (CrCl 84 mL/min).\n\nClinical Data: Mechanical Mitral Valve + AFib | Warfarin (Target INR 2.5-3.5) | CrCl 84 mL/min | Elective Hemicolectomy (High Bleeding Risk)\n\nWhich of the following perioperative anticoagulation strategies is MOST appropriate?",
+    "options": [
+      "A. Hold warfarin 5 days pre-op WITHOUT any heparin or LMWH bridging because BRIDGE proved bridging is always Class 3: Harm",
+      "B. Switch warfarin permanently to apixaban 5 mg twice daily 2 weeks before surgery and follow the PAUSE protocol",
+      "C. Hold warfarin 5 days pre-op AND bridge with therapeutic-dose subcutaneous LMWH (or IV UFH) once INR falls below therapeutic range (stopping last LMWH dose 24h pre-op), then resume warfarin + cautious post-op bridging once hemostasis is secured (Class 1/2a)",
+      "D. Continue warfarin at INR 3.0 uninterrupted through laparoscopic hemicolectomy",
+      "E. Hold warfarin for 10 days and substitute aspirin 325 mg daily"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: 2024 AHA/ACC Perioperative Guideline & 2020 ACC/AHA Valvular Heart Disease Guideline). Directly contrasting with low/moderate-risk nonvalvular AFib in BRIDGE (Q16), a MECHANICAL MITRAL VALVE (as well as older caged-ball/tilting-disc mechanical aortic valves, or mechanical bileaflet AVR with additional stroke risk factors like AFib/prior stroke) carries a very high risk of catastrophic valve thrombosis and systemic embolism during warfarin interruption. Therefore, therapeutic parenteral bridging with LMWH or IV UFH is recommended during the 5-day warfarin hold (stopping LMWH 24h pre-op or IV UFH 4-6h pre-op) and resumed postoperatively once surgical hemostasis is safe (A). Why not others: DOACs are strictly Class 3: Harm in mechanical heart valves (RE-ALIGN, B). Operating at INR 3.0 causes severe hemorrhage (D), and aspirin does not prevent mechanical valve thrombosis (E)."
+  },
+  {
+    "id": 23,
+    "topic": "Preoperative Hypertension Thresholds for Elective Surgery",
+    "stem": "A 65-year-old man with chronic essential hypertension (taking amlodipine 10 mg daily and chlorthalidone 25 mg daily) presents to the preoperative holding area for an elective inguinal hernia repair. He feels completely well with no headache, chest pain, dyspnea, or neurologic symptoms. His repeat seated blood pressure in the holding area is 164/94 mmHg (baseline office BP 142/84 mmHg). ECG and basic metabolic panel are normal.\n\nVitals: BP 164/94 mmHg (repeated: 162/92 mmHg) | HR 74/min | Asymptomatic | No acute target-organ damage\n\nUnder the 2024 AHA/ACC Perioperative Guideline, what is the MOST appropriate decision regarding surgical timing?",
+    "options": [
+      "A. Cancel elective surgery immediately until outpatient BP is controlled to <130/80 mmHg for 4 consecutive weeks",
+      "B. Proceed with elective inguinal hernia repair without delay, as mild-to-moderate preoperative hypertension (<180/110 mmHg) without acute target-organ damage is NOT an indication to postpone surgery",
+      "C. Administer IV hydralazine 20 mg and oral clonidine 0.3 mg in pre-op holding to force BP <120/70 mmHg before induction",
+      "D. Postpone surgery and admit to the ICU for an IV nicardipine infusion",
+      "E. Cancel surgery whenever preoperative systolic BP exceeds 150 mmHg"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2024 AHA/ACC Perioperative Guideline — Hypertension). Mild-to-moderate preoperative blood pressure elevation (<180/110 mmHg) in an asymptomatic patient without acute target-organ damage does NOT increase perioperative MACE and is NOT an indication to delay or cancel elective noncardiac surgery (A, E). Deferring elective surgery is considered ONLY when preoperative BP is >=180/110 mmHg (Class 2b) to allow safe outpatient optimization, or immediately if acute hypertensive emergency/target-organ injury is present. Why not others: Acutely slamming blood pressure down in the holding area with IV hydralazine or clonidine (C, D) causes severe, unpredictable intraoperative hypotension and stroke/myocardial ischemia upon anesthetic induction."
+  },
+  {
+    "id": 24,
+    "topic": "CIED Magnet Physiology: Pacemaker-Dependent vs. ICD",
+    "stem": "A 76-year-old man with complete third-degree heart block (100% ventricular pacemaker-dependent; no underlying escape rhythm) and a dual-chamber permanent pacemaker (NOT an ICD) is scheduled for an urgent open cholecystectomy using monopolar electrocautery in the right upper quadrant (above the umbilicus). A trainee asks how placing a clinical magnet over this permanent pacemaker compares with placing a magnet over an implantable cardioverter-defibrillator (ICD).\n\nClinical Data: 100% Pacemaker-Dependent (Dual-Chamber PPM, No ICD) | Monopolar Cautery Above Umbilicus\n\nWhich of the following statements accurately distinguishes magnet behavior in a pacemaker versus an ICD?",
+    "options": [
+      "A. Placing a magnet over a permanent pacemaker turns off all pacing completely, causing asystole",
+      "B. Placing a magnet over an ICD switches the ICD's pacemaker function into asynchronous pacing mode (VOO/DOO)",
+      "C. Placing a magnet over a permanent pacemaker switches it to ASYNCHRONOUS pacing mode (VOO/DOO, preventing cautery EMI oversensing and asystole), whereas placing a magnet over an ICD disables ONLY anti-tachycardia shocks/ATP and does NOT alter its bradycardia pacing mode (so a pacemaker-dependent ICD patient requires formal pre-op reprogramming)",
+      "D. Magnets have no effect on either pacemakers or ICDs during monopolar electrocautery",
+      "E. Monopolar electrocautery below the umbilicus always requires formal CIED reprogramming"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: 2024 AHA/ACC Perioperative Guideline & HRS CIED Perioperative Consensus). This is one of the highest-yield ABIM perioperative cardiology pearls: (1) In a PERMANENT PACEMAKER (PPM), applying a clinical magnet switches the device to ASYNCHRONOUS pacing (VOO/DOO at a fixed rate), ignoring electromagnetic interference (EMI) from monopolar cautery so a pacemaker-dependent patient does not suffer oversensing-induced asystole (A); (2) In an ICD, applying a magnet disables ONLY tachyarrhythmia detection/shocks—it does NOT switch the ICD's pacing function to asynchronous mode (B). Therefore, a pacemaker-dependent patient with an ICD undergoing cautery above the umbilicus MUST undergo formal pre-op reprogramming (to asynchronous pacing + tachy-therapy off) rather than relying on a magnet alone. Cautery strictly below the umbilicus rarely causes EMI (E)."
+  },
+  {
+    "id": 25,
+    "topic": "Emergent Surgery on Warfarin: Rapid Reversal (4F-PCC + Vitamin K)",
+    "stem": "A 72-year-old man with persistent atrial fibrillation taking warfarin 5 mg daily presents to the emergency department with acute diffuse abdominal rigidity and free subdiaphragmatic air on upright chest radiograph consistent with a perforated duodenal ulcer. Emergent exploratory laparotomy is scheduled within 45 minutes. His admission INR is 3.4.\n\nVitals & Labs: BP 102/64 mmHg | HR 112/min | Hb 11.8 g/dL | Platelets 210,000/uL | Admission INR 3.4 | Emergent Laparotomy in <1 Hour\n\nWhich of the following is the MOST appropriate immediate warfarin reversal regimen prior to emergent laparotomy?",
+    "options": [
+      "A. Administer oral vitamin K 2.5 mg alone and proceed immediately to the operating room",
+      "B. Administer IV 4-factor prothrombin complex concentrate (4F-PCC, weight- and INR-dosed) PLUS IV vitamin K 5-10 mg (slow infusion over 10-30 min)",
+      "C. Administer IV protamine sulfate 50 mg and delay surgery 24 hours",
+      "D. Administer 6 units of fresh frozen plasma (FFP) without vitamin K as first-line therapy over 4F-PCC",
+      "E. Administer IV idarucizumab 5 g"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2024 AHA/ACC Perioperative Guideline / Sarode 4F-PCC RCT). When a warfarin-treated patient with an elevated INR requires EMERGENT surgery (<1-2 hours) or has life-threatening bleeding, IV 4-factor prothrombin complex concentrate (4F-PCC, containing factors II, VII, IX, X, plus proteins C & S) normalizes the INR within 10-15 minutes using minimal fluid volume—strongly preferred over fresh frozen plasma (FFP, which requires thawing, blood typing, large volume risking TACO, and slower INR correction [D]). Always co-administer IV vitamin K (5-10 mg slow IV infusion) alongside 4F-PCC to stimulate endogenous hepatic clotting factor synthesis and prevent rebound INR elevation once 4F-PCC factors clear (6-12h). Why not others: Oral vitamin K alone takes 12-24h (A); protamine reverses UFH (C); idarucizumab reverses dabigatran (E)."
+  },
+  {
+    "id": 26,
+    "topic": "Emergent Surgery on Apixaban: Factor Xa Reversal",
+    "stem": "A 70-year-old woman with nonvalvular atrial fibrillation taking apixaban 5 mg twice daily (last dose taken 3 hours ago) sustains a displaced open femur fracture with active arterial bleeding requiring emergent operative fixation and vascular repair within 1 hour. Her renal function is normal (CrCl 74 mL/min).\n\nVitals & Labs: BP 94/58 mmHg | HR 116/min | Hb 8.8 g/dL | Last Apixaban Dose: 3 Hours Ago | Emergent High-Bleeding-Risk Surgery\n\nIn addition to surgical hemostasis, tranexamic acid, and blood product resuscitation, which reversal strategy is MOST appropriate in current U.S. clinical practice?",
+    "options": [
+      "A. Administer IV 4-factor prothrombin complex concentrate (4F-PCC) for urgent hemostatic reversal",
+      "B. Administer IV andexanet alfa (Andexxa) as the first-line U.S. standard of care",
+      "C. Administer IV idarucizumab 5 g",
+      "D. Administer IV vitamin K 10 mg and protamine sulfate",
+      "E. Delay emergent arterial repair for 48 hours to follow the elective PAUSE protocol"
+    ],
+    "answer": 0,
+    "rationale": "Correct: A (Evidence Anchor: 2025 FDA Andexxa Safety Communication / 2024 AHA/ACC Perioperative Guideline). For emergent high-bleeding-risk surgery or life-threatening hemorrhage within hours of an oral Factor Xa inhibitor (apixaban or rivaroxaban), IV 4-factor prothrombin complex concentrate (4F-PCC, e.g., 50 U/kg or institutional fixed-dose protocol) is the U.S. standard of care alongside surgical hemostasis and supportive care. Why not others: Andexanet alfa (Andexxa, B) was withdrawn from the U.S. market effective December 22, 2025, after FDA review of ANNEXA-I and postmarketing data showed excess thromboembolic events and thrombosis-related mortality compared with usual care/4F-PCC. Idarucizumab (C) reverses ONLY dabigatran, vitamin K/protamine (D) do not reverse Factor Xa inhibitors, and delaying active arterial hemorrhage for 48 hours is fatal (E)."
+  },
+  {
+    "id": 27,
+    "topic": "Decompensated Heart Failure: Active Cardiac Condition",
+    "stem": "A 71-year-old man with chronic HFrEF (LVEF 30%) presents to preoperative clinic 4 days before a scheduled elective left total hip arthroplasty. Over the past 2 weeks, he ran out of his furosemide and developed worsening orthopnea, 4-kg weight gain, and bilateral lower-extremity edema. Examination reveals JVP 14 cm H2O, bibasilar crackles, an S3 gallop, and 2+ pitting edema.\n\nVitals & Labs: BP 134/82 mmHg | HR 96/min | SpO2 93% on room air | BNP 1,680 pg/mL (baseline 280) | Cr 1.3 mg/dL\n\nWhat is the MOST appropriate preoperative recommendation under the 2024 AHA/ACC Perioperative Guideline?",
+    "options": [
+      "A. Clear him for hip arthroplasty in 4 days and ask anesthesia to give IV furosemide 40 mg in the operating room",
+      "B. Postpone elective hip arthroplasty (Class 1—decompensated heart failure is an Active Cardiac Condition carrying very high perioperative mortality), initiate aggressive diuresis to achieve clinical euvolemia, optimize HFrEF GDMT, and re-evaluate once stably compensated",
+      "C. Order a dobutamine stress echocardiogram tomorrow and proceed to surgery if no ischemia is seen",
+      "D. Start a continuous outpatient IV milrinone infusion and proceed with hip arthroplasty as scheduled",
+      "E. Proceed with surgery using spinal anesthesia because neuraxial anesthesia eliminates heart failure risk"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2024 AHA/ACC Perioperative Guideline — Step 1 Active Cardiac Conditions). Decompensated heart failure carries one of the highest perioperative mortality risks in noncardiac surgery (significantly higher than stable CAD). It is a Class 1 Active Cardiac Condition mandating postponement of elective noncardiac surgery until volume overload is resolved (clinical euvolemia), GDMT is re-established/optimized, and the patient is stably compensated. Why not others: Intraoperative diuresis does not substitute for preoperative stabilization (A); stress testing is contraindicated/unhelpful during acute decompensation (C); routine inotropes are harmful (D); and neuraxial anesthesia still carries severe hemodynamic risk in decompensated HFrEF (E)."
+  },
+  {
+    "id": 28,
+    "topic": "Obstructive Hypertrophic Cardiomyopathy (oHCM) Intraoperative Hemodynamics",
+    "stem": "A 54-year-old man with symptomatic obstructive hypertrophic cardiomyopathy (resting LVOT gradient 45 mmHg, systolic anterior motion of the mitral valve, LVEF 70%, maintained on metoprolol succinate 150 mg daily) is undergoing an urgent laparoscopic hernia repair under general anesthesia. Shortly after anesthetic induction and pneumoperitoneum insufflation, his blood pressure drops to 82/48 mmHg and heart rate rises to 108/min.\n\nIntraoperative Vitals: BP 82/48 mmHg | HR 108/min (sinus tachycardia) | Known oHCM (Resting LVOT Gradient 45 mmHg)\n\nWhich of the following intraoperative hemodynamic interventions is MOST appropriate to reverse hypotension without worsening dynamic LVOT obstruction?",
+    "options": [
+      "A. Administer an IV dobutamine infusion and IV ephedrine boluses to boost cardiac contractility",
+      "B. Administer IV phenylephrine (pure alpha-1 vasoconstrictor) alongside gentle IV crystalloid preload optimization (and IV esmolol if tachycardia persists), while strictly avoiding beta-agonists/inotropes and arterial vasodilators",
+      "C. Administer IV nitroglycerin and IV furosemide to reduce LV wall stress",
+      "D. Administer IV epinephrine 100 mcg bolus to restore systemic blood pressure",
+      "E. Administer IV atropine 1 mg to raise heart rate above 120/min"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2024 AHA/ACC HCM & Perioperative Guidelines). Dynamic LVOT obstruction in obstructive HCM worsens whenever LV cavity size shrinks (hypovolemia/preload loss), systemic vascular resistance drops (vasodilation), or contractility/heart rate increases (beta-adrenergic stimulation). Therefore, intraoperative hypotension in oHCM MUST be treated with a PURE ALPHA-1 VASOCONSTRICTOR (phenylephrine—or vasopressin), which raises afterload without increasing heart rate or contractility, paired with gentle IV fluid boluses to restore preload and beta-blockade (esmolol) if tachycardia persists (maintaining sinus rhythm and adequate diastolic filling). Why not others: Beta-agonists/inotropes (dobutamine, ephedrine, epinephrine; A, D), vasodilators/diuretics (nitroglycerin, furosemide; C), and tachycardia (atropine; E) all acutely worsen systolic anterior motion (SAM) and can precipitate refractory cardiogenic shock."
+  },
+  {
+    "id": 29,
+    "topic": "Minimal-Bleeding-Risk Procedures on DOACs (Uninterrupted Strategy)",
+    "stem": "A 73-year-old woman with persistent atrial fibrillation (CHA2DS2-VASc 4, CrCl 68 mL/min) stably anticoagulated on apixaban 5 mg twice daily is scheduled for two minor outpatient procedures over the next month: (1) a single uncomplicated molar tooth extraction at her dentist's office, and (2) an outpatient cataract surgery under topical anesthesia. She asks how many days before each procedure she must stop apixaban.\n\nClinical Data: AFib on Apixaban 5 mg BID | CHA2DS2-VASc = 4 | Scheduled for Single Tooth Extraction & Topical Cataract Surgery (Minimal Bleeding Risk)\n\nWhich of the following instructions is MOST appropriate per the 2024 AHA/ACC Perioperative Guideline and PAUSE/ACCP guidance?",
+    "options": [
+      "A. Hold apixaban for 4 full days before each procedure and bridge with enoxaparin",
+      "B. Continue apixaban 5 mg twice daily UNINTERRUPTED for both minimal-bleeding-risk procedures (using local hemostatic measures such as tranexamic acid mouthwash/gauze for the dental extraction)",
+      "C. Hold apixaban for 2 full days before cataract surgery and 5 full days before tooth extraction",
+      "D. Switch apixaban to aspirin 81 mg daily for 7 days around each procedure",
+      "E. Administer 4F-PCC immediately before the dental extraction"
+    ],
+    "answer": 1,
+    "rationale": "Correct: B (Evidence Anchor: 2024 AHA/ACC Perioperative Guideline / 2022 ACCP Perioperative Antithrombotic Guideline). Procedures classified as MINIMAL bleeding risk—including cataract surgery under topical anesthesia, minor dental procedures (1-2 tooth extractions, cleanings, root canals), and minor dermatologic excisions/biopsies—can be safely performed WITHOUT interrupting oral anticoagulation (DOACs or warfarin at therapeutic INR). Continuing apixaban uninterrupted avoids unnecessary rebound thromboembolic risk while local hemostatic measures (e.g., pressure gauze, tranexamic acid mouthwash) effectively control minor mucosal oozing. Why not others: Holding DOACs for 2-5 days (A, C), bridging (A), substituting aspirin (D), or giving 4F-PCC (E) exposes the patient to avoidable stroke or thrombosis."
+  },
+  {
+    "id": 30,
+    "topic": "Urgent Surgery Within 30 Days of DES: IV Cangrelor Bridging",
+    "stem": "A 66-year-old man underwent primary PCI with two overlapping drug-eluting stents to the proximal LAD 18 days ago for an anterior STEMI. He is taking aspirin 81 mg daily and ticagrelor 90 mg twice daily. Yesterday, he developed acute painless gross hematuria and was found to have a large, actively bleeding renal pelvic mass requiring urgent nephroureterectomy within 7 days (cannot be delayed to 3 months). The urologist can continue aspirin 81 mg daily but requires ticagrelor to be discontinued preoperatively.\n\nClinical Data: Proximal LAD Overlapping DES 18 Days Ago (STEMI) | Urgent Nephroureterectomy (High Bleeding Risk) | Aspirin 81 mg Continued | Oral P2Y12 Must Be Held\n\nWhich perioperative bridging strategy is supported (Class 2b) by the 2024 AHA/ACC Perioperative Guideline to minimize catastrophic acute stent thrombosis?",
+    "options": [
+      "A. Hold ticagrelor 5 days pre-op and bridge with therapeutic subcutaneous enoxaparin 1 mg/kg twice daily",
+      "B. Hold ticagrelor 5 days pre-op and bridge with continuous IV unfractionated heparin",
+      "C. Continue aspirin 81 mg daily uninterrupted, hold ticagrelor 3-5 days pre-op, initiate a continuous IV cangrelor infusion (0.75 mcg/kg/min, ultra-short 3-6 min half-life) starting ~48-72h after stopping ticagrelor, stop IV cangrelor 1-6 hours before incision, and reload/resume oral P2Y12 within 24 hours post-op",
+      "D. Stop both aspirin and ticagrelor 7 days pre-op without any bridging",
+      "E. Administer IV alteplase 50 mg immediately after surgical closure"
+    ],
+    "answer": 2,
+    "rationale": "Correct: C (Evidence Anchor: BRIDGE Cangrelor Trial [JAMA 2012] / 2024 AHA/ACC Perioperative Guideline). Performing surgery <30 days after proximal LAD STEMI DES carries an extreme risk of fatal acute stent thrombosis if P2Y12 inhibition is abruptly lost. When urgent/life-saving surgery cannot be delayed and oral P2Y12 must be stopped: (1) Continue aspirin 81 mg daily uninterrupted; and (2) Consider perioperative IV antiplatelet bridging with IV CANGRELOR (Class 2b, BRIDGE trial)—a reversible, direct-acting IV P2Y12 inhibitor with a 3-6 minute plasma half-life whose antiplatelet effect dissipates within 1-6 hours of stopping the infusion prior to incision, allowing safe surgical hemostasis and rapid postoperative P2Y12 resumption. Why not others: Heparin and LMWH (A, B) inhibit thrombin/FXa—NOT platelet P2Y12 receptors—and fail to prevent coronary stent thrombosis while causing severe surgical bleeding. Stopping all antiplatelets at Day 18 post-LAD STEMI (D) carries prohibitive stent thrombosis mortality."
+  }
+]
